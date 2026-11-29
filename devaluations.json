@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T10:46:17.392610+00:00",
+  "generated_at": "2026-11-29T10:51:43.830635+00:00",
   "count": 29,
   "devaluations": [
     {
@@ -10,7 +10,7 @@
       "issuers": [
         "HSBC"
       ],
-      "published": "2026-11-28T10:45:55.584932+00:00",
+      "published": "2026-11-29T10:51:31.565181+00:00",
       "snippet": "Get up to 10X accelerated reward points when you spend over INR10,000.",
       "severity": "major"
     },
@@ -45,6 +45,18 @@
       "severity": "major"
     },
     {
+      "uid": "adb9e561bf0c",
+      "title": "Paytm, AU Small Finance Bank's RuPay credit card: 2% reward on UPI spends, 5% on Paytm Travel bookings — check benefits - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQMXl2Y3JpVFNPeHQ4dXZiYzNGR2ZBWmZVdEYwcVJIbEt4cVpBbkd6VjR0WngzVURkaG5KcEpOdS1wcDY4cTlqTk90WWZiM1lGRElscFd3Sks5R1dfX3N0N3RUUUs4MXJ6Z3F6N1QwRldBUlViX3NWN3p2TlpsUS05el9jT0puYjRtMHFwYW90RmVZb1g2a0Y5LWE1T0ZYRTZvQmhIRlYxTlhTNkNlTVU2TndhNkFfaG92NjFfblVKTERPNEJBZi0yempqSFJacVNhM2RaM0F4bDJ1dkxyTy01a21UM3NoMV9KSFFJa2pBVnNDQ0tNMzR1R0JYdkdfNzdLWmt1UmJSZjlxNFVBdTNMVU5mOGzSAZoCQVVfeXFMT24yQTlFVjF5NUNwNXFYWFZBQ0pHMTZncFFQdTRTWWhPV194dWwxZ3RBT3RVbkVzMmk2dGVRaWxwYWJraGpLMEdMYThmSnpoZDZNcC0wWF9aZFNyY2hGbW9YdWpWQlhsdGdwaDJ1eFVZX25LQmJBMkpCZnB3bHltRWRPV1VuUzZVRW9fMWlkMXpBcGlZVFdOXzNIdlQ3Zlhva0hlNUVKVEZXbHJ6X2IyMkZ3Y0xJejdHWWVxVGFJRXlwTlpDeVJLaTdwUjRVcmE3R1hzZjc0ckY5YkhkUm5xTnFUZXdBWE90MHpJZzN2dVU2RzMwS2dXYUNCdzdMYW9pZmQ2azVyLVM2MFBaRUlwQkRtc3hUSmlLZnBn?oc=5",
+      "source": "Google News / benefit",
+      "issuers": [
+        "AU Small Finance Bank"
+      ],
+      "published": "2026-10-26T07:00:00+00:00",
+      "snippet": "Paytm, AU Small Finance Bank's RuPay credit card: 2% reward on UPI spends, 5% on Paytm Travel bookings — check benefits Livemint",
+      "severity": "major"
+    },
+    {
       "uid": "a37007067418",
       "title": "Axis Atlas & Magnus Devaluation (September 2026): What Edge Miles Users Need to Know",
       "url": "https://spendwisely.in/axis-atlas-magnus-devaluation-september-2026-what-edge-miles-users-need-to-know/",
@@ -55,18 +67,6 @@
       "published": "2026-09-24T03:34:10+00:00",
       "snippet": "In September 2026, Axis Bank made major changes to how its credit card Edge Miles convert into airmiles and hotel points — and for Axis Atlas and Magnus for Burgundy users, this September 2026 devaluation is a heavy one. 😳  If you’ve been earning Edge Miles specifically to transfer them to airline a",
       "severity": "critical"
-    },
-    {
-      "uid": "ab28b6002e8b",
-      "title": "American Express card changes: 2 services to go, rewards also revised - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOUtORDdqUVpSdHljMmlYTHRUSEdrQ1pnVzFfRW9QQTZJWHEtc3RxZlRmZ1JyX2t0ck9UelF3VXVsSUg5aFFscV96eDdzYW1zU2hPYm40amtQWC1wUFozM2l2SjcxVVBDSzI4R1hTMmRhNW9EcEZibEJRNWtRV3M5WHdyVjc5Q2pLT1d6aWtSTkUzMnVHc0FWRk1FUHlia0V5dVdvbFY0NktBY0EyWDd5a09zU1JkZmtoRjRtX0dIeVhlU2x2bGRNTXBvdXNmN1lhY1FZT0NiamRaU0dUbEhB0gHkAUFVX3lxTFBMbkJUVDJrN0pNRzJiNENsNklxT1B2eTNwVWpJQUtVLXFZanlicVlkdFV1N1pnUzg3eDZKOGJlOGdDbDRKNzdRQWczVW5OaGpiN2RWbmJ6RHkzNjFJTldlbnlIQ0ZIYVpCOG0xc3MxVTFLQ0t4eXNhWlBiUHU3RUY4UnZsRlJrc1VDUmcxREJ1UndvYXNZcDZodE4yUWJOWk1Ca3h0ZGRCak5tMW5qNWh5S0JYdUxTMEhweFpycFFtQnlqQkFUMTMtYjcwMmRNaFFYWm1ZbHpRV3FzYVNNaWxRWU9HUw?oc=5",
-      "source": "Google News / benefit",
-      "issuers": [
-        "American Express"
-      ],
-      "published": "2026-09-03T07:00:00+00:00",
-      "snippet": "American Express card changes: 2 services to go, rewards also revised Business Standard",
-      "severity": "major"
     },
     {
       "uid": "3deacba7b25c",
@@ -265,28 +265,16 @@
       "severity": "critical"
     },
     {
-      "uid": "9857f803c756",
-      "title": "Axis Bank credit card terms revised: Magnus, Burgundy see benefit downgrades, boost for Select and... - Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOSHoyZUcwQmFhcW84M3BnNXZmQk5PeDJIMmgwcEZSVFZyTVdxRzJRQ1otWG5EdGh0emNCb3NRWUlkRnE5bFVtckxsdkpJRGlwQXFXSWJ5TFFYSkFEbG9NUG9oemVoTU1IdjFqc0tyY2pfR3ZtTEN4M3FBUTltZDlUcF85RFRnUm1CQXdHdjQ4N3d1MWh5TkxSY21sdVU5Z0FqQWRrVktUNG92cDVCUmVMdXlkSGdHM0ZqeXIycU1HU1ZibU5WNWoyZjdhRnRITFVxaURGdHFMVjMtLTBYQ1I2RFBsQi16bzE4WnYtN3NRWXJ6WVNWSTl1NzJyMmlkd214RnlTem5Ka0pOOVHSAZACQVVfeXFMUGluWDV3OFlJdkdRUUpOTmNjNHRma1RMQkJaM0w5ZnZ6QWVUSGxoMTgxZm1EdTNMZ0liTXgwMWtlcGM4OE1CT3hrZ1MtOGRRWDJVLVRweF9QVE9mR3BJTEs0YnA0cTBvYWlqakpVM0VSTnJ0blpGaEhYekw0RmpGZ0FETzlDNDhQSVRWeUd6dWswemdaMzBYYlY2RDVpS1hodVBydUp5bXBkUExuaVJoaDhWYnBQd1d3NGw3bERGcWp5MHNIb1FlaG92OW4yc0RZczdNU0RRVW01RlhsT2NNNkhQSjlPZFp2S0o4WnQyeW9OZ3dMeFNRcEFRaEVoYzJSNlU4UDdNcERxY0dXSlNodnE?oc=5",
+      "uid": "f3744087a496",
+      "title": "Axis Bank credit card terms revised: Magnus, Burgundy see benefit downgrades, boost for Select and Privilege - Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOSHoyZUcwQmFhcW84M3BnNXZmQk5PeDJIMmgwcEZSVFZyTVdxRzJRQ1otWG5EdGh0emNCb3NRWUlkRnE5bFVtckxsdkpJRGlwQXFXSWJ5TFFYSkFEbG9NUG9oemVoTU1IdjFqc0tyY2pfR3ZtTEN4M3FBUTltZDlUcF85RFRnUm1CQXdHdjQ4N3d1MWh5TkxSY21sdVU5Z0FqQWRrVktUNG92cDVCUmVMdXlkSGdHM0ZqeXIycU1HU1ZibU5WNWoyZjdhRnRITFVxaURGdHFMVjMtLTBYQ1I2RFBsQi16bzE4WnYtN3NRWXJ6WVNWSTl1NzJyMmlkd214RnlTem5Ka0pOOVE?oc=5",
       "source": "Google News / devaluation",
       "issuers": [
         "Axis Bank"
       ],
       "published": "2025-05-23T07:00:00+00:00",
-      "snippet": "Axis Bank credit card terms revised: Magnus, Burgundy see benefit downgrades, boost for Select and... Moneycontrol.com",
+      "snippet": "Axis Bank credit card terms revised: Magnus, Burgundy see benefit downgrades, boost for Select and Privilege Moneycontrol.com",
       "severity": "major"
-    },
-    {
-      "uid": "122683528444",
-      "title": "HSBC Premier Credit Card walks back on devaluation due to go live as of April 2025 - Live From A Lounge",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbXVYaHFaNVlCSnh5LUwwSFJXby1vb0pzVi1Wc2NHVVltbmRIZ01mOUhVd1VPdC1uM1hZbTFmY19nS1ZMc21ZZEQ5a3pmV3FhOW9kRk8zSlhPNTVOU2NET0VFSzhaMDlrTjVZc0RyaFBwZS1QbXE2c3VhRkhsYjBfRXFjWQ?oc=5",
-      "source": "Google News / devaluation",
-      "issuers": [
-        "HSBC"
-      ],
-      "published": "2025-02-22T08:00:00+00:00",
-      "snippet": "HSBC Premier Credit Card walks back on devaluation due to go live as of April 2025 Live From A Lounge",
-      "severity": "critical"
     },
     {
       "uid": "42139014420f",
@@ -313,6 +301,19 @@
       "severity": "major"
     },
     {
+      "uid": "7972da1e6e78",
+      "title": "Axis Bank and IDFC set to devalue popular credit cards: what does it mean? - Upstox",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQ2M1Rm1kWm01VDJJQS1qdThKaXNkMTQxb3VhRHJLT0Zza2g5ak1Db1ZQV0pKdVphek5VMlRBNmUtZVRMRlhZMEMzSWJUS0FsNzNIci1ISFVocHdsUkFjM2FiZndfamtUMlB6bmVHQ3ZjRGpYRjhoVEdTdjNfeHhNeFlSbGFlNUJQcTl3cVlfWlNZdWtncldwUGxHUmllVVI0RXA5TFMzRHYxRGNxdUozSkpDbWZqazFzVng4YTFWbWdCU09WZ29tMVRNZnlDdDNXQXV5UlNBTm45SGs?oc=5",
+      "source": "Google News / devaluation",
+      "issuers": [
+        "Axis Bank",
+        "IDFC First"
+      ],
+      "published": "2024-04-12T07:00:00+00:00",
+      "snippet": "Axis Bank and IDFC set to devalue popular credit cards: what does it mean? Upstox",
+      "severity": "critical"
+    },
+    {
       "uid": "17383bad2461",
       "title": "Axis Magnus Credit Card changes: Reward points revision from April 20, new lounge access rules from May 1 - CNBC TV18",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX0Y1Z1VKRzZlbUM0WmJaaXF0MFMxZDNMQzdKQVZoSE5CLVpRZXZGTDBLSFlWY2p4RC1zUzl2NTV3ZUdVUkt5a0llaTFza2MteW81WmN6MldILWxZR1ZIV1dVdEVsdFRQZ3A3M2hJdkNFam5LXzY2angzWVlPWkNBS3hjWGJVUHIxT2F1Z3RjN0REZ3Y0SG5BTXotekxYRUQtTy1yYXZyS25MTVFPNHpGaGN6MDI5cFF1Sjc5dEdZbjE3RXI5T0Joa191akRzX2lrZnBmTVZiV1NjeFXSAeABQVVfeXFMUHctb0pITk9DeWM2X0NBTzZCdU1Vb1hEVjMzZkpHU2tTNWVmQ3hQN2RycExNTWlUMmdEVW5ycUgyUVVFT0RNeG9ZcWRxYkM4ME40eFYzbzZUdjlEc05ETlZyV0hqUk8yWFlRZWxVU29BZ2xPWVNrdjYwMFQ2amtXN2gyc1dsNFd0TGFZQWZZQnloZE1CUkZNMFFsWTd4SC1YdjJaSU56ekhuSFd5ZmNFTENTbG4weGpzYWhlMlBtR2dONVZrMEhTZkM1QkpkQ29HNF9UWjEtRkg2STFMMXZFUGg?oc=5",
@@ -325,15 +326,16 @@
       "severity": "major"
     },
     {
-      "uid": "c228365c4cab",
-      "title": "HDFC Diners Club Privilege Credit Card set for big devaluation - Live From A Lounge",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeHhtaGxENGFXQkw4cHV4aU5sY24tNkh0R3F2RjZhcW4yN0RXbE9DVVU4UWx3d2p0akY5UW1Ed2poeDBNVlljM2ZFSXpLMXEzYkZMTkl4X1oyWUhDdFZ4ZFhQY3FuaUgyaWxQbHV6UnotWTkxVmFtOFV0S0V3VkxVcjdtZUlrcmpoTk44T1puejRrMTQ0d2c?oc=5",
+      "uid": "183a196b6a3b",
+      "title": "HDFC Regalia to Axis Magnus: Why banks are devaluing popular credit cards - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNV2thSzlkUjRZUUpBd2NPM0tUNmMwY0hQUEVvYjdkVFFfUWFWSFBJcGJSZkpoVmpLSXE0NHFLbHNVZWJuTGQ3Uk4yaVFBNEhpNEc0aTdfb2p1b0ZVMnc2WHdWb1dqNlM0UW11UUFsQUZHTWVEMmtaeWUzSWhIcGhqajFRcnpzT29mcTJGYWZOcnRHTURJNUk2N2RKX2pUN2tna0drWGoycDBNeWk5Nk93YWdodWEzaVJvREM1SFNmVjhXUnZ4Z0pZemZob2h1ODQ0eE5pb3YyejBONmR2cXg0R0VzMGpFUdIB6wFBVV95cUxPSGxoS2huRl8tcTdSS0ptOTFiMnN0TDV4a1JtTm1SRl9Za05DaDRPYmxXNFY5U21Kd3d0YkFmaTZuamZpTHo2N0dxSE9KVFUwLUg1cFloZmN3ajNid0p5MXhrSFdEMzU2MDdUZENLS0p6c3ZlMm5kam5hdG03d3dTNHdLYVN5dGxpS0xCVlJKLWRkUEZ5S3dwcFRwUWNubUFLR2pIMWRnY3dSeThzZzh1aTZSSWlJNURvaTJpNFYzY3ZxV2cyUnFyRDg5VVNuRWdLMWpQaWJGQVNnTURrd09ZMmxGTl9CZTFCTjg4?oc=5",
       "source": "Google News / devaluation",
       "issuers": [
-        "HDFC"
+        "HDFC",
+        "Axis Bank"
       ],
-      "published": "2023-06-16T07:00:00+00:00",
-      "snippet": "HDFC Diners Club Privilege Credit Card set for big devaluation Live From A Lounge",
+      "published": "2023-11-03T07:00:00+00:00",
+      "snippet": "HDFC Regalia to Axis Magnus: Why banks are devaluing popular credit cards Business Standard",
       "severity": "critical"
     }
   ]
