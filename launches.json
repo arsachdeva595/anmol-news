@@ -1,40 +1,7 @@
 {
-  "generated_at": "2026-12-04T03:30:11.279267+00:00",
-  "count": 31,
+  "generated_at": "2026-12-05T11:04:07.764035+00:00",
+  "count": 30,
   "launches": [
-    {
-      "uid": "03db4d54cb1c",
-      "title": "HSBC India launches Apple Pay for credit card customers - The Paypers",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOVF0WWdaeUtkaFpWalZQTDZHRXAxSWFaU0JZWVE1dUpGQ2pfUGdEazJrbXJaMEM4NXEwRjRyMDVIODB5ZkVkMmxrYV9WYWtOanFwSkRIbm5kNWp2RnFZdkdhU3pvNG9KcGVEV3VIWkNzQnc2cndjQkszQ3RzQXJnT2d6T01UMTA4UkVBZFE0VE9NZnN2cC1n?oc=5",
-      "source": "Google News / launch",
-      "issuers": [
-        "HSBC"
-      ],
-      "published": "2026-12-03T12:12:47+00:00",
-      "snippet": "HSBC India launches Apple Pay for credit card customers The Paypers"
-    },
-    {
-      "uid": "6556e3316987",
-      "title": "HSBC India Introduces Apple Pay for Credit Card Customers - Fintech Singapore",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRUh0Q29QSC1aZXRXTVdMd3FGSjBKSDFubnQwRWRVNmhIaHBmand1UGlDY3NZNlZZS1dzdzRqcG9MUVo0R05fekp1U2RsM1dsbGtWaTFBT2xaUDBTTlZBMnM5T2hlWkNmalN3YVc1RHU0RzFidHQzOVJCSjJodkhTU0xYa3o?oc=5",
-      "source": "Google News / launch",
-      "issuers": [
-        "HSBC"
-      ],
-      "published": "2026-12-03T07:34:01+00:00",
-      "snippet": "HSBC India Introduces Apple Pay for Credit Card Customers Fintech Singapore"
-    },
-    {
-      "uid": "c83d8e4d0e87",
-      "title": "HSBC India launches Apple Pay for Visa and Mastercard credit card users - IBS Intelligence",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN0laODlKMXcxODNyTWVxY1E4TW1mWWVTd2ZLcWI2bnRaZmV1cnJpaTR1eWxWVUZTVXloWk10S0lxQTB3ZUN2dUI3b1BaeHZOQXpyREpvTjN3RU1NWTJyWGU4VzJDbjBrTC1hd09vamU1MWdrQXMzZklDNmdDVldrRHZhRzFSOTlDemFFdFNWdW82YXF5Unh6RVhONHM5cFBEWk1SY0tmN0k1OFhiRl9z?oc=5",
-      "source": "Google News / launch",
-      "issuers": [
-        "HSBC"
-      ],
-      "published": "2026-12-03T04:52:58+00:00",
-      "snippet": "HSBC India launches Apple Pay for Visa and Mastercard credit card users IBS Intelligence"
-    },
     {
       "uid": "71c6f122fd9e",
       "title": "HSBC launches Apple Pay in India for credit card customers - FStech",
@@ -58,6 +25,28 @@
       "snippet": "HSBC India Rolls Out Apple Pay For Credit Card Customers TradingView"
     },
     {
+      "uid": "73ae58f036af",
+      "title": "HSBC Launches Apple Pay in India for Credit Card Users - Rediff MoneyWiz",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONDA3OU5ScXE0RkxfelIzNjR4MGpJaElBd0VfbFBvSHY3Sk0yNGJKdFVUNnRzdGw1bTllS3ZoRmpLYzNZZVdfcWMyXzh2SUpKQVdSanI0YzFhSVZyWUtRUzVpU2Q4YjM1Sm41MHJhc3lPdmVEeUpwaks3OEhtNWNLVGJkelNraTRZbHNCcGlDVlJxZzNZUzJ6anJid1dMdHd0NTdCUF9zQ1ZLemhLMldB0gGvAUFVX3lxTE40MDc5TlJxcTRGTF96UjM2NHgwakloSUF3RV9sUG9IdjdKTTI0Ykp0VVQ2dHN0bDVtOWVLdmhGaktjM1llV19xYzJfOHZJSkpBV1JqcjRjMWFJVnJZS1FTNWlTZDhiMzVKbjUwcmFzeU92ZUR5SnBqSzc4SG01Y0tUYmR6U2tpNFlsc0JwaUNWUnFnM1lTMnpqcmJ3V0x0d3Q1N0JQX3NDVkt6aEsyV0E?oc=5",
+      "source": "Google News / launch",
+      "issuers": [
+        "HSBC"
+      ],
+      "published": "2026-12-02T15:36:04+00:00",
+      "snippet": "HSBC Launches Apple Pay in India for Credit Card Users Rediff MoneyWiz"
+    },
+    {
+      "uid": "0f6c4b8b9434",
+      "title": "HSBC rolls out Apple Pay for credit card customers in India - ETCFO.com",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd1BDTGswUnU5b3FZTUJSanZ5RHdCc1NKcFQtZFpfc1lKX01BYURSWmtWRUNiRjZCb0pHZkphMk4zYVRXTm1DMnA0WkFaZm03dWIxcXc2VTZwMG5qVEpjWTJDR2M0cFl5SnlQOFVSSUZucHM5Ni1uQV92TlM3bTgyR0dPMUJzVUFDTjVWbXRoRWVYaTE1VmhNYk96aEIyV3o2anJVMEVidHFjMDNTbzFaN2h6ajVJRVVVWFVaUWxtLU1faTlHdWdMeHJPQUhKVkc30gHWAUFVX3lxTE1NWkxGWGNacWRVX2tsUGNaMFRlSmdKNjl5VDViajZFTlJnemg5ckQ4NHYzbEVNUVBxLVFoUi10YzdzWGdhNVZ2TXZON0NlX3cwa0t4OFVXdEFCb2F2Nkc1ODhGSkd5WGJEaTNqc1FSb2psWFRYcGcyczk3NUM5c0d2WHFMWWVSQW9oUkxaOUZPeTJ0NXFISFh3Y3FQRE1WLUl2NXpSYW1aZ1V6OEtfcjhoN0MtMTlMYzJ3LXFWZk5DWVc2dktKOTRfNTFQc1ZqekdsQWJLc2c?oc=5",
+      "source": "Google News / launch",
+      "issuers": [
+        "HSBC"
+      ],
+      "published": "2026-12-02T14:26:15+00:00",
+      "snippet": "HSBC rolls out Apple Pay for credit card customers in India ETCFO.com"
+    },
+    {
       "uid": "314f5f27f027",
       "title": "HSBC India launches Apple Pay for its Visa, Mastercard credit card holders - TradingView",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRDByRzJhOWw3UTJpVHB5WU81UWFyYkxHWU15MC1kVmtlWjIzNVV4N3M1LU5CSXIxMnZLQlpGNTNOQld2a3dSMTRyRXM0YzZRcDN5S3dGOXBCQTlaaXVBNFh5SFJjZGNMX2lEVDFBR0dEaHE4MmtmODlaZTl5ODREZ1lLTGhjWWdrTDBtdjNvbDdhSjBobnJSejVXdGxudTN4R2Q5X2h1VWYwT01aZjhpeEluN3A2OWhiNGZ0M3ZhVFhfWllZVFVJdWdaQW9jZFVjSFE?oc=5",
@@ -69,20 +58,20 @@
       "snippet": "HSBC India launches Apple Pay for its Visa, Mastercard credit card holders TradingView"
     },
     {
-      "uid": "88dd17d65b1d",
-      "title": "HSBC India launches Apple Pay for its credit card holders - FlipItMoney",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU0M0NGNnMDBNRi03RkpTNURCV24yYzhWUUFodlI1cmVLcDkyUUJnRi1zQnJLbTczUDRIb2h2cFBQelN1TFQ5ZmYxLTMwYUZVWlFTMGNJV0FkbGwwZkZ1WnhkdlRrMFNNNDFkTmN3dU1mTk9uUy03WDl5SlktdEFTcUM1RERwWWVSaVdkTw?oc=5",
+      "uid": "f2128e9b00e4",
+      "title": "Air India and SBI Card to Launch Co-Branded Credit Card - https://safariindia.com/",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZRV9rTUdvYmM3ajNQVHNqV3R6T2JJUlBiNDYyWWp6M3hTZ1NUV1UyWmVGdkVaNEhIN3VXMjF4RE5hZkVOMjB2VkFDTXE0ZVdselAtUnhsYXRuTWh5TGlxbkY1b21UcmRnZkNVN0taMXhzVVRBWDN5aEJR?oc=5",
       "source": "Google News / launch",
       "issuers": [
-        "HSBC"
+        "SBI Card"
       ],
-      "published": "2026-12-02T07:01:37+00:00",
-      "snippet": "HSBC India launches Apple Pay for its credit card holders FlipItMoney"
+      "published": "2026-12-02T07:50:29+00:00",
+      "snippet": "Air India and SBI Card to Launch Co-Branded Credit Card https://safariindia.com/"
     },
     {
-      "uid": "b73b481f8f4f",
+      "uid": "57afb401418a",
       "title": "HSBC India introduces Apple Pay for credit card customers - Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUUhpeU13eHQyMGppSUZqZ01EcVRuVUNyLWRiekJCNUtrOW16cmVHekFxSGFiMi03QnNDMHJnbF9EN3ZVbWttRWEweHlTRnRudVdNRS1MbVZwVlBkTmQwMWRWaVRyamt1THhLM2VnbVlYYzUwcEhaWjl0UTlRQ1F1SUtCLW85dGJITjdNeVFhQ3hJdGl0dVBWUFItOUdLR2NDcU13VW9KTG1YYXdXaDh5V1BOR2JWLXhpUHhka2VrM1pQUdIBwgFBVV95cUxNUUhpeU13eHQyMGppSUZqZ01EcVRuVUNyLWRiekJCNUtrOW16cmVHekFxSGFiMi03QnNDMHJnbF9EN3ZVbWttRWEweHlTRnRudVdNRS1MbVZwVlBkTmQwMWRWaVRyamt1THhLM2VnbVlYYzUwcEhaWjl0UTlRQ1F1SUtCLW85dGJITjdNeVFhQ3hJdGl0dVBWUFItOUdLR2NDcU13VW9KTG1YYXdXaDh5V1BOR2JWLXhpUHhka2VrM1pQUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcktEMFZObF8wWldzUVc2bFZ1SnRWLXJmY1JaVmhCTGhWbEpicjczUGNsUlN4bjhwOHJIbU0xU0dBaDEtM0k4WDdndW9MM2Y4aVhtdWh5dWw4TXlnY0NZQmJrdkNCVGtQclBJT2llUDZmTVlaYWxLMHFFY3dCSl9fQ1JodzNrMDJFTUdsRkJGMWpnS0FTLXlIQzNPUFBTQXNwTXZRdzZLNHVLZkg5eVRRY3U3TG9UTmM3SXRpX9IBwgFBVV95cUxNUUhpeU13eHQyMGppSUZqZ01EcVRuVUNyLWRiekJCNUtrOW16cmVHekFxSGFiMi03QnNDMHJnbF9EN3ZVbWttRWEweHlTRnRudVdNRS1MbVZwVlBkTmQwMWRWaVRyamt1THhLM2VnbVlYYzUwcEhaWjl0UTlRQ1F1SUtCLW85dGJITjdNeVFhQ3hJdGl0dVBWUFItOUdLR2NDcU13VW9KTG1YYXdXaDh5V1BOR2JWLXhpUHhka2VrM1pQUQ?oc=5",
       "source": "Google News / offer",
       "issuers": [
         "HSBC"
@@ -109,6 +98,62 @@
       "issuers": [],
       "published": "2026-12-01T09:45:18+00:00",
       "snippet": "Punjab National Bank (PNB) has partnered with the Indian Navy to introduce two exclusive credit cards designed specifically for naval personnel. The newly introduced cards are the PNB Indian Navy Credit Card and the PNB LUXURA Metal Credit Card, offering benefits across cashback, reward points, airp"
+    },
+    {
+      "uid": "5cf057d81acd",
+      "title": "YES BANK, novio Launch Dual Mastercard-RuPay Credit Card - Elets BFSI",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80Y0g3WGJxQi1oamdEZmJYcFVtRWF3Vk8zOHU1YXZXTDJIMVNnUVVfT1ZFaUg5YWo3Y2haY0ZNaENWUUlSUWppU1cxU0toVGxHMEJhNXFYTTFlQnJMNWhjOFVXVDV2TVE?oc=5",
+      "source": "Google News / launch",
+      "issuers": [
+        "Yes Bank"
+      ],
+      "published": "2026-11-18T12:47:44+00:00",
+      "snippet": "YES BANK, novio Launch Dual Mastercard-RuPay Credit Card Elets BFSI"
+    },
+    {
+      "uid": "7d9d15a3b392",
+      "title": "SBI Card partners with Air India to launch travel credit card - Whispers in the Corridors",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORjEyQ3VzNzV0TC1ITDBYRDlHVXBHazdHZmVod0ZxOHgxM2ZnZzJ0WnB5Q1dmem5EM1lab1ZkT2VHdmlfRGR4bDE5dEVhY1RJT01jZDZvNGZhTXdsV2thNlBlYjJDUndfNFZ4VE1xc0VPbnFoLV9xblEyMjFBOHZBVGZvNVg3dVJlWmVsZUJYR1h0REdoS0VQTVFGbEwxOEFtUHpF?oc=5",
+      "source": "Google News / launch",
+      "issuers": [
+        "SBI Card"
+      ],
+      "published": "2026-10-30T07:00:00+00:00",
+      "snippet": "SBI Card partners with Air India to launch travel credit card Whispers in the Corridors"
+    },
+    {
+      "uid": "293ea78411e9",
+      "title": "Air India Maharaja Club and SBI Card announce a new co-branded credit card partnership - Live From A Lounge",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0lvSEl5RVc4WUo5Wk9vd09yZmNpdElMcXF3WEh3MUV1V2lfNnZEVVc4dVZRUTU0TVo2Y3IxWEpNZDVmRFFVazRLVTQwRTdDSGxqYWd6RzhLRWgxQXRNSDlOTnM5dFBZSktZb1cwS2k5S0VWaHdvNWdlUkc3aklzZk4yV25vQWlZNU8zMVFsZG9JellZV2QyLTdEVXBVUURJVnVGaHllY2tKVl9CaVI3YnNOaEhmZw?oc=5",
+      "source": "Google News / offer",
+      "issuers": [
+        "SBI Card",
+        "Air India / SBI"
+      ],
+      "published": "2026-10-28T07:00:00+00:00",
+      "snippet": "Air India Maharaja Club and SBI Card announce a new co-branded credit card partnership Live From A Lounge"
+    },
+    {
+      "uid": "bd82bfefe5af",
+      "title": "Paytm, AU Small Finance Bank Launch Lifetime-Free RuPay Credit Card with UPI Rewards and Family Lounge Access - Elets BFSI",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUnhZZ1d0T2pYUDdXYTN4QWhmYUxmVHR4T0lWMllxN3EzRnJJb3lJSTVadDNKOHBCM29EV05pT0p0WGhNOGFhSjlyb1BuWFpTbmx6VUpKMVR3ZlRKdE9BTFV1V05uS1lraTFCelJuZW9rX0VBN3FpMW5QU21WWVdNSzNwb0VuNXRheEdzZTRfWQ?oc=5",
+      "source": "Google News / benefit",
+      "issuers": [
+        "AU Small Finance Bank"
+      ],
+      "published": "2026-10-26T07:00:00+00:00",
+      "snippet": "Paytm, AU Small Finance Bank Launch Lifetime-Free RuPay Credit Card with UPI Rewards and Family Lounge Access Elets BFSI"
+    },
+    {
+      "uid": "fbe3bcefd8aa",
+      "title": "AU Small Finance Bank And Paytm Partner To Launch India First Family Lounge Access RuPay Credit Card - Telugu Times",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUWx1ZWtZMV80V1BHeUJ2ci02ZDU3enB1U3FSSXVzTy1LeC0zRkFFQmRHT09IZDdvZV9IdURyQ3l0c0RTcmtQV3Y1MTA5bGJlanFWMENidXBuQ3dDa1BWWDJ6bDBDdG8zV2U1eVlsRkVHVHB6QUFXalloVjVnb3VFaHJwbGxjTGYxMXVvTFZMWUM0OWFEZzM5dktZOGZ3OUktemlESFhEQXdjdG5ZR2o2aTFTUjFmYjVTUGJsUXVaNVppcXpLZUxvZUc1TFVpalVSaV9nUjBEaGdBT2p3akxWV0prZw?oc=5",
+      "source": "Google News / benefit",
+      "issuers": [
+        "AU Small Finance Bank"
+      ],
+      "published": "2026-10-22T07:00:00+00:00",
+      "snippet": "AU Small Finance Bank And Paytm Partner To Launch India First Family Lounge Access RuPay Credit Card Telugu Times"
     },
     {
       "uid": "f3ab3e19d564",
@@ -146,15 +191,6 @@
       "snippet": "Indian Overseas Bank, novio roll out RuPay credit card; here are key features CNBC TV18"
     },
     {
-      "uid": "5134d5dc47c5",
-      "title": "Amazon Pay launches business credit card in India - www.insideflyer.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSWd1T3VxX3FIWHlKSGo3Q2NjRURWaWtwT0FHaXZHUXU2WGk0WnZCNmFrSVFySENXamduQTIxak5UZC1ENlgyeF9HSmpFQlBJbW15aGV2aFFwTW95N2ZuWmlQSzdqeWhzSlBJNUFCakpVakRST2xEdFpNZXVTMEUxeDJNaDExOUIyVXlOQg?oc=5",
-      "source": "Google News / offer",
-      "issuers": [],
-      "published": "2026-09-11T07:00:00+00:00",
-      "snippet": "Amazon Pay launches business credit card in India www.insideflyer.com"
-    },
-    {
       "uid": "ac8ff76d079b",
       "title": "Samsung launches first Galaxy credit card with up to 5% cash rewards - The Indian Express",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcWtnMEU0elZObG9aRlFEdTRTQTBCQ2ZWeVc5YmF1WU5zUUhaZFdtZmxQaUR4Yldtb0s2b0swSWxiYkRXb3Bja2hEZ1BPR2RDUzZGQkxDRnJrcVc2UjZPcjFNUGdyd3pnY2gxYlpCLS1sSE9yOU0taHNjWktkN3dDSkY4c0RoYnJaVUJBUnE3WlRfQVcxMDB6NXREeTktVEl5RTZ2QmJQazV3RlpDY2hMY0hDekZjT1J1YkNpV0ZQYXQ5VXNoUFJQdTUweHVRLVYtX0RXcDNQZ0t4d0HSAeIBQVVfeXFMTzUxOFdxZ01kUEhRSzZoUHFRZWRncDNid3g2TkZDTEx0M3BvYzZDTWdwbVhHaHlIS3FsU0F4Uk8tS3BWNEtfRDhwd09na1RGbVgwM21wN3RZZm80bGFJSmExSG1EbUZtTnc0aVkwbDZSZllCNVh1TWpuQ015QTBFcXVWWUtZbWhjd3EtYU5famhJT21TRDdOeDBqQnhoUUU1S2ZSMVhvV254bTJqTkh0dGt3NGFsd2NBckFXSlg3VFBvVXN5WjVPN0NoMEhUMlM0N2J5a015QkNxSV84aEFtZWhaZw?oc=5",
@@ -182,15 +218,6 @@
       "snippet": "Build Credit, Earn Cashback: Paisabazaar and SBM Bank India Launch Paisa+ Secured Credit Card ANI News"
     },
     {
-      "uid": "826d33e538af",
-      "title": "Central Bank Of India To Launch Wealth Management And Credit Card Businesses In H2 FY2027 - Hubbis",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZS05bFZHd2gzRnltZXlkMGJZZ2Qtc2syNzJtcjlJRmtMYjlEZjRKbFB2NkpsNnB5Wm0zUHFKekNsd1ZHaUZqWjdEM1E0Y0NCQ3ZYSU1NR29iZnNtdlpDWVRMRnY2Z3hDNk1tLW5jQVlFYk5mR1JKdDVCa1A4ZzhNRkF4Sy1zWVdvLXVpTk1FNDBmbE1MWmZCRWxzampMS1BIMzNxRVZ4WWdKdUI1TGJaMDNZVQ?oc=5",
-      "source": "Google News / launch",
-      "issuers": [],
-      "published": "2026-06-02T07:00:00+00:00",
-      "snippet": "Central Bank Of India To Launch Wealth Management And Credit Card Businesses In H2 FY2027 Hubbis"
-    },
-    {
       "uid": "cd84d0bc8e29",
       "title": "Google launches UPI-linked credit card in India with Axis Bank, here is how it works - India Today",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTXNGODhjcWhfNGVLU1JyTkdDZEpvT3VnVFZkdmRVNkxXWjhjcG1XM3N4eU5yNlhYNTMtZWtzVGtmZHZrSUdBcnlZRHh0ZDhsZ1BfZGx4dXFlLUoya24xd20xREVRSEtXRTV6TFQwbjlqWTUzOU1SX3dEdTd2TUJvU09XeUQ1Nm5mUkhlWnJzWjJfT1lZcjZiQkpVVjhQalR6MGwyYlpXQ2VZbFROZkRmRWpwRms3Qi1Od1Q2a19WZUgyaUNWZWZaU09OWG5IS1hsdGZFSE9WdGlPXzQyeFpXM28xUULSAeoBQVVfeXFMTWJTV0ExQ2I1ZTljNFUwZ1hiYnFJdmlSR09qTlZIeVhFb3VYcGhOUDhCZGs4aDlkUkRtYWgyajFYUEFXLWJJdjRqZ1E0RnpuT3dxeElHRjh2dnFYa0lOV3JqT0VkLXJJaFR4T1NBUFFDekdLeHpTU2MxU0VWS2tydk4zZ20ySGJlWjJnU0w0Wi1xZzFfeWFNT3Q0Vko1cGJ5VENTcjVudnVyY09QVlhib1UyMS10S2dMNGNQT0p4WHdXSDBaUXdpankzRXJpVWZ5Nk5vZC1aM3BPTmZaNWdLYkpPMFlMQnpMR2V3?oc=5",
@@ -200,6 +227,28 @@
       ],
       "published": "2025-12-18T08:00:00+00:00",
       "snippet": "Google launches UPI-linked credit card in India with Axis Bank, here is how it works India Today"
+    },
+    {
+      "uid": "462552427e11",
+      "title": "Google Pay Launches UPI-Linked Credit Card with Axis Bank - GK Today",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMm5WcV9qXy1hRHVPMTNEODNKYlJzMkFnYzk2dzlZQW0tSTFYMGVVUHJLZTh2RWJKVGhDOF85VUhJY2ZTMVZYMGw2cW1aWWZmUzdBY1FsMUhPQ0w1clBvZkxmY1dDNTRlbXBmWU1LREFJLXRyZERBdGpWVXl5SmpuMHVQT2lvbnZK?oc=5",
+      "source": "Google News / launch",
+      "issuers": [
+        "Axis Bank"
+      ],
+      "published": "2025-12-18T08:00:00+00:00",
+      "snippet": "Google Pay Launches UPI-Linked Credit Card with Axis Bank GK Today"
+    },
+    {
+      "uid": "aabea69c1d95",
+      "title": "Google launches Google Pay-Axis Bank co-branded credit card with UPI link support - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOV1FaSEt2SmZXN2prdjhHNDc1UHdTV0dJU1F5dTl1UTZCRVo4Q2U5T1hYQmhmMEVPTTYtYVJzOGxSUnhLalkxNk15Y3ZObUZaMUgwRDFfcC01YUlPODVjWXp3QUo5QzZISlBvNUo3VUM2Q0JDc1Y0UkRDdldCb3MwOXN3cjNBZTRRU0VQclFoVk44N1Z5aHVrRnFqT3NnVENTR0lrY2xPWFFyTG0wbGp1YWhFQkF4NHA5bkpKR1lTSWRuTFpxVGswZGdWQlJ3aHVDMkRKc2FRekItcXE5SGVTVmNsSzB1dTZGOTQ4WmhQeFdQMzZJNmx30gH8AUFVX3lxTE5ERVgyYnpwVUNxTUpHbjlhajE1R3doRUhaR0xPMEVySzg4U2RHX1k0ODd4RlRMeVNUUVF4NXlCaWNBT202Q1FtU1ViRFJQU3BJbWNzQi1YSS1GUVlabTNGY2oxUF9YRnpwZDhmYjBuSm9vSWEwWEFTU3IxSThiRmtZRUNacWRyQVR0aG84TTZFYXpvWDQxUkNUWnpkU0hBSnJrNTFMNDdoQlpfQU5pTEVRZ3BpTzRsRENpRjZYOUtXRzM3ejhGVHE1MlV1ZHNGdm9mUFdEbkVsZHNnTU5tckZOekc2UUVEdFU5Ujc3a1hJV2hMc0dZQUVpQ05pYQ?oc=5",
+      "source": "Google News / launch",
+      "issuers": [
+        "Axis Bank"
+      ],
+      "published": "2025-12-18T08:00:00+00:00",
+      "snippet": "Google launches Google Pay-Axis Bank co-branded credit card with UPI link support The Times of India"
     },
     {
       "uid": "0b0c7b4731de",
@@ -262,39 +311,6 @@
       "snippet": "Fi and Federal Bank Unveil MagniFi – India’s Ultimate Weekend Credit Card FF News"
     },
     {
-      "uid": "18d687637a88",
-      "title": "IndiGo, SBI Card launch new co-branded credit card for customers - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZHNuRzc4dGtIeFVvbzRaZWNMbVQwTzUyU01HTjZ3OWgyM09SLVY5cDNyNUdZRXZKaUtPRnpXTmctVmc5Mjcycmh5dkM1Y2dwX21UUDdoMlA3VkZjeXp0c01SNWY3RUN4MS1oYUZlRjVkN1hwa3I5TF84cGpINE5WMnJCeVROVExQSWpZWi1URndfRGE4MlpyUXFoUV9JQUJSLUdLZkpKSUwzNE41T1YzdVc5UTFJYkJ4M215ME5rWkJoWl9wbzFOMjNyUGhoX0k5dXpCN2hOOFNIZ9IB3wFBVV95cUxPeWcxdEkwa0ZZZUxDWkxQWlIwY0Y5OE1HTXBsb1BEQ2tMYmVJbzQ1b1dDRFRqNXlkQWZ4WFFkS1BvQnJlZUxsYUZTNXBIYVkyaTMya1JZS2NGc0dHRHdrZDlWbE51NFk3UFhfaHEzb0RlaHVYMEhuYTRRWUFiZXdmbmZ1MTE2WXl0Vm81YS10WDJCcDVrWDZ3VDZ2WjVWd1pIQU9kaEhaVDZHUGVBM2wwR1BlLXhKUUt2VG1OMFRLT21VUHZSQWZkeU0xRXd0Z1BneG5yeGVMWlhCSWhkMjdr?oc=5",
-      "source": "Google News / launch",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2025-09-25T07:00:00+00:00",
-      "snippet": "IndiGo, SBI Card launch new co-branded credit card for customers Business Standard"
-    },
-    {
-      "uid": "c35b2589b93b",
-      "title": "Amazon Pay and ICICI Bank Renew Partnership, Enhance India’s Most-adopted Co-branded Credit Card - FF News",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdlEwRnNFVTkwOWNMVlh6RU1qbklwX1ZBOFhCWm5nb0QyUXFPRE1QbkxEckVIZUZYTm9INVZVelpacHh5dE9nLWg5Z1lwMWZ4aFpRWDFWUGg1SElReUlqemw0UkdyM2xDTF93M0t5Uy1yWTU2QkJGYmpXNXNCTlZpZHFZSnRvdVlDZXpiYjNubUQ5dDNtZXlMZGxsN0l2TlozZm9Ya3ZMMy15WG9qUjRqdk5aMFFZQTJkQmc?oc=5",
-      "source": "Google News / launch",
-      "issuers": [
-        "ICICI Bank"
-      ],
-      "published": "2025-09-10T07:00:00+00:00",
-      "snippet": "Amazon Pay and ICICI Bank Renew Partnership, Enhance India’s Most-adopted Co-branded Credit Card FF News"
-    },
-    {
-      "uid": "5e7afb7bfa89",
-      "title": "Banking-TieUp: BoM, SBI Card launch co-branded credit card; three variants unveiled - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUXZIN2h3bnZRenhhZjJMWXJsTjdxWE5KX2t2MVN2bzlpckgyRXpUWk14LVdMelBLSEF3NlpiV3RmR2UzeS1PQ0EwOHFmaE1KOFdxVXhCSGZ2QndrWnRIb2NrRTV1eTJXTGRHa296bERzWWZCYi1xYnNIeXNYc0N6Z3BuTnJOSDBhYjZiWXNlZ3hKNTBPNnhubUFob0VURVM5MVQ4TXBCNzVmNTJHVkpnUDA2TG9zTmoyQ2Ffa3hhSmdDZFpfSDNPaENWQ0lvWFg1a0hUeXpkcWt3M2FKWGNqQ21FaTA1M29DR3BuU1ZvM2xQU2xsMVdQdVRB0gH_AUFVX3lxTE1ZeHFsRmxuLUlORkxaQi1zQ1cwMlpOV2FpSXdabHlPN2F5ZFRiakVXSnRmVjRaVnNBUHFEaTZoQlpwbWkwS3c1UTNvMzZWZDdZVG41bHpXYTRkLWY5REJYcVlmSlVhQWNJRXg5SkFaVHZqdjNhcUNoSGpqTVVHVzBpVU5GWWpJZjN2STV2SjZpLWVqZldjWDlkV2pnWHRxRmRKTlRyTEdHZ05famdEQThjY1BtQVplUi1ZMjFXVEhiS1k0V2k4VTZLZ191ZG5vRjJ2WDUzSkJtLVBTdC12UEM0bGstNWUtU1c0ejJoeHdZRkRTUjBjRDlwS2N1TlNvcw?oc=5",
-      "source": "Google News / launch",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2025-08-18T07:00:00+00:00",
-      "snippet": "Banking-TieUp: BoM, SBI Card launch co-branded credit card; three variants unveiled The Times of India"
-    },
-    {
       "uid": "2b0fe3603910",
       "title": "Citi Launches the Citi Strata Elite Credit Card - Citigroup",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSXRWQktXWTlrd2wzeHA2OFRrSnlHOXQ4TEJRSldWNEthSE5zVGFmYzhueGRJemdpZkZSN1R3bWw3MFdhZ3o1bmtJWDR4T1l6RFVGYkdObnN0NGpKQ0JBR0tGOWY4MnZLb3o4dHdNdllLcDNJLUhCcHpyYkYtVFoyeWN2cGczdTNVNHhmZWZrVHhIUjVCbG5Pa1J3bng1VVJJMGc?oc=5",
@@ -304,26 +320,6 @@
       ],
       "published": "2025-07-28T07:00:00+00:00",
       "snippet": "Citi Launches the Citi Strata Elite Credit Card Citigroup"
-    },
-    {
-      "uid": "a8ad01043435",
-      "title": "SBI Card, PhonePe launch new credit card - CNBC TV18",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTHE2UGZacFk5UmgzSlZhX2NZbEFqTFpiY05EN0o1akQyOUxISGNzTlVCRnZZdmZIdDRxQmhFZk55bzJ1bjhiMU4xTVpiMnZKUU9Gai1HeXJiaTgybDkwdHUxeE1Rc2NHdm9IZlBqbTM4a3lFVTZuQXNFVnF5VGluQ2hITkdPejRXUll1NUJTbXBuNE1wZzIzOXV2R3lEc3hnZ2J0aTRpVExFd3ItaGlVeHNLU21raDVpSXJMNkJEWTdtbDdGYzU2Yk4zUG9Ed9IB0wFBVV95cUxPZXRUaVB1VXkwRlpTSk42d1BaS3lvZGZoMWdMU0tqSUI2blQxVEk4emxod2JXLUpzRV9IOUgxZlZyaEx0VU55MUdYXzY4NGFBcXAwMmUyeWtFR2VhWEg1djJxNEQwTW43Mk43ODY3SE8wUU9FQzZ2T1Y3b2t6WW0yUHd2c0pHVndoWFNTNkt2VVpRRkw0NElIanZqa2hMSG8wamNtMkVLSjN3OUVadnVWMmdvVU9SUzh3WkFIZ1pnaDlhdVJjM0VEbjVQNlp5RTZuQ2lz?oc=5",
-      "source": "Google News / launch",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2025-07-22T07:00:00+00:00",
-      "snippet": "SBI Card, PhonePe launch new credit card CNBC TV18"
-    },
-    {
-      "uid": "e53efb630908",
-      "title": "How I flew Business Class to New Zealand using credit card points - Team-BHP",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZjBEb3FpODNKSjFrQmVGWnp1UzJSYkRabUl4SnhuSkN1VzQ4U0tTTGxPLVZ2NDRkYVFWbVg5WTVlbUtPUzVsSzhfYUtnaGZpaDJ6WnZBd3phRUlDbndOaGJpTEdvZzNILWRBYzVYSUFOc0JaNTBvNl9BWGtxQUdFcExSbWszNGI3WlY4SlI2NHdBZHowaU1n0gGcAUFVX3lxTE9FZUozRS1QQTdXeGdueUx1RUNKc01VS1NEM3Q4RVRDVXdGbmJ2NU1pTV9FTEJIMDhoVjdVWkgwaFRTRFZ5Z1RhcElPQkxnRlM0TWxNM2lOSTFnOGNjdWxpT1pkMXR0MngzNENmU3N6UFFQWDFjd1hmWVVrU0hrNUdISThudW1IZzRVc1B0LUZ4aGpxZVRVOHhxb2d1UQ?oc=5",
-      "source": "Google News / devaluation",
-      "issuers": [],
-      "published": "2024-12-31T08:00:00+00:00",
-      "snippet": "How I flew Business Class to New Zealand using credit card points Team-BHP"
     }
   ]
 }

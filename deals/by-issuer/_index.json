@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T03:30:13.838Z",
+  "generated_at": "2026-12-05T11:04:08.004Z",
   "source": "deals.json",
   "issuers": [
     {
@@ -12,15 +12,19 @@
     },
     {
       "slug": "bank-of-baroda",
-      "count": 23
+      "count": 1
+    },
+    {
+      "slug": "federal-bank",
+      "count": 1
     },
     {
       "slug": "hdfc-bank",
-      "count": 172
+      "count": 4
     },
     {
       "slug": "hsbc-india",
-      "count": 14
+      "count": 15
     },
     {
       "slug": "icici-bank",
@@ -28,11 +32,11 @@
     },
     {
       "slug": "kotak-mahindra-bank",
-      "count": 41
+      "count": 43
     },
     {
       "slug": "sbi-card",
-      "count": 2
+      "count": 33
     }
   ]
 }
