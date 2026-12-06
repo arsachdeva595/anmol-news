@@ -1,5 +1,327 @@
 [
   {
+    "uid": "da40a727be13",
+    "title": "Flat ₹4000 Off on Yatra",
+    "url": "https://www.bobcard.co.in/credit-card-offers/travel/flat-4000-off-on-yatra/",
+    "source": "BOBCard Offers",
+    "issuers": [
+      "BOB Financial (BOBCard)"
+    ],
+    "published": "2026-12-06T10:45:03.784681+00:00",
+    "snippet": "Flat ₹4000 Off on Yatra using Visa Infinite Credit Card (Code: VISAINFINITE)",
+    "deal_type": "discount",
+    "offer_category": "Travel Deals",
+    "valid_till": "2027-01-31"
+  },
+  {
+    "uid": "513b730b5889",
+    "title": "₹1000 Off on Surat Diamond",
+    "url": "https://www.bobcard.co.in/credit-card-offers/fashion-and-beauty/1000-off-on-surat-diamond/",
+    "source": "BOBCard Offers",
+    "issuers": [
+      "BOB Financial (BOBCard)"
+    ],
+    "published": "2026-12-06T10:45:03.784681+00:00",
+    "snippet": "Offer Valid till 29th March 2027 (Code: BOBCARD1000)",
+    "deal_type": "discount",
+    "offer_category": "Shopping Deals",
+    "valid_till": "2027-03-29"
+  },
+  {
+    "uid": "e53fc0a91f06",
+    "title": "₹500 Off on Lifestyle",
+    "url": "https://www.bobcard.co.in/credit-card-offers/fashion-and-beauty/500-off-on-lifestyle/",
+    "source": "BOBCard Offers",
+    "issuers": [
+      "BOB Financial (BOBCard)"
+    ],
+    "published": "2026-12-06T10:45:03.784681+00:00",
+    "snippet": "₹500 off on order value ₹2499 and above on RuPay BOBCARD (Code: RUPAYINS500)",
+    "deal_type": "discount",
+    "offer_category": "Shopping Deals",
+    "valid_till": "2027-07-31"
+  },
+  {
+    "uid": "5b2a770feb1c",
+    "title": "50% discount in making charge in diamond jewellery",
+    "url": "https://www.bobcard.co.in/credit-card-offers/fashion-and-beauty/50-discount-in-making-charge-in-diamond-jewellery/",
+    "source": "BOBCard Offers",
+    "issuers": [
+      "BOB Financial (BOBCard)"
+    ],
+    "published": "2026-12-06T10:45:03.784681+00:00",
+    "snippet": "50% discount in making charge in diamond jewellery on RuPay BOBCARD (Code: RUPAYSENCODIA)",
+    "deal_type": "discount",
+    "offer_category": "Shopping Deals",
+    "valid_till": "2027-07-31"
+  },
+  {
+    "uid": "8d956a9672da",
+    "title": "Flat ₹175 Off on Swiggy Instamart",
+    "url": "https://www.bobcard.co.in/credit-card-offers/grocery/flat-75-off-on-swiggy-instamart/",
+    "source": "BOBCard Offers",
+    "issuers": [
+      "BOB Financial (BOBCard)"
+    ],
+    "published": "2026-12-06T10:45:03.784681+00:00",
+    "snippet": "Offer valid on Friday, Saturday & Sunday | Till 27th Dec 2026 (Code: BOBCARD75)",
+    "deal_type": "discount",
+    "offer_category": "Dining & Food Deals",
+    "valid_till": "2026-12-27"
+  },
+  {
+    "uid": "44ab20bb8dee",
+    "title": "Everyday Essentials Sale",
+    "url": "https://www.bobcard.co.in/credit-card-offers/grocery/everyday-essentials-sale/",
+    "source": "BOBCard Offers",
+    "issuers": [
+      "BOB Financial (BOBCard)"
+    ],
+    "published": "2026-12-06T10:45:03.784681+00:00",
+    "snippet": "From pantry picks to party prep — save more with BOBCARD",
+    "deal_type": "discount",
+    "offer_category": "Exclusive Discounts",
+    "valid_till": "2026-12-31"
+  },
+  {
+    "uid": "7cdfc8af5b57",
+    "title": "Flat 20% Off",
+    "url": "https://www.bobcard.co.in/credit-card-offers/online-shopping/flat-20-off-on-fnp-visa/",
+    "source": "BOBCard Offers",
+    "issuers": [
+      "BOB Financial (BOBCard)"
+    ],
+    "published": "2026-12-06T10:45:03.784681+00:00",
+    "snippet": "Flat 20% off on a minimum transaction of ₹ 1299 at FnP online store using your Visa BOBCARD (Code: VISAFNP20)",
+    "deal_type": "discount",
+    "offer_category": "Exclusive Discounts",
+    "valid_till": "2026-12-31"
+  },
+  {
+    "uid": "410c618a0313",
+    "title": "₹1000 Off on Surat Diamond",
+    "url": "https://www.bobcard.co.in/credit-card-offers/lifestyle/1000-off-on-surat-diamond/",
+    "source": "BOBCard Offers",
+    "issuers": [
+      "BOB Financial (BOBCard)"
+    ],
+    "published": "2026-12-06T10:45:03.784681+00:00",
+    "snippet": "Offer Valid till 29th March 2027 (Code: BOBCARD1000)",
+    "deal_type": "discount",
+    "offer_category": "Shopping Deals",
+    "valid_till": "2027-03-29"
+  },
+  {
+    "uid": "20b31fb54c85",
+    "title": "Up to 22.5% Cashback",
+    "url": "https://www.bobcard.co.in/credit-card-offers/electronics-and-others/up-to-225-cashback-on-panasonic/",
+    "source": "BOBCard Offers",
+    "issuers": [
+      "BOB Financial (BOBCard)"
+    ],
+    "published": "2026-12-06T10:45:03.784681+00:00",
+    "snippet": "Avail on BOBCARD EMI | Valid till 31st Dec 2026",
+    "deal_type": "cashback",
+    "offer_category": "Exclusive Discounts",
+    "valid_till": "2026-12-31"
+  },
+  {
+    "uid": "680e0d888e84",
+    "title": "Up to 26% cashback on LG",
+    "url": "https://www.bobcard.co.in/credit-card-offers/electronics-and-others/up-to-26-cashback-on-lg/",
+    "source": "BOBCard Offers",
+    "issuers": [
+      "BOB Financial (BOBCard)"
+    ],
+    "published": "2026-12-06T10:45:03.784681+00:00",
+    "snippet": "Applicable on BOBCARD EMI | Valid till 31st Dec 2026",
+    "deal_type": "cashback",
+    "offer_category": "Electronics Deals",
+    "valid_till": "2026-12-31"
+  },
+  {
+    "uid": "2a64efaaa3f8",
+    "title": "Up to 5% Cashback on Nikon",
+    "url": "https://www.bobcard.co.in/credit-card-offers/electronics-and-others/up-to-5-cashback-on-nikon/",
+    "source": "BOBCard Offers",
+    "issuers": [
+      "BOB Financial (BOBCard)"
+    ],
+    "published": "2026-12-06T10:45:03.784681+00:00",
+    "snippet": "Applicable on BOBCARD EMI | Valid till 31st Dec 2026",
+    "deal_type": "cashback",
+    "offer_category": "Electronics Deals",
+    "valid_till": "2026-12-31"
+  },
+  {
+    "uid": "069c60ece96b",
+    "title": "5% Instant Cashback on Hitachi",
+    "url": "https://www.bobcard.co.in/credit-card-offers/electronics-and-others/5-instant-cashback-on-hitachi/",
+    "source": "BOBCard Offers",
+    "issuers": [
+      "BOB Financial (BOBCard)"
+    ],
+    "published": "2026-12-06T10:45:03.784681+00:00",
+    "snippet": "Applicable on BOBCARD EMI | Valid till 31st Dec 2026",
+    "deal_type": "cashback",
+    "offer_category": "Exclusive Discounts",
+    "valid_till": "2026-12-31"
+  },
+  {
+    "uid": "8dd693d1d87e",
+    "title": "Up to 27.5% Instant Cashback on Samsung",
+    "url": "https://www.bobcard.co.in/credit-card-offers/electronics-and-others/up-to-275-cashback-on-samsung/",
+    "source": "BOBCard Offers",
+    "issuers": [
+      "BOB Financial (BOBCard)"
+    ],
+    "published": "2026-12-06T10:45:03.784681+00:00",
+    "snippet": "Applicable on BOBCARD EMI | Valid till 31st Dec 2026",
+    "deal_type": "cashback",
+    "offer_category": "Electronics Deals",
+    "valid_till": "2026-12-31"
+  },
+  {
+    "uid": "f4ab55e8d3f5",
+    "title": "Up to 10% Instant Cashback on TCL",
+    "url": "https://www.bobcard.co.in/credit-card-offers/electronics-and-others/up-to-10-instant-cashback-on-tcl/",
+    "source": "BOBCard Offers",
+    "issuers": [
+      "BOB Financial (BOBCard)"
+    ],
+    "published": "2026-12-06T10:45:03.784681+00:00",
+    "snippet": "Avail on BOBCARD EMI | Valid till 31st Dec 2026",
+    "deal_type": "cashback",
+    "offer_category": "Electronics Deals",
+    "valid_till": "2026-12-31"
+  },
+  {
+    "uid": "fb5124b22372",
+    "title": "Flat 15% Off on JBL Bestsellers",
+    "url": "https://www.bobcard.co.in/credit-card-offers/electronics-and-others/flat-15-off-on-jbl-bestsellers/",
+    "source": "BOBCard Offers",
+    "issuers": [
+      "BOB Financial (BOBCard)"
+    ],
+    "published": "2026-12-06T10:45:03.784681+00:00",
+    "snippet": "Flat 15% off on JBL bestsellers on RuPay BOBCARD (Code: JBLTRDYTRUPAY15)",
+    "deal_type": "discount",
+    "offer_category": "Electronics Deals",
+    "valid_till": "2027-07-31"
+  },
+  {
+    "uid": "eedc42461c7c",
+    "title": "Upto 20% cashback on Eureka Forbes",
+    "url": "https://www.bobcard.co.in/credit-card-offers/electronics-and-others/upto-20-cashback-on-eureka-forbes/",
+    "source": "BOBCard Offers",
+    "issuers": [
+      "BOB Financial (BOBCard)"
+    ],
+    "published": "2026-12-06T10:45:03.784681+00:00",
+    "snippet": "Avail on BOBCARD EMI | Valid till 31st Dec 2026",
+    "deal_type": "cashback",
+    "offer_category": "Electronics Deals",
+    "valid_till": "2026-12-31"
+  },
+  {
+    "uid": "673832d340cc",
+    "title": "Up to 17.5% cashback Whirlpool",
+    "url": "https://www.bobcard.co.in/credit-card-offers/electronics-and-others/up-to-175-cashback-whirlpool/",
+    "source": "BOBCard Offers",
+    "issuers": [
+      "BOB Financial (BOBCard)"
+    ],
+    "published": "2026-12-06T10:45:03.784681+00:00",
+    "snippet": "Avail on BOBCARD EMI | Valid till 31st Dec 2026",
+    "deal_type": "cashback",
+    "offer_category": "Electronics Deals",
+    "valid_till": "2026-12-31"
+  },
+  {
+    "uid": "ae1a1dc1c245",
+    "title": "Cashback up to ₹55,000 on Sony",
+    "url": "https://www.bobcard.co.in/credit-card-offers/electronics-and-others/cashback-up-to-55-000-on-sony/",
+    "source": "BOBCard Offers",
+    "issuers": [
+      "BOB Financial (BOBCard)"
+    ],
+    "published": "2026-12-06T10:45:03.784681+00:00",
+    "snippet": "Applicable on BOBCARD EMI | Valid till 31st Dec 2026",
+    "deal_type": "cashback",
+    "offer_category": "Electronics Deals",
+    "valid_till": "2026-12-31"
+  },
+  {
+    "uid": "f61ab7c2bc19",
+    "title": "5% Instant Cashback on Canon",
+    "url": "https://www.bobcard.co.in/credit-card-offers/electronics-and-others/5-instant-cashback-on-canon/",
+    "source": "BOBCard Offers",
+    "issuers": [
+      "BOB Financial (BOBCard)"
+    ],
+    "published": "2026-12-06T10:45:03.784681+00:00",
+    "snippet": "Applicable on BOBCARD EMI | Valid till 31st Dec 2026",
+    "deal_type": "cashback",
+    "offer_category": "Electronics Deals",
+    "valid_till": "2026-12-31"
+  },
+  {
+    "uid": "0b3d79060acf",
+    "title": "Instant Cashback up to ₹2,500 on Livpure",
+    "url": "https://www.bobcard.co.in/credit-card-offers/electronics-and-others/instant-cashback-up-to-2-500-on-livpure/",
+    "source": "BOBCard Offers",
+    "issuers": [
+      "BOB Financial (BOBCard)"
+    ],
+    "published": "2026-12-06T10:45:03.784681+00:00",
+    "snippet": "Applicable on BOBCARD EMI | Valid till 31st Dec 2026",
+    "deal_type": "cashback",
+    "offer_category": "Exclusive Discounts",
+    "valid_till": "2026-12-31"
+  },
+  {
+    "uid": "33b49f6aea49",
+    "title": "10% Off on Swiggy",
+    "url": "https://www.bobcard.co.in/credit-card-offers/food/10-off-on-swiggy/",
+    "source": "BOBCard Offers",
+    "issuers": [
+      "BOB Financial (BOBCard)"
+    ],
+    "published": "2026-12-06T10:45:03.784681+00:00",
+    "snippet": "Offer applicable on Friday, Saturday & Sunday | Valid till 27th Dec 2026 (Code: BOBCARD100)",
+    "deal_type": "discount",
+    "offer_category": "Dining & Food Deals",
+    "valid_till": "2026-12-27"
+  },
+  {
+    "uid": "5054d550dbca",
+    "title": "Flat ₹120 Off",
+    "url": "https://www.bobcard.co.in/credit-card-offers/food/flat-120-off-goodbowl/",
+    "source": "BOBCard Offers",
+    "issuers": [
+      "BOB Financial (BOBCard)"
+    ],
+    "published": "2026-12-06T10:45:03.784681+00:00",
+    "snippet": "Flat ₹120 off on Minimum Orders Value of ₹249 & Above on Mastercard BOBCARD (Code: MCGB100)",
+    "deal_type": "discount",
+    "offer_category": "Exclusive Discounts",
+    "valid_till": "2026-12-31"
+  },
+  {
+    "uid": "4a8ba04aabde",
+    "title": "Save upto Rs.100 on Paytm Bill Payments",
+    "url": "https://www.bobcard.co.in/credit-card-offers/recharge-and-bill-payment/save-upto-rs100-on-paytm-bill-payments/",
+    "source": "BOBCard Offers",
+    "issuers": [
+      "BOB Financial (BOBCard)"
+    ],
+    "published": "2026-12-06T10:45:03.784681+00:00",
+    "snippet": "Offer valid till 31st Dec 2026 only on Visa BOBCARD (Code: VISAPLATINUMCC)",
+    "deal_type": "benefit",
+    "offer_category": "Exclusive Discounts",
+    "valid_till": "2026-12-31"
+  },
+  {
     "uid": "76dfefa58ee2",
     "title": "BOBCARD Changes from 5 January 2027: Eterna Milestone Now Needs ₹8 Lakh, ₹99 Redemption Fee, No Points on EMI",
     "url": "https://spendwisely.in/bobcard-changes-january-2027-eterna-milestone/",
