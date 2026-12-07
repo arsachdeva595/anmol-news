@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:45:15.607522+00:00",
+  "generated_at": "2026-12-07T11:57:58.493937+00:00",
   "count": 44,
   "devaluations": [
     {
@@ -10,9 +10,31 @@
       "issuers": [
         "HSBC"
       ],
-      "published": "2026-12-06T10:45:03.784681+00:00",
+      "published": "2026-12-07T11:57:22.668522+00:00",
       "snippet": "Get up to 10X accelerated reward points when you spend over INR10,000.",
       "severity": "major"
+    },
+    {
+      "uid": "2bf58560abd0",
+      "title": "Earn Up to 20% Rewards on International Spends with Your Visa Credit Card",
+      "url": "https://cardinsider.com/blog/rewards-international-spends-visa-power-travel/",
+      "source": "CardInsider",
+      "issuers": [],
+      "published": "2026-12-07T09:30:54+00:00",
+      "snippet": "There have hardly been any offers as rewarding as the Visa Power Travel offer in recent times. Until 30 September 2026, the offer followed a different structure, whereas from October onwards, Visa Power Travel has taken a completely different and more offline-focused approach towards rewards. Regard",
+      "severity": "major"
+    },
+    {
+      "uid": "1934abb822fb",
+      "title": "BOBCARD Credit Card Devaluation: 7 Major Changes Coming Into Effect From January 5, 2027",
+      "url": "https://cardinsider.com/blog/bobcard-credit-card-changes-january-2027/",
+      "source": "CardInsider",
+      "issuers": [
+        "BOB Financial (BOBCard)"
+      ],
+      "published": "2026-12-07T09:00:40+00:00",
+      "snippet": "Credit card devaluations and benefit revisions have become the norm these days, with new changes being announced almost every other day. Unfortunately, most of these changes tend to reduce the overall value cardholders derive from their credit cards. While some devaluations can significantly impact ",
+      "severity": "critical"
     },
     {
       "uid": "9210d865ec4d",
@@ -23,20 +45,6 @@
       "published": "2026-12-04T15:11:36+00:00",
       "snippet": "From 1 February 2027 Equitas Selfe, Tiga and PowerMiles points lose up to 50% of their value, and from 1 April 2027 the Diamond tier loses its 0% forex mark-up, most golf and the free flight and hotel night. Tier-wise numbers and what to do. The post Equitas Credit Card Devaluation 2027: Selfe, Tiga",
       "severity": "critical"
-    },
-    {
-      "uid": "814382a9d14b",
-      "title": "Credit Card Rule Change In December: SBI, Axis, HDFC and ICICI Revise Usage Charges and Benefits; Check How It Will Affect You - Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNWW5EeEZpUTZnZnpxSGZ4dl9PMVVicml4VTRONVVqSTV3c1dGOGhfTzladWlhTUdOMXR2eUV5WTZBN1YxcG1Hd3pmN3gzWUNpcExnUjQzQ2l6VjJ1Yjk4OE83OTlkRUZMbkVtZVd6azVna2NxVXZEeVczdGFDMXJzNm5rZ2JtZzRsT2dvR1VVbU5CV2ktVklKMWpfUzdfNHA1THd4TEs2WEdyeEZDcVIwOHdCaE94eWlCY2VmQjNQSWhYeFh6SUpsRWlBc1dfTHB2a08waWJMaHJGVktfUWxFb0ZwQ3FDOFNicXlQaTdWcUp4Y2s3dlhyX0RMQU1aNjB2OFVkSUhPSS1LNHlZcU8xaE9ia9IBkwJBVV95cUxNWW5EeEZpUTZnZnpxSGZ4dl9PMVVicml4VTRONVVqSTV3c1dGOGhfTzladWlhTUdOMXR2eUV5WTZBN1YxcG1Hd3pmN3gzWUNpcExnUjQzQ2l6VjJ1Yjk4OE83OTlkRUZMbkVtZVd6azVna2NxVXZEeVczdGFDMXJzNm5rZ2JtZzRsT2dvR1VVbU5CV2ktVklKMWpfUzdfNHA1THd4TEs2WEdyeEZDcVIwOHdCaE94eWlCY2VmQjNQSWhYeFh6SUpsRWlBc1dfTHB2a08waWJMaHJGVktfUWxFb0ZwQ3FDOFNicXlQaTdWcUp4Y2s3dlhyX0RMQU1aNjB2OFVkSUhPSS1LNHlZcU8xaE9iaw?oc=5",
-      "source": "Google News / devaluation",
-      "issuers": [
-        "HDFC",
-        "Axis Bank",
-        "ICICI Bank"
-      ],
-      "published": "2026-12-03T05:32:51+00:00",
-      "snippet": "Credit Card Rule Change In December: SBI, Axis, HDFC and ICICI Revise Usage Charges and Benefits; Check How It Will Affect You Jagran Josh",
-      "severity": "major"
     },
     {
       "uid": "07409c873d15",
@@ -56,7 +64,7 @@
       "uid": "10e8a7f822bd",
       "title": "Credit card lounge access at airports: Spend limits, visit caps and rules travellers must check before flying - The Times of India",
       "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQTmMxWWFWakdIWjlqb1g0S0puWHBHeFFZRWJPSUw2c1RpcWw2TThzLXpkSFkzeHdDSlVBOEpxM3d3SldlR3FMWk1YbzNOVU1ISnV5c0cyR0hKd1pidWc0ek9QT0dTUVNucHBNRHNlUFI5c1AzamZUUTBxNUhndkYtM3lfLWJCNmFXaTBkQnJXMVY2SWp2U0IxdTlxak04YUFSeHNySzBZSncwVDE2QVhUYjVVMXBVQ3JMeHA2cDgxLTdiRE9oVHA3akdLbXJOMkVhX2lqX0VJbDcyNEpOazloSVAwUUNCek5xdVQyc2VtNV9sT09jSDBLY2ExWjJMRXVTbGUwTXh0Y1k4UGE1LUx4aXl3bnhkQzRiRG0ybGZB?oc=5",
-      "source": "Google News / offer",
+      "source": "Google News / benefit",
       "issuers": [],
       "published": "2026-12-02T15:40:00+00:00",
       "snippet": "Credit card lounge access at airports: Spend limits, visit caps and rules travellers must check before flying The Times of India",
@@ -147,18 +155,6 @@
       "severity": "critical"
     },
     {
-      "uid": "bd5e2856372e",
-      "title": "Axis Bank announces massive Magnus for Burgundy devaluation: Lower rewards, reduced miles transfers and INR 40,000 annual fee in 2027",
-      "url": "https://livefromalounge.com/axis-bank-announces-massive-magnus-for-burgundy-devaluation-lower-rewards-reduced-miles-transfers-and-inr-40000-annual-fee-in-2027/",
-      "source": "LiveFromALounge",
-      "issuers": [
-        "Axis Bank"
-      ],
-      "published": "2026-12-01T14:41:37+00:00",
-      "snippet": "And Magnus for Burgundy is now transforming. Here are the details of the devaluations coming in 2027. The post Axis Bank announces massive Magnus for Burgundy devaluation: Lower rewards, reduced miles transfers and INR 40,000 annual fee in 2027 appeared first on Live From A Lounge .",
-      "severity": "critical"
-    },
-    {
       "uid": "70c1bda14a0f",
       "title": "Axis Bank announces massive Magnus for Burgundy devaluation: Lower rewards, reduced miles transfers and INR 40,000 annual fee in 2027 - Live From A Lounge",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSmJQXzVkcHdfTXRNN0h1YzZybFdQZlhYSWNsdG9qTlk2Yl82YWNKaG1UQi04RGYxaVFqUk12Y2pvNnlOd1g4cVkzcXVHbUU4dGxhNjFFeWdWYUVPOUxHQ2lNTWd6cS13RjJCM0E4Wk5SN3hfWkVFal95ckoySTg3cnNpSVpFaDd1WTZxOUNjZDhqVnJoZmZHdTV6dHhkS3VGQWU1dUFkSXVMbHB1T3liOU5SVS1MSzN4Q0ppV1E5UlBpNXhRZE1xcC1JVXpfM2x2bmI3Q3N6N0lub2ctT0hVWWFvVnd6dW92dXVjcHp5VEo?oc=5",
@@ -194,18 +190,6 @@
       "published": "2026-11-30T15:21:13+00:00",
       "snippet": "Credit card rule changes in December: SBI, ICICI, Axis, HDFC and RBL revise fees, rewards and complimentary benefits Livemint",
       "severity": "major"
-    },
-    {
-      "uid": "1d652e9f49ee",
-      "title": "IndusInd Bank Avios Credit Card Changes New ₹4 Lakh Milestone Benefit, Meet & Greet Benefit Discontinued",
-      "url": "https://cardinsider.com/blog/indusind-avios-credit-card-changes-2026/",
-      "source": "CardInsider",
-      "issuers": [
-        "IndusInd Bank"
-      ],
-      "published": "2026-11-30T11:20:48+00:00",
-      "snippet": "For the longest time, the IndusInd Bank Avios Credit Card has been a go-to choice for those looking for a dedicated co-branded airline credit card. With its low forex markup, complimentary Meet & Greet benefits, attractive milestone rewards and rewarding welcome benefits, the card has offered a comp",
-      "severity": "critical"
     },
     {
       "uid": "35da3988481a",
@@ -260,32 +244,6 @@
       "published": "2026-08-25T07:00:00+00:00",
       "snippet": "Credit card rewards get harder to earn: The major devaluations of 2026 Moneycontrol.com",
       "severity": "critical"
-    },
-    {
-      "uid": "389c889d7876",
-      "title": "Axis Bank credit card rule changes: Check new charges, revised lounge access and reward rules from August 28, 2026 - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNaHR4TEZLYThuVkdreUxKeWpMNUxuZTRkQjVOb0dIeXBOYjVsM3d6M1FxaGFLUDh1Z1FIcWxCVUREZTlKMTZqeG0tY0I1eF9XZUdLWTJjZXdVQ3FYVGgydEMzd3hmRmpYWDJFOGtGYkQxbEJDLUVFZ2NfVG1rYmJWME5TOUN2Yll1MWFWQk1NR0dsb05qY0piN3lBUVQ5Z05iUFJQYkU3TVJ6OUxDZUxPSW9NWm0yQkNKZzliVzFQamJ1VVhIeUV2WkcwTGp4b2hONFo2clhYVE9ySkxPdTlpUUYwcXVUeU5XcUpoOXVGRFlYUWJmMUFFNEZiSVVoUnZXWmNxSU9EYk5uVnVOZFZmb0RmLVVpQnBYUlFXa1V3VVRnczRSWTNOOE9HQk1lY2NMM2c?oc=5",
-      "source": "Google News / devaluation",
-      "issuers": [
-        "Axis Bank"
-      ],
-      "published": "2026-08-21T07:00:00+00:00",
-      "snippet": "Axis Bank credit card rule changes: Check new charges, revised lounge access and reward rules from August 28, 2026 The Economic Times",
-      "severity": "major"
-    },
-    {
-      "uid": "59ba26883f00",
-      "title": "Debit card, credit card, cash and IMPS charges revised: What Axis, Kotak and IndusInd customers need to know? - The Financial Express",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTURxb0xLeFRuSHczOF80NW9aUTFsbXlTbDFSYkFCcXFnUXVRcHJzbThiQWJEeFNoZFotanNHVFM5SzNMZ3puQXoyR1NGREdFdEIzOUJYWTFXS0JWN3hlZkkyeHNIVjhNVTJORmVtcFhzS09wbHBtSHkySnI1MHBxNi16Z3NVbW44bnlKNnpSX1F4Z0xhVlRqOUdxV2dTX2ZMX2F2UjQ2N0hjN09JMnV2cS1keXlPWDRlOU1zQU1iZHRJc3BOLXhiaE9YZ1l5OElQSmFNUnRsT3BycktTMkctSDY4dHdyWWPSAe4BQVVfeXFMTzJ0Y0RqN3NXY0FBQXFUNzBvZVI3TGhSQU1LLW1FdHY3a0l4Qy1JcWRKYzhqYUQzNGlkSU53RzZzaWNtR0VnZFQwejdHcDdwTnpoWmhsejh2RHozbEZrd3hVQU1iNXlGU3VyQlliOWM2Ql8wclZBSy1XbFhZSXBnY3NPZjkxekR6MGxLWHBERVVMRmFTZVM4WUZ4OGd5UFRIRlBId0FnN2RXQjZZVFFTdXpYMWs1X1lxaW5JZmdRQlRTdzlGVmluV3BCOU1MMWY0V2pBS0x6Vzk3c2c2bHFRbjRSWDVxeFpDd01nbm44Zw?oc=5",
-      "source": "Google News / devaluation",
-      "issuers": [
-        "Axis Bank",
-        "IndusInd Bank",
-        "Kotak"
-      ],
-      "published": "2026-08-21T07:00:00+00:00",
-      "snippet": "Debit card, credit card, cash and IMPS charges revised: What Axis, Kotak and IndusInd customers need to know? The Financial Express",
-      "severity": "major"
     },
     {
       "uid": "c7c04d6b5852",
@@ -406,6 +364,16 @@
       "severity": "critical"
     },
     {
+      "uid": "a25b568788f2",
+      "title": "Is The Golden Era Of Credit Card Ending? Why Banks Are Cutting Cashback And Lounge Access - News18",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNS21pbndibS1jVlQxRmZCbUUxMnh5ZGEzM01pay1oLTVDcFotc3NxeE9CRTgwY3QtQmkyb2lrRldqRk1KcGhjNjBQaGV2TkRXaGotX3kwaUQ2Q0V0WE9GYk52X0pyWm94SXJId0pSQ1lYVll6TVpYSGNPbC1sTUVtSVRDQzhmMW5KUE1BOEpFdlVqaUU3UnRGTUxIZWFlMmNlQnhvQWdHWHJEU2dDMnZ0a0g5TU5jcllrcUtnRE5LYTlib25lT1NPRW0zbmkyTktzRUEzRzZpdnFQNG5pWFVELTAyei13SndKdjJv0gHwAUFVX3lxTE0xQ2dWVGpBRlg0ZElxMkxmOXE1a2p5a2ptc3NhLXNpZXEwT09fQ3Vfa2lveUpxRHNzRUZqdkhBc0FBNnhZVVdwX1o2aU1VNDMxZWwtcEdzX2d3SFdBZ0ZUNlZlRHYtdWQ2dGszTTdEZUpDV2NCWGJ4VElOakN0WG5yLTNOckhTNlF3VlRfb181RExvdlQ1VlAyaG9DeWhJOEF4cks4SGNWMUdTMmtCWm9EN3FET2tVclJCSkg1c29LUThKYWdqQWpRUjg5TE9fYkJUazQwUUN2V3NPYzlNeTdaREhwRzZXbkpITmdHNzhjSQ?oc=5",
+      "source": "Google News / offer",
+      "issuers": [],
+      "published": "2026-05-28T07:00:00+00:00",
+      "snippet": "Is The Golden Era Of Credit Card Ending? Why Banks Are Cutting Cashback And Lounge Access News18",
+      "severity": "critical"
+    },
+    {
       "uid": "056d24fc97c5",
       "title": "HDFC Bank credit cards just got devalued: What Regalia Gold, Diners Privilege users should know - CNBC TV18",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUjItMEVVd2dGdlZfbTVXNldaQVFUTW00ZC1kZTVMdnlCTng3eGlFNXJUb3V5Y2lIcWozSzFwWll0WmlvOUptbWMtc2ZKSkU3Y1B3Zjdzcy1fY0hBT0ZMNEE3WUVzWHZDM2JRMDAydFJQczFONVdHakM0Vk5CQ0tUUnhWaUhyQWs0ekhGVld5UnliNDNSbmlSSElxUnBFcERIX1AxY25OanpjMXFkc1ZPc2dQbjJzTF92a004bkF2dHZzMFlubGdfLXp30gHPAUFVX3lxTFBwZzIxWklwbTdETko2clBweVM1RGZ6V3BhZjJZamszeHl6dlRsS05xQy1oRkEwYTdydjIwS2VXaWY5V0cyN29BTXpDdW5qdF93cEZnM3BpUjdtdDBMZkJiNjU2c0NXWE16elo0TmE0Y0lHVVdMT1dScThZc2o1YklRQU1EVGhGd0VKOHBKWUsyUENVMkJqU2RaQ0lBSVROQVQ3MWVLWERTNFplTHAyMkZiWlZwT2FSaUlLcDZyU0d3ZnBDWnZWS2oxeS1rNXZyVQ?oc=5",
@@ -430,6 +398,18 @@
       "severity": "critical"
     },
     {
+      "uid": "ba8476c40031",
+      "title": "HDFC Bank Regalia Gold and Diners credit card benefits revised. Details here - Livemint Money",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObTR6Q0sxSlFEV3V6TldraVRnY2NENTdtbjdmUVR1cDZMWDg2RWJkNWVFMDZuSzZ2bGMwYkFYWkRHQmNxVDN6c2oyRG5yT0drUEUxcURrYXVCZThWUG9qd2FPOGNUckhXZ3pCNThQejJiVWxmcHM4S2VWU2dMaTNNTndhcGh0aWFZNVlzUWFmR1dwMDl3WVNkRktqbEFJeG5jUUozdm9nS0xsczEwa0tONzNKcHRnaVNYS01wU05kVWZaUWhRcWxKMmRsZWlEUFc3UWx5czh4eEw0S00?oc=5",
+      "source": "Google News / devaluation",
+      "issuers": [
+        "HDFC"
+      ],
+      "published": "2026-04-07T07:00:00+00:00",
+      "snippet": "HDFC Bank Regalia Gold and Diners credit card benefits revised. Details here Livemint Money",
+      "severity": "major"
+    },
+    {
       "uid": "fd3b6890bf8e",
       "title": "Credit card rule changes from April: Full list of cashback, fees and rewards updates - CNBC TV18",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOW1aN1ctcV82Rnl3dWVrbGN4c3B2cVlXVzBKb1oydTJadDNRcmMyZldxQkhPcjUwNnBVUkFxTGExcU9zS0YwQkhTa2xnMEhtZlp4OEV5bGtSSWpTdTJaZDBVdDI2bGd4T3lmRWFEcXEtVHptLXJlZHRMNmtQd29ycHljNmxabFl5cUFUS3JGU2VhWXZMeVhjT0xWVTJpMkZjYUx1NmRPQjk1Qjg1WHJJS25UNUZadFRjXzJ3OGd3V1ZrMkJ3RWdpN0V0a0dQckw3MzhURU5nU2NJOGJRX3I3QjRXcDZjWDDSAewBQVVfeXFMTl9jVlM3RDZOVmxxTWlEMTZidTR2X3plUE12SmRzd3I3QWdmYklrWk5sZ3kxelZKNHlSeE1GS3NPemxZSEE2S083aVNGNEQwSzFLX3pCRzNQT3lvZmczR0NxN01yNmhIalZHc2x2NzcwQ0dTaTRCb3hydW9lcnBHbk9EVGxQNzZuSG5FbGRwTmt2X2RmRlIyU21zWnU2RGNuLW1MNlFSdTZ2dnV1MkpKQVE5MkJZa1RsbXRNcDJHQkhFdkY1TnJWWVlpM3paY09yN2RuSk5lQUU2emV4Z3NsNDJnOWY4aXA3MXJmOVk?oc=5",
@@ -437,18 +417,6 @@
       "issuers": [],
       "published": "2026-03-13T07:00:00+00:00",
       "snippet": "Credit card rule changes from April: Full list of cashback, fees and rewards updates CNBC TV18",
-      "severity": "major"
-    },
-    {
-      "uid": "bd3baeb9f1c8",
-      "title": "Airtel Axis Bank credit card: Lounge access ends, cashback rules revised - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOV2NHVzVRSDZ6djZqQ2QyVlhjS01LQW1BN0ZxMGNNWDh5eGdDTnl6NHRXTzI2TWNJRDZqOXhrbE5MOVNRRHRGem5ubk9YX1hJOHJfdzVuZlNvS0QtOVBwT3dsWnFidEk1RTM3eWJycGVLemViYVE1RnpRNW1FU2xDZFhETTd1TFJYR1Q3a0VCRHVsWE0xUzZ1THJEMElJSXdPSXV3a2tCam02R0c1dUpWb1N4cEl6V24wVFJXMjNQSmlFVDludElFcXdhQ0h1c1B2c1BXdmJMdTJMcEZwNjY1OU0yd9IB6AFBVV95cUxQRkJBbG5VZEtVV2lVLXRGb1FWVFF0MTBzcEtUc0k4V2tlLVZjbktGbjMtOXBfWDhFSE9zYXBuNTR6RF95UG84YmtzV1R5RVZUUHVXSUhUZ2w2WC1Ec0pEenRiX1JzVzI5RlJRQk9aRWxtODd0SGMwLXV4S1lSM2xCNWtIZGhSaFZFZUhJWWJiME5Cbkh4am5ia09hdlkyc3JTajA4cDBxcXZ0SExFSkRxNTI0MkZ4MWM1cFdrUDhzTnFQamkydVN5V2hNUk1hQVJtem9IZ2Q2QWhZVldHRXN5ajAtdnpUZGxf?oc=5",
-      "source": "Google News / devaluation",
-      "issuers": [
-        "Axis Bank"
-      ],
-      "published": "2026-03-11T07:00:00+00:00",
-      "snippet": "Airtel Axis Bank credit card: Lounge access ends, cashback rules revised Business Standard",
       "severity": "major"
     },
     {
@@ -462,6 +430,18 @@
       "published": "2026-03-11T07:00:00+00:00",
       "snippet": "Airtel Axis Bank Credit Card new rules from April 12: Cashback caps revised, lounge access removed CNBC TV18",
       "severity": "critical"
+    },
+    {
+      "uid": "bd3baeb9f1c8",
+      "title": "Airtel Axis Bank credit card: Lounge access ends, cashback rules revised - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOV2NHVzVRSDZ6djZqQ2QyVlhjS01LQW1BN0ZxMGNNWDh5eGdDTnl6NHRXTzI2TWNJRDZqOXhrbE5MOVNRRHRGem5ubk9YX1hJOHJfdzVuZlNvS0QtOVBwT3dsWnFidEk1RTM3eWJycGVLemViYVE1RnpRNW1FU2xDZFhETTd1TFJYR1Q3a0VCRHVsWE0xUzZ1THJEMElJSXdPSXV3a2tCam02R0c1dUpWb1N4cEl6V24wVFJXMjNQSmlFVDludElFcXdhQ0h1c1B2c1BXdmJMdTJMcEZwNjY1OU0yd9IB6AFBVV95cUxQRkJBbG5VZEtVV2lVLXRGb1FWVFF0MTBzcEtUc0k4V2tlLVZjbktGbjMtOXBfWDhFSE9zYXBuNTR6RF95UG84YmtzV1R5RVZUUHVXSUhUZ2w2WC1Ec0pEenRiX1JzVzI5RlJRQk9aRWxtODd0SGMwLXV4S1lSM2xCNWtIZGhSaFZFZUhJWWJiME5Cbkh4am5ia09hdlkyc3JTajA4cDBxcXZ0SExFSkRxNTI0MkZ4MWM1cFdrUDhzTnFQamkydVN5V2hNUk1hQVJtem9IZ2Q2QWhZVldHRXN5ajAtdnpUZGxf?oc=5",
+      "source": "Google News / devaluation",
+      "issuers": [
+        "Axis Bank"
+      ],
+      "published": "2026-03-11T07:00:00+00:00",
+      "snippet": "Airtel Axis Bank credit card: Lounge access ends, cashback rules revised Business Standard",
+      "severity": "major"
     },
     {
       "uid": "fe5bc2719360",
@@ -497,6 +477,18 @@
       "published": "2024-04-12T07:00:00+00:00",
       "snippet": "Axis Bank and IDFC set to devalue popular credit cards: what does it mean? Upstox",
       "severity": "critical"
+    },
+    {
+      "uid": "17383bad2461",
+      "title": "Axis Magnus Credit Card changes: Reward points revision from April 20, new lounge access rules from May 1 - CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX0Y1Z1VKRzZlbUM0WmJaaXF0MFMxZDNMQzdKQVZoSE5CLVpRZXZGTDBLSFlWY2p4RC1zUzl2NTV3ZUdVUkt5a0llaTFza2MteW81WmN6MldILWxZR1ZIV1dVdEVsdFRQZ3A3M2hJdkNFam5LXzY2angzWVlPWkNBS3hjWGJVUHIxT2F1Z3RjN0REZ3Y0SG5BTXotekxYRUQtTy1yYXZyS25MTVFPNHpGaGN6MDI5cFF1Sjc5dEdZbjE3RXI5T0Joa191akRzX2lrZnBmTVZiV1NjeFXSAeABQVVfeXFMUHctb0pITk9DeWM2X0NBTzZCdU1Vb1hEVjMzZkpHU2tTNWVmQ3hQN2RycExNTWlUMmdEVW5ycUgyUVVFT0RNeG9ZcWRxYkM4ME40eFYzbzZUdjlEc05ETlZyV0hqUk8yWFlRZWxVU29BZ2xPWVNrdjYwMFQ2amtXN2gyc1dsNFd0TGFZQWZZQnloZE1CUkZNMFFsWTd4SC1YdjJaSU56ekhuSFd5ZmNFTENTbG4weGpzYWhlMlBtR2dONVZrMEhTZkM1QkpkQ29HNF9UWjEtRkg2STFMMXZFUGg?oc=5",
+      "source": "Google News / devaluation",
+      "issuers": [
+        "Axis Bank"
+      ],
+      "published": "2024-03-20T07:00:00+00:00",
+      "snippet": "Axis Magnus Credit Card changes: Reward points revision from April 20, new lounge access rules from May 1 CNBC TV18",
+      "severity": "major"
     },
     {
       "uid": "6705aebf986a",
