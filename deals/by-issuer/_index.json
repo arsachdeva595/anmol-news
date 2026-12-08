@@ -1,11 +1,7 @@
 {
-  "generated_at": "2026-12-07T11:57:58.706Z",
+  "generated_at": "2026-12-08T13:36:14.373Z",
   "source": "deals.json",
   "issuers": [
-    {
-      "slug": "amex",
-      "count": 2
-    },
     {
       "slug": "axis-bank",
       "count": 60
@@ -16,7 +12,7 @@
     },
     {
       "slug": "federal-bank",
-      "count": 1
+      "count": 2
     },
     {
       "slug": "hdfc-bank",
@@ -24,7 +20,7 @@
     },
     {
       "slug": "hsbc-india",
-      "count": 15
+      "count": 16
     },
     {
       "slug": "icici-bank",
@@ -36,7 +32,7 @@
     },
     {
       "slug": "sbi-card",
-      "count": 30
+      "count": 48
     }
   ]
 }

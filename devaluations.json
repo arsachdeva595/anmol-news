@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T11:57:58.493937+00:00",
-  "count": 44,
+  "generated_at": "2026-12-08T13:36:12.014170+00:00",
+  "count": 38,
   "devaluations": [
     {
       "uid": "8f57ecedb02c",
@@ -10,7 +10,7 @@
       "issuers": [
         "HSBC"
       ],
-      "published": "2026-12-07T11:57:22.668522+00:00",
+      "published": "2026-12-08T13:35:57.507508+00:00",
       "snippet": "Get up to 10X accelerated reward points when you spend over INR10,000.",
       "severity": "major"
     },
@@ -131,30 +131,6 @@
       "severity": "critical"
     },
     {
-      "uid": "b8db76f4bb09",
-      "title": "Axis Bank ATLAS devalued: Miles transfer ratios slashed and annual fee doubles to ₹10,000 from July 2027",
-      "url": "https://livefromalounge.com/axis-bank-atlas-devalued-miles-transfer-ratios-slashed-and-annual-fee-doubles-to-%e2%82%b910000-from-july-2027/",
-      "source": "LiveFromALounge",
-      "issuers": [
-        "Axis Bank"
-      ],
-      "published": "2026-12-02T05:59:56+00:00",
-      "snippet": "Axis Bank did not just devalue the Magnus for Burgundy. It also changed the Atlas Card. Here are the details. The post Axis Bank ATLAS devalued: Miles transfer ratios slashed and annual fee doubles to ₹10,000 from July 2027 appeared first on Live From A Lounge .",
-      "severity": "critical"
-    },
-    {
-      "uid": "4f367bb964bb",
-      "title": "Axis Bank ATLAS devalued: Miles transfer ratios slashed and annual fee doubles to ₹10,000 from July 2027 - Live From A Lounge",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQd1RnYzhuZXU3RDZyXzk3VXpSQWZ3ZVNjUUItWmZGMEhMeG9vWHVXakt5QVJrUnlsdGhLNFVGTWVDVDM1R2gxR2tuTS1FSFN3S0ZMTkhEbm1uU29XV2FyemxGRDhGTUlJeEl5V213aGx4Rk5hc1R3MklfUUI2TURGOTU4YktEZkNTQV9DS3Q0SjFVYnZwYWJFckRKLVg1LXFUUmx1WE1GcVVvNkpIOXd2c0lYX1pIWVJfY0RESEo0U1o1Mlk4YkZTVUtJaWxNWnBOUXBkUFR3?oc=5",
-      "source": "Google News / devaluation",
-      "issuers": [
-        "Axis Bank"
-      ],
-      "published": "2026-12-02T05:59:56+00:00",
-      "snippet": "Axis Bank ATLAS devalued: Miles transfer ratios slashed and annual fee doubles to ₹10,000 from July 2027 Live From A Lounge",
-      "severity": "critical"
-    },
-    {
       "uid": "70c1bda14a0f",
       "title": "Axis Bank announces massive Magnus for Burgundy devaluation: Lower rewards, reduced miles transfers and INR 40,000 annual fee in 2027 - Live From A Lounge",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSmJQXzVkcHdfTXRNN0h1YzZybFdQZlhYSWNsdG9qTlk2Yl82YWNKaG1UQi04RGYxaVFqUk12Y2pvNnlOd1g4cVkzcXVHbUU4dGxhNjFFeWdWYUVPOUxHQ2lNTWd6cS13RjJCM0E4Wk5SN3hfWkVFal95ckoySTg3cnNpSVpFaDd1WTZxOUNjZDhqVnJoZmZHdTV6dHhkS3VGQWU1dUFkSXVMbHB1T3liOU5SVS1MSzN4Q0ppV1E5UlBpNXhRZE1xcC1JVXpfM2x2bmI3Q3N6N0lub2ctT0hVWWFvVnd6dW92dXVjcHp5VEo?oc=5",
@@ -167,16 +143,6 @@
       "severity": "critical"
     },
     {
-      "uid": "1f7594247673",
-      "title": "December 1 financial changes: Cars, credit cards and GST rules set for revision - Bangalore Mirror",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcVNXaHE0SHJhY1Q4UlFCaUJNTVZfRmppRC12VDlSUHBVRXdpczBhZUtrSzgtbjJVOUFxNWY1OWZfbnVuS2lGd1Q1NWk4SlhZUnhyeFRwRVFRY1ZvdUVnTVozb2l2VUVELUQwbW9UTTNKbTN5RC1GOHluMUY1SlZEQk1wV1hCd3VOY0RDYnphREY1YVlEZFNvaVAtVlc1RGxBWXVJakJSUXpGOEE0d2dVTzR0SWFCSks2V3MtdTVRZ2tkazRjTGwwUmYwQUJ2X25ZV2M4ZnVybVVpY2NIanpuZlZJdnJlYXhHQzlpVi15YknSAfYBQVVfeXFMUGtyRVNsZE5CdWptWndDTUpfdjhYWFFXREczSG5CdGI4emYwTlY2UU02c0NaeldrQjJVbktZeFFqN2JSM216eG9uU1VyNDQ4OVBSWjczUFFlcGFfVEZVcVo1dG1OaTFVVnlzTHp1cnNrNWZxNUNxTldqVlplbDdiQ191MWppTTRJMi1ES0VnNjh1SmdSY2VQTnF6TFJSMk9aNDJPaC1IUDdKMGNUbUdVTUUwbmlObTVESGFxM3d2UjY0WmlkandiUHBkOWRWSmYyQ1poeHdqMnd0MjVIOTBtVWpSYlZQcmJQdmpFVllsckl4UWxhUENn?oc=5",
-      "source": "Google News / devaluation",
-      "issuers": [],
-      "published": "2026-12-01T00:55:00+00:00",
-      "snippet": "December 1 financial changes: Cars, credit cards and GST rules set for revision Bangalore Mirror",
-      "severity": "major"
-    },
-    {
       "uid": "ed2fe0e62070",
       "title": "Credit card rule changes in December: SBI, ICICI, Axis, HDFC and RBL revise fees, rewards and complimentary benefits - Livemint",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMlR5T2xWSGZ0ZVd1dTFZVkRwS1d4VXF0R3h3LXNXSG1MT0JCVWZyZmxlcDQ3bDVPLXY5MHprLTRjRy1EelZHZjg1Z1pONW1FQlJnSHJ0ZTZmLTNyQjllM0VweDFxNkpzaFRRWnFqZVo1WVNCQU9DR1BkS3ZEcUE1bE9qVkpOLUVvelktbmRpa05YUWc5YXY4al9VNW9nRjh1YWhrV0NWNmdtZ2prRmtOUEhFdGVfLUcySHlUc1Q5d0s2MHplN3BIX19SbFp6RURyMGl5alZydHFVbDdsU1VyLXNrQl8yTDI3N0JZU1FpOHl2REtj0gH6AUFVX3lxTFBMeldlNWF6cktTTFQ4ZC1ZbEI4RmV5RGotekhVYklTV3VGV0dHRE5YeWc1al92c2VTYXN2ZllhXzlRakNJZHhpYUpSZzcwSU90Qlh4LTBiYVhMY2w2RS1MeEFkTlBvMXNMcTB5d2VaNjVVTW9CQTJDYmJ3VEs0ZkNqZHctOUR0N3VFRHdCakxzdFV0cXNoZ3lUS0RfekxxX1dIN21fSm0wVVJJY09OSW1jemdKWjJ6RnZtN0x0TjBhbzlNY2otTXE0TU5OcGdKVXBkQkJKbjBPU2Nna1BUS2NkOGdDbDdwWEQtRVhxc3l5TkhEUzB5Z2NzQ3c?oc=5",
@@ -187,7 +153,7 @@
         "ICICI Bank",
         "RBL Bank"
       ],
-      "published": "2026-11-30T15:21:13+00:00",
+      "published": "2026-11-30T08:00:00+00:00",
       "snippet": "Credit card rule changes in December: SBI, ICICI, Axis, HDFC and RBL revise fees, rewards and complimentary benefits Livemint",
       "severity": "major"
     },
@@ -273,25 +239,13 @@
       "uid": "c88348b6e626",
       "title": "American Express Platinum Travel Card gets another devaluation: INR 1.9 lakh milestone removed, INR 7 lakh milestone rewards cut, lounge access gets a spend condition - Live From A Lounge",
       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPZ3pzNkdUSzZTcUJzekNPV0FDMGtha1ZfQkNHRXVqengtb09RM1FKTk4zQnE5eDlKYjlhQnpvQnNLbHdGdW0yb3YtcTl4eE0welg4U0tIcmJfVkg0QVdnRkN1T3NrZW9seUNVQkZ1MzJUYTZQWkswQU1vUlprckdsNkV3Z2dmcVFjM09mNWJiQWxvS0JHT2RkaGFKX1ZDVmZ3cFJiaW1qVGZUYk4yY3ViSm80QzMtbVplUXJjRGk3d25oYWtNWUhGcEIzYzFFS3NSeVRCd21uQkk4WjFsSldXWl8yNTg0amQwT1N0R3pRMGU4b2pCczQ4ZjA1QjU0MEQtUXB5YXBONXFONUh3T2JNeEZMd3Y5REp2c1d2Rg?oc=5",
-      "source": "Google News / devaluation",
+      "source": "Google News / benefit",
       "issuers": [
         "American Express"
       ],
       "published": "2026-08-10T07:00:00+00:00",
       "snippet": "American Express Platinum Travel Card gets another devaluation: INR 1.9 lakh milestone removed, INR 7 lakh milestone rewards cut, lounge access gets a spend condition Live From A Lounge",
       "severity": "critical"
-    },
-    {
-      "uid": "a8d5967e2047",
-      "title": "Amex Platinum Travel Card loses INR 1.9L milestone, lounge access now requires spend - www.insideflyer.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRmJkTl8zX0xuTzNGUlBPUVZNNkhCeXZaREhHc3k4bDVBaHhyM2xpXzZqX2Y3MnRoX3N3c3JMMXVLU1h2aXhpNXJUVkVpT2hLZ1Zra2xlQVhHVGpBVlhsa2phOGZONlFhNVotUFVLMURLZElKTTJKWW9XSFE5OEtOTVdYbUlXN2dJOWRRdTMtbXdhNm1MV1VNdjgyMUtpc0hXN3c5bzlzY3UxeUY4YlluNlowdG1HQQ?oc=5",
-      "source": "Google News / devaluation",
-      "issuers": [
-        "American Express"
-      ],
-      "published": "2026-08-10T07:00:00+00:00",
-      "snippet": "Amex Platinum Travel Card loses INR 1.9L milestone, lounge access now requires spend www.insideflyer.com",
-      "severity": "major"
     },
     {
       "uid": "2196a86bef1e",
@@ -306,18 +260,6 @@
       "severity": "major"
     },
     {
-      "uid": "f239e00dd270",
-      "title": "HDFC Bank credit card caps SmartBuy brand voucher rewards from July 1 — What changes for customers? - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObXA0Y00yak4tVDVZYzV0NUMyc1JDVS13UXJYQ0lZQkFKb1U0elNMR0VKMnN1Z3I1c3ZLXzVlekdMRUNCdWFsbmxPdkJUcDBNMDYwRFNvd3VTQzRjV1ZnNGoxNlA2a1ZIYWpPWER5MFUwd1pGQTM1c0pFLVVnUC1MQnlTdE52cWI3aDNWLVlOVllFeHlFR3BZN1VibG4xN3pYWTM0TUZXUlN5LUlXU1dpODN4SElSeDVtTGlzT3hkT3lqNG9hdWNIeWVfX3hDalMyOTN4WjQ3emtNV25OY05CdTZyd0lMbG5fV3hjbnV5aGJnVXhURkNN0gH8AUFVX3lxTE5mcUVjbU95eU5XS1o4TzBKYzYwNWdDVlNMUFVCbExYZHNENU1qMTNOdy1HYm1rNlJCVDJzLVlLYVg1UlRaSnFSRzB5QnlWc1ViZ05PZ3lyZ01WVklpd3h6VW0xbUx3clZCX0RmX3pNVDg4QWU0bVNDVGMxM0R5OFVqTWFreGJmTFYzLXM4LS1wUjcyVnJNU0ZaZ1A2MGNCSmtMSHdrUS1iX3J3aFdPRjNYTWtMYkFMM0I2bFUtN3htSzdHdk80THQ4Q2VLTlhxTXh0eFhBNG0wMWpidjZjOTZyMEw5bGtFX0RELVpwb0N0ckI4b2ZzTXkxMFVzaQ?oc=5",
-      "source": "Google News / devaluation",
-      "issuers": [
-        "HDFC"
-      ],
-      "published": "2026-07-01T07:00:00+00:00",
-      "snippet": "HDFC Bank credit card caps SmartBuy brand voucher rewards from July 1 — What changes for customers? Livemint",
-      "severity": "major"
-    },
-    {
       "uid": "5af20fd2ff56",
       "title": "HDFC Bank Credit Cards devalues SmartBuy Gift Vouchers accelerated rewards with new monthly cap effective today - Live From A Lounge",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQME9QWUVFUlppeU9rdC12Z2pmUjRUeF8xTVhPM255T2NyNC1zblVwZlEyMW8zc01TRWFtMVd2OXZsZ3lyZ0doOGNWMW04ckV1ZmJxaGNSM21wOFdOdTRkdmNFcENqbS1HZktocy1wX3FBQ3ZZTEkyMXp2c0pwcDN6N2dzaVdFa0RMVkFmakJZdFhPOTRKWTdyWDV2MDdDYTE4emY2TW5HMnUyZ25wUjQyaDRRSFk4bl9nU3M2WU9ZNEdPbDM1NWR0SDdvc25HNDhjWXg0aktmVQ?oc=5",
@@ -328,6 +270,18 @@
       "published": "2026-07-01T07:00:00+00:00",
       "snippet": "HDFC Bank Credit Cards devalues SmartBuy Gift Vouchers accelerated rewards with new monthly cap effective today Live From A Lounge",
       "severity": "critical"
+    },
+    {
+      "uid": "f239e00dd270",
+      "title": "HDFC Bank credit card caps SmartBuy brand voucher rewards from July 1 — What changes for customers? - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObXA0Y00yak4tVDVZYzV0NUMyc1JDVS13UXJYQ0lZQkFKb1U0elNMR0VKMnN1Z3I1c3ZLXzVlekdMRUNCdWFsbmxPdkJUcDBNMDYwRFNvd3VTQzRjV1ZnNGoxNlA2a1ZIYWpPWER5MFUwd1pGQTM1c0pFLVVnUC1MQnlTdE52cWI3aDNWLVlOVllFeHlFR3BZN1VibG4xN3pYWTM0TUZXUlN5LUlXU1dpODN4SElSeDVtTGlzT3hkT3lqNG9hdWNIeWVfX3hDalMyOTN4WjQ3emtNV25OY05CdTZyd0lMbG5fV3hjbnV5aGJnVXhURkNN0gH8AUFVX3lxTE5mcUVjbU95eU5XS1o4TzBKYzYwNWdDVlNMUFVCbExYZHNENU1qMTNOdy1HYm1rNlJCVDJzLVlLYVg1UlRaSnFSRzB5QnlWc1ViZ05PZ3lyZ01WVklpd3h6VW0xbUx3clZCX0RmX3pNVDg4QWU0bVNDVGMxM0R5OFVqTWFreGJmTFYzLXM4LS1wUjcyVnJNU0ZaZ1A2MGNCSmtMSHdrUS1iX3J3aFdPRjNYTWtMYkFMM0I2bFUtN3htSzdHdk80THQ4Q2VLTlhxTXh0eFhBNG0wMWpidjZjOTZyMEw5bGtFX0RELVpwb0N0ckI4b2ZzTXkxMFVzaQ?oc=5",
+      "source": "Google News / devaluation",
+      "issuers": [
+        "HDFC"
+      ],
+      "published": "2026-07-01T07:00:00+00:00",
+      "snippet": "HDFC Bank credit card caps SmartBuy brand voucher rewards from July 1 — What changes for customers? Livemint",
+      "severity": "major"
     },
     {
       "uid": "9552ff847f9f",
@@ -361,28 +315,6 @@
       "issuers": [],
       "published": "2026-06-01T07:00:00+00:00",
       "snippet": "PhonePe SBI Select Black Credit Card devalued. Check the changes starting 1 July Livemint Money",
-      "severity": "critical"
-    },
-    {
-      "uid": "a25b568788f2",
-      "title": "Is The Golden Era Of Credit Card Ending? Why Banks Are Cutting Cashback And Lounge Access - News18",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNS21pbndibS1jVlQxRmZCbUUxMnh5ZGEzM01pay1oLTVDcFotc3NxeE9CRTgwY3QtQmkyb2lrRldqRk1KcGhjNjBQaGV2TkRXaGotX3kwaUQ2Q0V0WE9GYk52X0pyWm94SXJId0pSQ1lYVll6TVpYSGNPbC1sTUVtSVRDQzhmMW5KUE1BOEpFdlVqaUU3UnRGTUxIZWFlMmNlQnhvQWdHWHJEU2dDMnZ0a0g5TU5jcllrcUtnRE5LYTlib25lT1NPRW0zbmkyTktzRUEzRzZpdnFQNG5pWFVELTAyei13SndKdjJv0gHwAUFVX3lxTE0xQ2dWVGpBRlg0ZElxMkxmOXE1a2p5a2ptc3NhLXNpZXEwT09fQ3Vfa2lveUpxRHNzRUZqdkhBc0FBNnhZVVdwX1o2aU1VNDMxZWwtcEdzX2d3SFdBZ0ZUNlZlRHYtdWQ2dGszTTdEZUpDV2NCWGJ4VElOakN0WG5yLTNOckhTNlF3VlRfb181RExvdlQ1VlAyaG9DeWhJOEF4cks4SGNWMUdTMmtCWm9EN3FET2tVclJCSkg1c29LUThKYWdqQWpRUjg5TE9fYkJUazQwUUN2V3NPYzlNeTdaREhwRzZXbkpITmdHNzhjSQ?oc=5",
-      "source": "Google News / offer",
-      "issuers": [],
-      "published": "2026-05-28T07:00:00+00:00",
-      "snippet": "Is The Golden Era Of Credit Card Ending? Why Banks Are Cutting Cashback And Lounge Access News18",
-      "severity": "critical"
-    },
-    {
-      "uid": "056d24fc97c5",
-      "title": "HDFC Bank credit cards just got devalued: What Regalia Gold, Diners Privilege users should know - CNBC TV18",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUjItMEVVd2dGdlZfbTVXNldaQVFUTW00ZC1kZTVMdnlCTng3eGlFNXJUb3V5Y2lIcWozSzFwWll0WmlvOUptbWMtc2ZKSkU3Y1B3Zjdzcy1fY0hBT0ZMNEE3WUVzWHZDM2JRMDAydFJQczFONVdHakM0Vk5CQ0tUUnhWaUhyQWs0ekhGVld5UnliNDNSbmlSSElxUnBFcERIX1AxY25OanpjMXFkc1ZPc2dQbjJzTF92a004bkF2dHZzMFlubGdfLXp30gHPAUFVX3lxTFBwZzIxWklwbTdETko2clBweVM1RGZ6V3BhZjJZamszeHl6dlRsS05xQy1oRkEwYTdydjIwS2VXaWY5V0cyN29BTXpDdW5qdF93cEZnM3BpUjdtdDBMZkJiNjU2c0NXWE16elo0TmE0Y0lHVVdMT1dScThZc2o1YklRQU1EVGhGd0VKOHBKWUsyUENVMkJqU2RaQ0lBSVROQVQ3MWVLWERTNFplTHAyMkZiWlZwT2FSaUlLcDZyU0d3ZnBDWnZWS2oxeS1rNXZyVQ?oc=5",
-      "source": "Google News / devaluation",
-      "issuers": [
-        "HDFC"
-      ],
-      "published": "2026-05-18T07:00:00+00:00",
-      "snippet": "HDFC Bank credit cards just got devalued: What Regalia Gold, Diners Privilege users should know CNBC TV18",
       "severity": "critical"
     },
     {
