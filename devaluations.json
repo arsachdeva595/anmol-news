@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T13:36:12.014170+00:00",
-  "count": 38,
+  "generated_at": "2026-12-09T15:19:59.568283+00:00",
+  "count": 41,
   "devaluations": [
     {
       "uid": "8f57ecedb02c",
@@ -10,7 +10,7 @@
       "issuers": [
         "HSBC"
       ],
-      "published": "2026-12-08T13:35:57.507508+00:00",
+      "published": "2026-12-09T15:19:46.759364+00:00",
       "snippet": "Get up to 10X accelerated reward points when you spend over INR10,000.",
       "severity": "major"
     },
@@ -119,15 +119,15 @@
       "severity": "critical"
     },
     {
-      "uid": "04fc1507c425",
-      "title": "Axis Magnus for Burgundy Credit Card Major Devaluation 2027",
-      "url": "https://cardinsider.com/blog/axis-magnus-for-burgundy-credit-card-devaluation-2027/",
-      "source": "CardInsider",
+      "uid": "4f367bb964bb",
+      "title": "Axis Bank ATLAS devalued: Miles transfer ratios slashed and annual fee doubles to ₹10,000 from July 2027 - Live From A Lounge",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQd1RnYzhuZXU3RDZyXzk3VXpSQWZ3ZVNjUUItWmZGMEhMeG9vWHVXakt5QVJrUnlsdGhLNFVGTWVDVDM1R2gxR2tuTS1FSFN3S0ZMTkhEbm1uU29XV2FyemxGRDhGTUlJeEl5V213aGx4Rk5hc1R3MklfUUI2TURGOTU4YktEZkNTQV9DS3Q0SjFVYnZwYWJFckRKLVg1LXFUUmx1WE1GcVVvNkpIOXd2c0lYX1pIWVJfY0RESEo0U1o1Mlk4YkZTVUtJaWxNWnBOUXBkUFR3?oc=5",
+      "source": "Google News / devaluation",
       "issuers": [
         "Axis Bank"
       ],
-      "published": "2026-12-02T06:30:36+00:00",
-      "snippet": "The Axis Magnus for Burgundy Credit Card has long been the go-to choice for high-net-worth individuals looking for a premium credit card. With an attractive accelerated rewards program, exclusive travel benefits, and lucrative airline and hotel miles transfer opportunities, the card has remained a p",
+      "published": "2026-12-02T05:59:56+00:00",
+      "snippet": "Axis Bank ATLAS devalued: Miles transfer ratios slashed and annual fee doubles to ₹10,000 from July 2027 Live From A Lounge",
       "severity": "critical"
     },
     {
@@ -138,9 +138,19 @@
       "issuers": [
         "Axis Bank"
       ],
-      "published": "2026-12-01T14:41:37+00:00",
+      "published": "2026-12-01T08:00:00+00:00",
       "snippet": "Axis Bank announces massive Magnus for Burgundy devaluation: Lower rewards, reduced miles transfers and INR 40,000 annual fee in 2027 Live From A Lounge",
       "severity": "critical"
+    },
+    {
+      "uid": "1f7594247673",
+      "title": "December 1 financial changes: Cars, credit cards and GST rules set for revision - Bangalore Mirror",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcVNXaHE0SHJhY1Q4UlFCaUJNTVZfRmppRC12VDlSUHBVRXdpczBhZUtrSzgtbjJVOUFxNWY1OWZfbnVuS2lGd1Q1NWk4SlhZUnhyeFRwRVFRY1ZvdUVnTVozb2l2VUVELUQwbW9UTTNKbTN5RC1GOHluMUY1SlZEQk1wV1hCd3VOY0RDYnphREY1YVlEZFNvaVAtVlc1RGxBWXVJakJSUXpGOEE0d2dVTzR0SWFCSks2V3MtdTVRZ2tkazRjTGwwUmYwQUJ2X25ZV2M4ZnVybVVpY2NIanpuZlZJdnJlYXhHQzlpVi15YknSAfYBQVVfeXFMUGtyRVNsZE5CdWptWndDTUpfdjhYWFFXREczSG5CdGI4emYwTlY2UU02c0NaeldrQjJVbktZeFFqN2JSM216eG9uU1VyNDQ4OVBSWjczUFFlcGFfVEZVcVo1dG1OaTFVVnlzTHp1cnNrNWZxNUNxTldqVlplbDdiQ191MWppTTRJMi1ES0VnNjh1SmdSY2VQTnF6TFJSMk9aNDJPaC1IUDdKMGNUbUdVTUUwbmlObTVESGFxM3d2UjY0WmlkandiUHBkOWRWSmYyQ1poeHdqMnd0MjVIOTBtVWpSYlZQcmJQdmpFVllsckl4UWxhUENn?oc=5",
+      "source": "Google News / devaluation",
+      "issuers": [],
+      "published": "2026-12-01T00:55:00+00:00",
+      "snippet": "December 1 financial changes: Cars, credit cards and GST rules set for revision Bangalore Mirror",
+      "severity": "major"
     },
     {
       "uid": "ed2fe0e62070",
@@ -166,16 +176,6 @@
       "published": "2026-11-26T07:53:54+00:00",
       "snippet": "Credit card spending surpasses ATM cash withdrawals for first time in India CNBC TV18",
       "severity": "critical"
-    },
-    {
-      "uid": "6948f15faa7c",
-      "title": "Credit Card Rule Changes Late 2026: 4 Checks Before Dec - Value Research",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ1lMTmFrWWIzQ1NvRkxpcmpqU1lyaUdlZXRRLVhkN2c2dUY1WURoRDlYbktSWGVvRmJOd2c5OEtzNjlfNUdPbEpMWndkV3ZHXzFJRVJsRkNiZVp6dkpOWUtBeDd2MnQ4R1pCSzdvZ3QyNUZjRnctVV9jTEJXTjhaNlFEWWFlTjZYT0VoS1ZhYjNVX1hRcXZ2LWw2R241WTdIR1pQSWFB?oc=5",
-      "source": "Google News / devaluation",
-      "issuers": [],
-      "published": "2026-11-12T08:00:00+00:00",
-      "snippet": "Credit Card Rule Changes Late 2026: 4 Checks Before Dec Value Research",
-      "severity": "major"
     },
     {
       "uid": "44a4af8f417d",
@@ -239,7 +239,7 @@
       "uid": "c88348b6e626",
       "title": "American Express Platinum Travel Card gets another devaluation: INR 1.9 lakh milestone removed, INR 7 lakh milestone rewards cut, lounge access gets a spend condition - Live From A Lounge",
       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPZ3pzNkdUSzZTcUJzekNPV0FDMGtha1ZfQkNHRXVqengtb09RM1FKTk4zQnE5eDlKYjlhQnpvQnNLbHdGdW0yb3YtcTl4eE0welg4U0tIcmJfVkg0QVdnRkN1T3NrZW9seUNVQkZ1MzJUYTZQWkswQU1vUlprckdsNkV3Z2dmcVFjM09mNWJiQWxvS0JHT2RkaGFKX1ZDVmZ3cFJiaW1qVGZUYk4yY3ViSm80QzMtbVplUXJjRGk3d25oYWtNWUhGcEIzYzFFS3NSeVRCd21uQkk4WjFsSldXWl8yNTg0amQwT1N0R3pRMGU4b2pCczQ4ZjA1QjU0MEQtUXB5YXBONXFONUh3T2JNeEZMd3Y5REp2c1d2Rg?oc=5",
-      "source": "Google News / benefit",
+      "source": "Google News / devaluation",
       "issuers": [
         "American Express"
       ],
@@ -294,6 +294,26 @@
       "published": "2026-07-01T07:00:00+00:00",
       "snippet": "HDFC Bank changes SmartBuy rewards rules, caps benefits: Rules explained Business Standard",
       "severity": "major"
+    },
+    {
+      "uid": "23c03cd08d24",
+      "title": "July 1 financial changes: Higher costs, new rules and deadlines explained - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOam1aakIyVzhiRjQ5aU96eU9ma0NjOHhDcV9LQmJLWWo2MEYxTjFjZ3pZVGFQbU1lSVdWdERLRE5sMUhEbjREOWdYMjZxLVdVdDlsRVN1WTYzRXZoek05TWlSbmZEUlcwVHA3UXlyT1JqQm1WUWhjZDRreWt3SEFLT3VOZ29IWDgzWmt3bjRGYWpRMnZaVFNHZkFxbGRtTzdNMFlLME5aYVpVUlRKdmlOa2ZDeTRiRmoyMXQtWDdsMnBxbkxJc003ZWlLNXJaRVlqbXF1MjY3SEpKNlQyZGQ3T2NDTjnSAeoBQVVfeXFMT1JJa3FjcjFWRkpKYklSQnppemZrdEtJRUtYck5Wd3RJTlU1V1NvMzc5cU5tVUVrN0ZkYmV2Nkc2UGJqQ05pQm4wSEQxU0RGNlJxc0pvNjhVVXNialRwT3kzWldqLTJHUHZ0dEczUXpyak1Gd182dUhHS1BZNnExdHV0cHFSWjdWN3g2ZXlJS0hGZlJIZEpCSExSeGZ4Mmtzbk5oZUpzbDN4Vms5WUFhQWJ2MmE3MWlHb0NQYV92TUZqV2ZVRm80czRFSHMyUC1RZ2pHLTU3NVFUbnR4LVVtSmptVDZIbXdTd1dB?oc=5",
+      "source": "Google News / devaluation",
+      "issuers": [],
+      "published": "2026-06-30T07:00:00+00:00",
+      "snippet": "July 1 financial changes: Higher costs, new rules and deadlines explained Business Standard",
+      "severity": "major"
+    },
+    {
+      "uid": "8951d125b1e7",
+      "title": "4 things cardholders should do to avoid credit card devaluation risk - Upstox",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaktYRGhsQ1kzMGFheXdsNlB2cTBSSVhCUWVmNnI3ZFczYWVpUG5talpkVjJmMWdsNGpPQVNaOEZGdzFxRWgtMDVONERRcDJiUm52cTZTbTU5ZFppRTBHNTZXd3k5MDNQRTFjN2liUm5oSXdNQlJrYjU1NUxITUdFb2pQcjFYRjNEcTFiMmNzeHlVaFpwV0dUMnZhRlpScW9OMWl5QnZMZDVxb25hWXNIME44dTVOd2VBYmRoRE51Z19WdW1xYml4WEllVEx2YTJLWm82LXNubw?oc=5",
+      "source": "Google News / devaluation",
+      "issuers": [],
+      "published": "2026-06-23T07:00:00+00:00",
+      "snippet": "4 things cardholders should do to avoid credit card devaluation risk Upstox",
+      "severity": "critical"
     },
     {
       "uid": "316a5a06996a",
@@ -395,6 +415,16 @@
       "issuers": [],
       "published": "2026-03-02T08:00:00+00:00",
       "snippet": "Why your premium credit card perks just got devalued: The big squeeze on banks Livemint",
+      "severity": "critical"
+    },
+    {
+      "uid": "583699af58bf",
+      "title": "The Devaluation Effect: Are Credit Card Rewards Losing Their Luster? - The Core",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaFdrdmRfOC1jTERlc3dOWl9YbUY2NGstZTR1azgxN2piR1ByU19TM0J2UExGc3p1c2ZXamRDWEU3QlRCSmc2c1lXVXJ1R2xPS083ZHdVaTdJS0lsVTlJUUhseWgzbEZqSXBUU1RCMGRXcXQ0cXlaZ25PWms1d2tOTjNfQTNleXlhcDdiUHNZYXNScU9pWWNvWmYwQ2Y2dFg1NktaQlJyaE4?oc=5",
+      "source": "Google News / devaluation",
+      "issuers": [],
+      "published": "2024-11-20T08:00:00+00:00",
+      "snippet": "The Devaluation Effect: Are Credit Card Rewards Losing Their Luster? The Core",
       "severity": "critical"
     },
     {
