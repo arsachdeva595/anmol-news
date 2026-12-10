@@ -1,9 +1,13 @@
 {
-  "generated_at": "2026-12-09T15:19:59.870Z",
+  "generated_at": "2026-12-10T17:08:57.253Z",
   "source": "deals.json",
   "issuers": [
     {
       "slug": "amex",
+      "count": 2
+    },
+    {
+      "slug": "au-sfb",
       "count": 1
     },
     {
@@ -16,7 +20,7 @@
     },
     {
       "slug": "federal-bank",
-      "count": 2
+      "count": 1
     },
     {
       "slug": "hdfc-bank",
@@ -28,7 +32,7 @@
     },
     {
       "slug": "icici-bank",
-      "count": 115
+      "count": 123
     },
     {
       "slug": "kotak-mahindra-bank",
@@ -36,7 +40,7 @@
     },
     {
       "slug": "sbi-card",
-      "count": 49
+      "count": 52
     }
   ]
 }

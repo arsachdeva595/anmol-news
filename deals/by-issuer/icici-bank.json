@@ -7,7 +7,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card & Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -21,7 +21,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Sep 18 to Dec 26, 2026 Valid on Credit Cards and Credit Card EMIs",
     "deal_type": "cashback",
     "offer_category": "Exclusive Discounts",
@@ -35,7 +35,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs (Code: ICICIINTEMI)",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -49,7 +49,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 (every Monday) Valid on Credit Cards (Code: MMTICICIINT)",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -63,7 +63,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -77,7 +77,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 23 to Dec 26, 2026 Valid on Credit Cards and Credit Card EMIs",
     "deal_type": "cashback",
     "offer_category": "Exclusive Discounts",
@@ -91,7 +91,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Sep 18 to Dec 26, 2026 Valid on Credit Cards and Credit Card EMIs",
     "deal_type": "cashback",
     "offer_category": "Exclusive Discounts",
@@ -105,7 +105,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Sep 18 to Dec 26, 2026 Valid on Credit Cards and Credit Card EMIs",
     "deal_type": "cashback",
     "offer_category": "Exclusive Discounts",
@@ -119,7 +119,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Sep 18 to Dec 26, 2026 Valid on Credit Cards and Credit Card EMIs",
     "deal_type": "cashback",
     "offer_category": "Electronics Deals",
@@ -133,7 +133,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Sep 18 to Dec 26, 2026 Valid on Credit Cards and Credit Card EMIs",
     "deal_type": "cashback",
     "offer_category": "Exclusive Discounts",
@@ -147,7 +147,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Dec 01 to Dec 31, 2026 Valid on Credit Cards & Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -161,7 +161,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -175,8 +175,22 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Aug 26 to Dec 31, 2026 Valid on Credit Card EMIs",
+    "deal_type": "discount",
+    "offer_category": "Electronics Deals",
+    "valid_till": "2026-12-31"
+  },
+  {
+    "uid": "0da5e01fb7ed",
+    "title": "10% off up to ₹23,000 on a minimum purchase of ₹21,999 on vivo",
+    "url": "https://www.icici.bank.in/campaigns/bonanza/index",
+    "source": "ICICI Bank Bonanza Offers",
+    "issuers": [
+      "ICICI Bank"
+    ],
+    "published": "2026-12-10T17:08:42.486751+00:00",
+    "snippet": "Offer Validity: Dec 01 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
     "valid_till": "2026-12-31"
@@ -189,7 +203,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Sep 15 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -203,25 +217,11 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 11, 2026 to Mar 31, 2027 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
     "valid_till": "2027-03-31"
-  },
-  {
-    "uid": "9afef3544544",
-    "title": "Up to ₹18,000 off on a minimum purchase of ₹69,999 on HP",
-    "url": "https://www.icici.bank.in/campaigns/bonanza/index",
-    "source": "ICICI Bank Bonanza Offers",
-    "issuers": [
-      "ICICI Bank"
-    ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
-    "snippet": "Offer Validity: Sep 01 to Dec 31, 2026 Valid on Credit Card EMIs",
-    "deal_type": "discount",
-    "offer_category": "Electronics Deals",
-    "valid_till": "2026-12-31"
   },
   {
     "uid": "1be09b902863",
@@ -231,7 +231,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 08 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -245,7 +245,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -259,7 +259,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Cards & Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -273,7 +273,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -287,7 +287,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -301,7 +301,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Jul 01 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -315,7 +315,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Jul 01 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -329,7 +329,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 08 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -343,7 +343,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -357,7 +357,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -371,7 +371,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Aug 26 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -385,7 +385,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01, 2026 to Mar 31, 2027 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -399,7 +399,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -413,7 +413,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Aug 01 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -427,10 +427,24 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 10 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
+    "valid_till": "2026-12-31"
+  },
+  {
+    "uid": "25e3240add4f",
+    "title": "Up to ₹2,500 off on Air Conditioners on Daikin",
+    "url": "https://www.icici.bank.in/campaigns/bonanza/index",
+    "source": "ICICI Bank Bonanza Offers",
+    "issuers": [
+      "ICICI Bank"
+    ],
+    "published": "2026-12-10T17:08:42.486751+00:00",
+    "snippet": "Offer Validity: Dec 01 to Dec 31, 2026 Valid on Credit Card EMIs",
+    "deal_type": "discount",
+    "offer_category": "Electronics Deals",
     "valid_till": "2026-12-31"
   },
   {
@@ -441,7 +455,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 16, 2026 to Mar 31, 2027 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -455,7 +469,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -469,7 +483,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -483,10 +497,24 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 06 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
+    "valid_till": "2026-12-31"
+  },
+  {
+    "uid": "a894b9e8e3dd",
+    "title": "Up to ₹3,000 off on BenQ",
+    "url": "https://www.icici.bank.in/campaigns/bonanza/disclaimer/BenQ.html",
+    "source": "ICICI Bank Bonanza Offers",
+    "issuers": [
+      "ICICI Bank"
+    ],
+    "published": "2026-12-10T17:08:42.486751+00:00",
+    "snippet": "Offer Validity: Nov 24 to Dec 31, 2026 Valid on Credit Card EMIs",
+    "deal_type": "discount",
+    "offer_category": "Exclusive Discounts",
     "valid_till": "2026-12-31"
   },
   {
@@ -497,7 +525,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -511,7 +539,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 08 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -525,7 +553,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -539,7 +567,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -553,7 +581,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -567,7 +595,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Sep 30 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -581,7 +609,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01, 2026 to Mar 31, 2027 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -595,7 +623,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -609,25 +637,39 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
     "valid_till": "2026-12-31"
   },
   {
-    "uid": "73cc271c386b",
-    "title": "Up to ₹1,500 off on a minimum purchase of ₹14,499 . Valid on select products on Native",
+    "uid": "7f36df3c9877",
+    "title": "Up to ₹1,750 off on a minimum purchase of ₹14,499 . Valid on select products on Native",
     "url": "https://www.icici.bank.in/campaigns/bonanza/index",
     "source": "ICICI Bank Bonanza Offers",
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
-    "snippet": "Offer Validity: Nov 16 to Dec 24, 2026 Valid on Credit Card EMIs",
+    "published": "2026-12-10T17:08:42.486751+00:00",
+    "snippet": "Offer Validity: Dec 01, 2026 to Jan 31, 2027 Valid on Credit Cards",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
-    "valid_till": "2026-12-24"
+    "valid_till": "2027-01-31"
+  },
+  {
+    "uid": "7ba93a2b7747",
+    "title": "Up to ₹1,500 off on a minimum purchase of ₹14,499 . Valid on select products on Native",
+    "url": "https://www.icici.bank.in/campaigns/bonanza/disclaimer/Native.html",
+    "source": "ICICI Bank Bonanza Offers",
+    "issuers": [
+      "ICICI Bank"
+    ],
+    "published": "2026-12-10T17:08:42.486751+00:00",
+    "snippet": "Offer Validity: Dec 01, 2026 to Mar 31, 2027 Valid on Credit Card EMIs",
+    "deal_type": "discount",
+    "offer_category": "Exclusive Discounts",
+    "valid_till": "2027-03-31"
   },
   {
     "uid": "2be114cd4a6b",
@@ -637,10 +679,24 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
+    "valid_till": "2026-12-31"
+  },
+  {
+    "uid": "56cf5d63e676",
+    "title": "Up to ₹5,000 off on mobiles & laptops on Instamart",
+    "url": "https://www.icici.bank.in/campaigns/bonanza/disclaimer/Instamarte.html",
+    "source": "ICICI Bank Bonanza Offers",
+    "issuers": [
+      "ICICI Bank"
+    ],
+    "published": "2026-12-10T17:08:42.486751+00:00",
+    "snippet": "Offer Validity: Dec 01 to Dec 31, 2026 Valid on Credit Card EMIs",
+    "deal_type": "discount",
+    "offer_category": "Electronics Deals",
     "valid_till": "2026-12-31"
   },
   {
@@ -651,7 +707,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs (Code: ICICIEMI)",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -665,7 +721,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 (every Monday) Valid on Credit Cards (Code: FLYMON)",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -679,7 +735,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs (Code: ICICIEMI)",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -693,7 +749,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 (every Monday) Valid on Credit Cards (Code: ICICILUXURY)",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -707,7 +763,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs (Code: ICICIINTEMI)",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -721,7 +777,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 (every Monday) Valid on Credit Cards (Code: ICICILUXURYINT)",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -735,7 +791,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs (Code: ICICIEMI)",
     "deal_type": "discount",
     "offer_category": "Travel Deals",
@@ -749,7 +805,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 (every Monday) Valid on Credit Cards (Code: MMTICICI)",
     "deal_type": "discount",
     "offer_category": "Travel Deals",
@@ -763,7 +819,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs (Code: ICICIEMI)",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -777,7 +833,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 (every Monday) Valid on Credit Cards (Code: MMTICICI)",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -791,7 +847,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs (Code: ICICIEMI)",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -805,7 +861,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 (every Monday) Valid on Credit Cards (Code: MMTICICI)",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -819,7 +875,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs (Code: ICICIEMI)",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -833,7 +889,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 (every Monday) Valid on Credit Cards (Code: MMTICICI)",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -847,7 +903,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs (Code: ICICIEMI)",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -861,7 +917,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 (every Monday) Valid on Credit Cards (Code: MMTICICI)",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -875,7 +931,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs (Code: ICICIEMI)",
     "deal_type": "discount",
     "offer_category": "Travel Deals",
@@ -889,7 +945,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 (every Monday) Valid on Credit Cards (Code: GOICICIFEST)",
     "deal_type": "discount",
     "offer_category": "Travel Deals",
@@ -903,7 +959,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs (Code: ICICIEMI)",
     "deal_type": "discount",
     "offer_category": "Travel Deals",
@@ -917,7 +973,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 (every Monday) Valid on Credit Cards (Code: GOICICIFEST)",
     "deal_type": "discount",
     "offer_category": "Travel Deals",
@@ -931,7 +987,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs (Code: ICICIINTEMI)",
     "deal_type": "discount",
     "offer_category": "Travel Deals",
@@ -945,7 +1001,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 (every Monday) Valid on Credit Cards (Code: GOICICIFESTINT)",
     "deal_type": "discount",
     "offer_category": "Travel Deals",
@@ -959,7 +1015,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs (Code: ICICIINTEMI)",
     "deal_type": "discount",
     "offer_category": "Travel Deals",
@@ -973,7 +1029,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 (every Monday) Valid on Credit Cards (Code: GOICICIFESTINT)",
     "deal_type": "discount",
     "offer_category": "Travel Deals",
@@ -987,7 +1043,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs (Code: ICICIEMI)",
     "deal_type": "discount",
     "offer_category": "Travel Deals",
@@ -1001,7 +1057,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 (every Monday) Valid on Credit Cards (Code: GOICICIFEST)",
     "deal_type": "discount",
     "offer_category": "Travel Deals",
@@ -1015,7 +1071,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs (Code: ICICIEMI)",
     "deal_type": "discount",
     "offer_category": "Travel Deals",
@@ -1029,7 +1085,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 (every Monday) Valid on Credit Cards (Code: GOICICIFEST)",
     "deal_type": "discount",
     "offer_category": "Travel Deals",
@@ -1043,7 +1099,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs (Code: ICICIEMI)",
     "deal_type": "discount",
     "offer_category": "Travel Deals",
@@ -1057,7 +1113,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 (every Monday) Valid on Credit Cards (Code: GOICICIFEST)",
     "deal_type": "discount",
     "offer_category": "Travel Deals",
@@ -1071,7 +1127,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs (Code: ICICIEMI)",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -1085,7 +1141,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs (Code: ICICIEMI)",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -1099,7 +1155,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs (Code: ICICIEMI)",
     "deal_type": "discount",
     "offer_category": "Travel Deals",
@@ -1113,7 +1169,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs (Code: ICICIEMI)",
     "deal_type": "discount",
     "offer_category": "Travel Deals",
@@ -1127,7 +1183,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs (Code: YTICICIEMI)",
     "deal_type": "discount",
     "offer_category": "Travel Deals",
@@ -1141,7 +1197,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs (Code: YTICICIEMI)",
     "deal_type": "discount",
     "offer_category": "Travel Deals",
@@ -1155,7 +1211,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs (Code: ICICIEMI)",
     "deal_type": "discount",
     "offer_category": "Travel Deals",
@@ -1169,7 +1225,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs (Code: ICICIEMIN)",
     "deal_type": "discount",
     "offer_category": "Travel Deals",
@@ -1183,7 +1239,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs (Code: FLYICICIEMI)",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -1197,7 +1253,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs (Code: INTICICIEMI)",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -1211,7 +1267,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Sep 18 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -1225,7 +1281,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Sep 18 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -1239,11 +1295,25 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Sep 18 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
     "valid_till": "2026-12-31"
+  },
+  {
+    "uid": "fe1f0c18af81",
+    "title": "6% off up to ₹1,200 on Visa2Fly",
+    "url": "https://www.icici.bank.in/campaigns/bonanza/disclaimer/Visa2Fly.html",
+    "source": "ICICI Bank Bonanza Offers",
+    "issuers": [
+      "ICICI Bank"
+    ],
+    "published": "2026-12-10T17:08:42.486751+00:00",
+    "snippet": "Offer Validity: Nov 27, 2026 to Mar 31, 2027 Valid on Credit Card EMIs",
+    "deal_type": "discount",
+    "offer_category": "Exclusive Discounts",
+    "valid_till": "2027-03-31"
   },
   {
     "uid": "917df489ca91",
@@ -1253,7 +1323,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -1267,7 +1337,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: May 02, 2026 to Mar 31, 2027 Valid on Credit Card EMIs, Credit & Debit Cards and Internet Banking (Code: ICICI10, ICICINCEMI)",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -1281,7 +1351,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: May 02, 2026 to Mar 31, 2027 Valid on Credit Card EMIs, Credit & Debit Cards and Internet Banking (Code: ICICI10, ICICINCEMI)",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -1295,7 +1365,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Shopping Deals",
@@ -1309,7 +1379,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Sep 01, 2026 to Mar 31, 2027 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Shopping Deals",
@@ -1323,7 +1393,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Nov 12 to Dec 31, 2026 Valid on Credit Cards",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -1337,11 +1407,25 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Nov 18, 2026 to Mar 31, 2027 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
     "valid_till": "2027-03-31"
+  },
+  {
+    "uid": "25272c955f93",
+    "title": "7.5% off up to ₹300 on a minimum order value of ₹599 on food delivery orders on swiggy",
+    "url": "https://www.icici.bank.in/campaigns/bonanza/disclaimer/swiggyfood.html",
+    "source": "ICICI Bank Bonanza Offers",
+    "issuers": [
+      "ICICI Bank"
+    ],
+    "published": "2026-12-10T17:08:42.486751+00:00",
+    "snippet": "Offer Validity: Dec 01 to Dec 31, 2026 Valid on Amazon Pay ICICI Bank Credit Cards",
+    "deal_type": "discount",
+    "offer_category": "Shopping Deals",
+    "valid_till": "2026-12-31"
   },
   {
     "uid": "68f2f5686e98",
@@ -1351,7 +1435,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Sep 18, 2026 to Mar 31, 2027 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Shopping Deals",
@@ -1365,7 +1449,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01, 2026 to Mar 31, 2027 Valid on Credit Card EMIs (Code: ICICIEMI10)",
     "deal_type": "discount",
     "offer_category": "Shopping Deals",
@@ -1379,7 +1463,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Sep 12 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -1393,7 +1477,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Sep 01 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -1407,7 +1491,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Jun 04, 2026 to May 14, 2027 Valid on Credit Cards and Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -1421,7 +1505,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Nov 16, 2026 to Mar 31, 2027 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -1435,7 +1519,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 08 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -1449,7 +1533,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Sep 12 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -1463,7 +1547,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 10 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -1477,7 +1561,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Sep 01, 2026 to Mar 31, 2027 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -1491,7 +1575,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Sep 11, 2026 to Mar 09, 2027 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -1505,7 +1589,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 07 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Shopping Deals",
@@ -1519,7 +1603,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -1533,7 +1617,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Cards, Debit Cards, Credit & Debit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Grocery & Essentials",
@@ -1547,11 +1631,39 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 22, 2026 to Jan 31, 2027 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Card & EMI Offers",
     "valid_till": "2027-01-31"
+  },
+  {
+    "uid": "fcdcb8dce580",
+    "title": "Up to 10% off on a minimum purchase of ₹7,490 on Flipkart",
+    "url": "https://www.icici.bank.in/campaigns/bonanza/disclaimer/flipkart.html",
+    "source": "ICICI Bank Bonanza Offers",
+    "issuers": [
+      "ICICI Bank"
+    ],
+    "published": "2026-12-10T17:08:42.486751+00:00",
+    "snippet": "Offer Validity: Dec 02 to Dec 31, 2026 Valid on Credit Card EMIs",
+    "deal_type": "discount",
+    "offer_category": "Shopping Deals",
+    "valid_till": "2026-12-31"
+  },
+  {
+    "uid": "8f69814d69d6",
+    "title": "10% off on a minimum purchase of ₹3,500 on myntra",
+    "url": "https://www.icici.bank.in/campaigns/bonanza/disclaimer/myntra.html",
+    "source": "ICICI Bank Bonanza Offers",
+    "issuers": [
+      "ICICI Bank"
+    ],
+    "published": "2026-12-10T17:08:42.486751+00:00",
+    "snippet": "Offer Validity: Dec 04 to Dec 20, 2026 Valid on Credit Cards and Credit Card EMIs",
+    "deal_type": "discount",
+    "offer_category": "Shopping Deals",
+    "valid_till": "2026-12-20"
   },
   {
     "uid": "9f801f4d4ced",
@@ -1561,7 +1673,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Jul 13, 2026 to Mar 31, 2027 Valid on Credit Card EMIs (Code: ICICISHOPEMI; ICICIAPAYSHOPEMI)",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -1575,7 +1687,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 01 to Dec 31, 2026 Valid on Credit Cards and Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Grocery & Essentials",
@@ -1589,7 +1701,7 @@
     "issuers": [
       "ICICI Bank"
     ],
-    "published": "2026-12-09T15:19:46.759364+00:00",
+    "published": "2026-12-10T17:08:42.486751+00:00",
     "snippet": "Offer Validity: Oct 03 to Dec 31, 2026 Valid on Credit Card EMIs",
     "deal_type": "discount",
     "offer_category": "Grocery & Essentials",
