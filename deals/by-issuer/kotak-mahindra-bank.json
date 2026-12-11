@@ -1,5 +1,19 @@
 [
   {
+    "uid": "afefff7f4167",
+    "title": "Avis: Get upto 35% off via Kotak Credt & Debit Cards on minimum transaction value of ₹1999",
+    "url": "https://www.kotak.com/content/kotakcl/en/offers/offer-details/1234579907/avis.html",
+    "source": "Kotak Offers",
+    "issuers": [
+      "Kotak"
+    ],
+    "published": "2026-12-11T18:33:36.387139+00:00",
+    "snippet": "Get upto 35% off via Kotak Credt & Debit Cards on minimum transaction value of ₹1999",
+    "deal_type": "discount",
+    "offer_category": "Exclusive Discounts",
+    "valid_till": "2027-11-30"
+  },
+  {
     "uid": "dbfda0fbb91e",
     "title": "Firstcry: Up to ₹500 instant discount on Kotak Credit Cards",
     "url": "https://www.kotak.com/content/kotakcl/en/offers/offer-details/1234512097/firstcry.html",
@@ -7,7 +21,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Up to ₹500 instant discount on Kotak Credit Cards",
     "deal_type": "discount",
     "offer_category": "Shopping Deals",
@@ -21,23 +35,9 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Make Income Tax transactions of minimum ₹20,000 and get flat ₹500 cashback (max. cashback: ₹500)",
     "deal_type": "cashback",
-    "offer_category": "Exclusive Discounts",
-    "valid_till": "2026-12-31"
-  },
-  {
-    "uid": "c1c8b21db6e6",
-    "title": "Haute Sauce: Get 20% off on a minimum purchase of ₹1499",
-    "url": "https://www.kotak.com/content/kotakcl/en/offers/offer-details/1234532625/haute-sauce.html",
-    "source": "Kotak Offers",
-    "issuers": [
-      "Kotak"
-    ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
-    "snippet": "Get 20% off on a minimum purchase of ₹1499",
-    "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
     "valid_till": "2026-12-31"
   },
@@ -49,7 +49,21 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
+    "snippet": "Get 20% off on a minimum purchase of ₹1499",
+    "deal_type": "discount",
+    "offer_category": "Exclusive Discounts",
+    "valid_till": "2026-12-31"
+  },
+  {
+    "uid": "c1c8b21db6e6",
+    "title": "Haute Sauce: Get 20% off on a minimum purchase of ₹1499",
+    "url": "https://www.kotak.com/content/kotakcl/en/offers/offer-details/1234532625/haute-sauce.html",
+    "source": "Kotak Offers",
+    "issuers": [
+      "Kotak"
+    ],
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Get 20% off on a minimum purchase of ₹1499",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -63,7 +77,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "10% instant discount on a Minimum Transaction Value of ₹4000 with Kotak Mahindra Bank Credit Cards. Max discount ₹500 on Nykaa Beauty/ Nykaa Fashion/ Nykaa Man",
     "deal_type": "discount",
     "offer_category": "Shopping Deals",
@@ -77,7 +91,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Enjoy an early pre-sale window for Kotak Credit Card customers from 2nd October 2026, 12:00PM to 4th October 2026, 12:00PM",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -91,7 +105,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Tata CLiQ Fashion & Luxury offer - 12.5% instant discount | Minimum transaction ?3,000 | Maximum discount ?1,000 on select Kotak Bank Credit Cards at Tata CLiQ Fashion & 12.5% instant discount | Minimum transaction ?7,500 | Maximum discount ?2,500 | Valid on select Kotak Bank Credit Cards at Tata CL",
     "deal_type": "discount",
     "offer_category": "Shopping Deals",
@@ -105,7 +119,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "20% instant discount upto ₹10,000 at district via Kotak Solitaire Credit Card",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -119,7 +133,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Upto 80% instant discount at Anantara Vacation Club via Kotak Solitaire & White Reserve Credit Cards",
     "deal_type": "discount",
     "offer_category": "Travel Deals",
@@ -133,7 +147,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Get PVR Voucher worth 400 on PVR INOX card approval through the PVR app",
     "deal_type": "discount",
     "offer_category": "Entertainment Deals",
@@ -147,7 +161,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Get up to 20% off on car services using Kotak Debit/Credit Cards.",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -161,7 +175,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "48 hrs. exclusive pre-sale access for all other Kotak Credit Card holders valid during the pre-sale period from 11th December 2026,12:00 PM. to 13th December 2026, to 11.45 AM. on Rockstar DSP Tour via ThumpN app.",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -175,7 +189,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "10% instant discount up to ₹125 on minimum transaction of ₹999 using your eligible Kotak Credit Card.",
     "deal_type": "discount",
     "offer_category": "Grocery & Essentials",
@@ -189,7 +203,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Up to 15% instant discount upto ?20,000 on Kotak Mahindra Bank Select Credit Cards",
     "deal_type": "discount",
     "offer_category": "Travel Deals",
@@ -203,7 +217,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "15% instant discount up to ₹750 on Min Bill Value of  ₹3000 via Kotak Mahindra Bank Select Credit Cards",
     "deal_type": "discount",
     "offer_category": "Dining & Food Deals",
@@ -217,11 +231,25 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Get up to 73% off on Cleartax ITR filing and services using Kotak Mahindra Bank credit and debit cards.",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
     "valid_till": "2027-03-31"
+  },
+  {
+    "uid": "3a72df7dba61",
+    "title": "Myntra: Get 10% off on minimum purchase of ₹3500 using Kotak credit card/EMI",
+    "url": "https://www.kotak.com/content/kotakcl/en/offers/offer-details/1234548008/myntra.html",
+    "source": "Kotak Offers",
+    "issuers": [
+      "Kotak"
+    ],
+    "published": "2026-12-11T18:33:36.387139+00:00",
+    "snippet": "Get 10% off on minimum purchase of ₹3500 using Kotak credit card/EMI",
+    "deal_type": "discount",
+    "offer_category": "Shopping Deals",
+    "valid_till": "2026-12-20"
   },
   {
     "uid": "0c99f100f6f3",
@@ -231,7 +259,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Flat 25% instant discount on the base fare of hotel stays, exclusively for Kotak cardholders",
     "deal_type": "discount",
     "offer_category": "Travel Deals",
@@ -245,39 +273,11 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Get flat 200 off on minimum order value of ₹500 by using Kotak Mahindra Bank debit/credit card.",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
     "valid_till": "2026-12-31"
-  },
-  {
-    "uid": "2941c5453c5e",
-    "title": "Gyftr: Get up to 40% instant discount on evoucher of 200+ brands at GYFTR via Kotak Credit & Debit Cards",
-    "url": "https://www.kotak.com/content/kotakcl/en/offers/offer-details/3333314141/gyftr.html",
-    "source": "Kotak Offers",
-    "issuers": [
-      "Kotak"
-    ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
-    "snippet": "Get up to 40% instant discount on evoucher of 200+ brands at GYFTR via Kotak Credit & Debit Cards",
-    "deal_type": "discount",
-    "offer_category": "Exclusive Discounts",
-    "valid_till": "2027-08-31"
-  },
-  {
-    "uid": "2d53ebbd5562",
-    "title": "TravelXP: Get up to 5000 off on Hotels, Domestic & International flights bookings.",
-    "url": "https://www.kotak.com/content/kotakcl/en/offers/offer-details/1234502946/travelxp.html",
-    "source": "Kotak Offers",
-    "issuers": [
-      "Kotak"
-    ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
-    "snippet": "Get up to 5000 off on Hotels, Domestic & International flights bookings.",
-    "deal_type": "discount",
-    "offer_category": "Travel Deals",
-    "valid_till": "2027-03-31"
   },
   {
     "uid": "6c634c3527bc",
@@ -287,7 +287,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Instant discount up to ₹7,000 on Kotak Credit Card EMI. Book Now.",
     "deal_type": "discount",
     "offer_category": "Travel Deals",
@@ -301,7 +301,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Instant discount up to ₹10,000 on Kotak Credit Card EMI. Shop now.",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -315,7 +315,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Instant discount up to ₹10,000 on Kotak Credit Card EMI. Shop Now.",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -329,7 +329,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Instant Discount up to ₹2,000 on Kotak Credit Card EMI. Shop Now.",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -343,7 +343,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Avail up to ₹4,000 instant discount on Kotak Credit Card EMI. Shop Now.",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -357,7 +357,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Avail up to ₹12,000 instant discount on Kotak Credit Card EMI. Shop now.",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -371,7 +371,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Get up to ₹5000 instant discount on Kotak Credit Card EMI",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -385,7 +385,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Get up to ₹5000 instant discount on Kotak Credit Card EMI",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -399,7 +399,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Avail Instant discount up to ₹5,000 on Kotak Credit Card EMI. Shop Now.",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -413,7 +413,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Instant discount up to ₹9000 on Kotak Credit Card EMI. Shop Now.",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -427,7 +427,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Instant discount up to ₹27,500 on Kotak Credit Card EMI. Shop Now.",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -441,7 +441,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Instant cashback up to ₹25,000 on Kotak Credit Card EMI",
     "deal_type": "cashback",
     "offer_category": "Electronics Deals",
@@ -455,7 +455,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Instant cashback up to ₹15,000 on Kotak Credit Card EMI",
     "deal_type": "cashback",
     "offer_category": "Electronics Deals",
@@ -469,7 +469,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Instant cashback up to ₹14,000 on Kotak Credit Card EMI",
     "deal_type": "cashback",
     "offer_category": "Electronics Deals",
@@ -483,7 +483,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Instant cashback up to ₹5,500 on Kotak Credit Card EMI",
     "deal_type": "cashback",
     "offer_category": "Electronics Deals",
@@ -497,7 +497,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Instant cashback up to ₹6,500 on Kotak Credit Card EMI",
     "deal_type": "cashback",
     "offer_category": "Electronics Deals",
@@ -511,7 +511,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Instant discount up to ₹5,000 on Kotak Credit Card EMI",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -525,7 +525,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Enjoy up to ₹30,000* instant discount with Kotak Credit Card EMI",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -539,7 +539,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Get 5% off upto Rs. 4000 on EMI orders above Rs. 3000 on select Electronics and Appliances, on Kotak Credit Card EMI.",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -553,7 +553,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Instant Discount up to ₹8,000 on Kotak Credit Card EMI. Avail Now.",
     "deal_type": "discount",
     "offer_category": "Travel Deals",
@@ -567,7 +567,7 @@
     "issuers": [
       "Kotak"
     ],
-    "published": "2026-12-10T17:08:42.486751+00:00",
+    "published": "2026-12-11T18:33:36.387139+00:00",
     "snippet": "Instant discount up to ₹4,000 on Kotak Credit Card EMI. Shop Now.",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
