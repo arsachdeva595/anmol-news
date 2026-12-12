@@ -1,13 +1,9 @@
 {
-  "generated_at": "2026-12-11T18:33:51.292Z",
+  "generated_at": "2026-12-12T17:12:59.219Z",
   "source": "deals.json",
   "issuers": [
     {
       "slug": "amex",
-      "count": 2
-    },
-    {
-      "slug": "au-sfb",
       "count": 1
     },
     {
@@ -24,7 +20,7 @@
     },
     {
       "slug": "hdfc-bank",
-      "count": 6
+      "count": 4
     },
     {
       "slug": "hsbc-india",
@@ -40,11 +36,7 @@
     },
     {
       "slug": "sbi-card",
-      "count": 60
-    },
-    {
-      "slug": "yes-bank",
-      "count": 1
+      "count": 59
     }
   ]
 }
