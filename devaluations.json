@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T17:12:58.979440+00:00",
-  "count": 32,
+  "generated_at": "2026-12-13T16:31:03.363807+00:00",
+  "count": 37,
   "devaluations": [
     {
       "uid": "8f57ecedb02c",
@@ -10,9 +10,31 @@
       "issuers": [
         "HSBC"
       ],
-      "published": "2026-12-12T17:12:44.538953+00:00",
+      "published": "2026-12-13T16:30:49.090375+00:00",
       "snippet": "Get up to 10X accelerated reward points when you spend over INR10,000.",
       "severity": "major"
+    },
+    {
+      "uid": "50231c7b6cc2",
+      "title": "Amazon Pay Gift Cards on Swiggy Instamart: Up to 10% Back With These Credit Cards",
+      "url": "https://spendwisely.in/swiggy-instamart-gift-cards-10-percent-cashback-credit-cards/",
+      "source": "SpendWisely",
+      "issuers": [],
+      "published": "2026-12-13T13:40:08+00:00",
+      "snippet": "Swiggy Instamart reportedly sells Amazon Pay and other gift cards under grocery MCC 5411. Which cards give up to 10% back, the caps, what it is worth and the risks. The post Amazon Pay Gift Cards on Swiggy Instamart: Up to 10% Back With These Credit Cards appeared first on spendwisely.in .",
+      "severity": "major"
+    },
+    {
+      "uid": "19e167610a74",
+      "title": "Amex India Transfer Partners 2026: Full List, Ratios & Best Value",
+      "url": "https://cardmaven.in/amex-india-transfer-partners/",
+      "source": "CardMaven",
+      "issuers": [
+        "American Express"
+      ],
+      "published": "2026-12-11T17:14:00+00:00",
+      "snippet": "Amex India has 7 transfer partners today. See the current ratios, the partners Amex removed, and where your MR points are worth the most.",
+      "severity": "critical"
     },
     {
       "uid": "3ff4d5190b15",
@@ -27,13 +49,37 @@
       "severity": "critical"
     },
     {
-      "uid": "9210d865ec4d",
-      "title": "Equitas Credit Card Devaluation 2027: Selfe, Tiga and PowerMiles Points Worth Up to 50% Less from 1 February",
-      "url": "https://spendwisely.in/equitas-credit-card-devaluation-2027-selfe-tiga-powermiles/",
-      "source": "SpendWisely",
+      "uid": "37c7f4b0da63",
+      "title": "Equitas Credit Card Devaluation 2027: Selfe, PowerMiles and Tiga Point Values Cut by Half",
+      "url": "https://cardmaven.in/equitas-credit-card-devaluation-2027/",
+      "source": "CardMaven",
       "issuers": [],
-      "published": "2026-12-04T15:11:36+00:00",
-      "snippet": "From 1 February 2027 Equitas Selfe, Tiga and PowerMiles points lose up to 50% of their value, and from 1 April 2027 the Diamond tier loses its 0% forex mark-up, most golf and the free flight and hotel night. Tier-wise numbers and what to do. The post Equitas Credit Card Devaluation 2027: Selfe, Tiga",
+      "published": "2026-12-10T08:15:00+00:00",
+      "snippet": "Equitas is cutting the value of reward points on its Selfe, PowerMiles and Tiga credit cards from 1 February 2027. Diamond tier points drop from ₹1 to ₹0.50 on vouchers, flights and hotels, so your points lose half their value. From 1 April 2027, Diamond also loses zero forex, 19 of its 20 golf book",
+      "severity": "critical"
+    },
+    {
+      "uid": "e033955bae0e",
+      "title": "BOBCARD Devaluation From 5 January 2027: Eterna Milestone Up to ₹8 Lakh, ₹99 Cashback Fee",
+      "url": "https://cardmaven.in/bobcard-devaluation-january-2027/",
+      "source": "CardMaven",
+      "issuers": [
+        "BOB Financial (BOBCard)"
+      ],
+      "published": "2026-12-10T08:15:00+00:00",
+      "snippet": "BOBCARD is cutting rewards on almost all its credit cards from 5 January 2027. The Eterna milestone now needs ₹8 lakh of spend instead of ₹5 lakh. Cashback redemption gets a ₹99 + GST fee, and EMI spends stop earning points. If you have BOBCARD points, redeem them before 5 January 2027 to avoid the ",
+      "severity": "critical"
+    },
+    {
+      "uid": "1643c03e8e89",
+      "title": "Axis Bank credit card devaluation: Miles conversion cut by up to 75%, annual fees hiked for three premium... - Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNZW9GMS1vN0FqTGZRVFBkLWJDY09WbWhJbTZfanV6OVNsZWZ6d1B1bG1OUUU4cV9zcWRuVjFFeXBxdHZ5RWpGRnE5aDhDWmNKNldQcWwxZXFxeDhNS0wwVnA0NENqeWlhcF9oemZUSWhMcUlkZ2ozaWVMTlEzeTRhUWQyRUJnc3pRX1R6czh5UHJvaHdfQlg0ZXZiMmt3VVg5VERSQ05BUDlIVkFKRHN6TmtfdUdTQ01wc2wwM2FtOEhGVU03ZEo1VVljMmN0bGo4QnBTZ3VqaGtORDR1bG4tVTNYUnNTcEgzVHF5a2FHZzhqaDBTQ2hmT0VQQ2NkVUxsTUpIdDMtS21TMkk5LUtF0gGUAkFVX3lxTE5HQVFacGdlZUFLZ0xISjc5ZEYzUUhoZHNMWS1vaFZETzZzdF9qNTRqc2xyRUpVZDRxd1hZRVRNTWtYNUNxQ3pndDV2b0xIZmdfeVNnSFQtRTEyYVVBWUw0alRMUmVoZXVLZ0hNajJrN0FITUh6WG5kMHNLaEpVODcycnJTVWN4NHFBWWxXeEp6WWotaWUwNXJoZXZ4Y0pLSzVTdThWbG1vLWRuYlQ3Z1REaklocFFOZVNVRjJEeXVrNUxQMi13YzBvd3ZlT3NralpiSmROM3NZeUpFeFZ3VWZEMWUwbllpd0VoRzh2X09OY1hZMzRmN0E4VzdKbFQzVlEyczlOU01kdFpYdDhmR0dmMjNUTA?oc=5",
+      "source": "Google News / devaluation",
+      "issuers": [
+        "Axis Bank"
+      ],
+      "published": "2026-12-02T08:00:00+00:00",
+      "snippet": "Axis Bank credit card devaluation: Miles conversion cut by up to 75%, annual fees hiked for three premium... Moneycontrol.com",
       "severity": "critical"
     },
     {
@@ -45,18 +91,6 @@
       "published": "2026-12-02T08:00:00+00:00",
       "snippet": "Credit card lounge access at airports: Spend limits, visit caps and rules travellers must check before flying The Times of India",
       "severity": "major"
-    },
-    {
-      "uid": "1643c03e8e89",
-      "title": "Axis Bank credit card devaluation: Miles conversion cut by up to 75%, annual fees hiked for three premium... - Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNZW9GMS1vN0FqTGZRVFBkLWJDY09WbWhJbTZfanV6OVNsZWZ6d1B1bG1OUUU4cV9zcWRuVjFFeXBxdHZ5RWpGRnE5aDhDWmNKNldQcWwxZXFxeDhNS0wwVnA0NENqeWlhcF9oemZUSWhMcUlkZ2ozaWVMTlEzeTRhUWQyRUJnc3pRX1R6czh5UHJvaHdfQlg0ZXZiMmt3VVg5VERSQ05BUDlIVkFKRHN6TmtfdUdTQ01wc2wwM2FtOEhGVU03ZEo1VVljMmN0bGo4QnBTZ3VqaGtORDR1bG4tVTNYUnNTcEgzVHF5a2FHZzhqaDBTQ2hmT0VQQ2NkVUxsTUpIdDMtS21TMkk5LUtF0gGUAkFVX3lxTE5HQVFacGdlZUFLZ0xISjc5ZEYzUUhoZHNMWS1vaFZETzZzdF9qNTRqc2xyRUpVZDRxd1hZRVRNTWtYNUNxQ3pndDV2b0xIZmdfeVNnSFQtRTEyYVVBWUw0alRMUmVoZXVLZ0hNajJrN0FITUh6WG5kMHNLaEpVODcycnJTVWN4NHFBWWxXeEp6WWotaWUwNXJoZXZ4Y0pLSzVTdThWbG1vLWRuYlQ3Z1REaklocFFOZVNVRjJEeXVrNUxQMi13YzBvd3ZlT3NralpiSmROM3NZeUpFeFZ3VWZEMWUwbllpd0VoRzh2X09OY1hZMzRmN0E4VzdKbFQzVlEyczlOU01kdFpYdDhmR0dmMjNUTA?oc=5",
-      "source": "Google News / devaluation",
-      "issuers": [
-        "Axis Bank"
-      ],
-      "published": "2026-12-02T06:41:54+00:00",
-      "snippet": "Axis Bank credit card devaluation: Miles conversion cut by up to 75%, annual fees hiked for three premium... Moneycontrol.com",
-      "severity": "critical"
     },
     {
       "uid": "70c1bda14a0f",
@@ -106,6 +140,18 @@
       "severity": "major"
     },
     {
+      "uid": "b098e3faf935",
+      "title": "Paisabazaar and Federal Bank Launch Paisaback RUPAY Credit Card with 7.5% Cashback on Grocery Spends - TheWire.in",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcUFub1JVOFJ5ZGhrVC1KRnppSGV0S0NiWFR4Nl9fSmFkMXNLNFJmNzhvOUMyS3Ixc0EtQ1JMckRBRnFGQTVwTDc4WldOQ0VVRmFEMkVOS08tanUzbWRvckRwTF9NZFo1QkdkUUlBOThmcmkzMHc2ZG16cy1EZUc5dktvdWxnbHZMSktKTFgzMHNqdGo5cjZaLTF3cUVVbWs3MHphTUE0bjN3SGJpRl9TRGREbjg1eGJsQ1RLWGk4UTV1ZVBhbTF1SjVuUmVld3pJMlAxa9IB2gFBVV95cUxPQloyaVVuSXJMcFkyNkFhLTNkdS1UMjJTcEFDVVlDR3VaRXhuUWJqcXNFVVJ4N1Q2bldOOEVJYy05Mnl6SHlyQnE2NEIyZHBkdkRXVlUyWGtqRklDU0R3OG8yMzl6TEJKM1BjUjF3LTVkcWRzRk9CMVJDQ1JrZ0gyVWM0b3A5N0Z4REJsX0lJMEo1aEN2c0xvOUJIRGR0V2F1S1h6OG1ON24yYmViUFZqZUVDdWxQNWRXSDBKVjFZaFRzOWc3LVBlazNWUWtvTXJmQnlOQ2F0MUNvQQ?oc=5",
+      "source": "Google News / offer",
+      "issuers": [
+        "Federal Bank"
+      ],
+      "published": "2026-09-14T07:00:00+00:00",
+      "snippet": "Paisabazaar and Federal Bank Launch Paisaback RUPAY Credit Card with 7.5% Cashback on Grocery Spends TheWire.in",
+      "severity": "major"
+    },
+    {
       "uid": "869be15ae019",
       "title": "Paisabazaar and Federal Bank Launch Paisaback RUPAY Credit Card with 7.5% Cashback on Grocery Spends - ANI News",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVXBDRGppaC1TYlBCMWd0M1pFazZwSEFSRUx0Rzc1ejFmVnVCbzFnZTNhdjF2eXVKTTdaaU9sTHZIR0dZWHpqN01sZ3EzTnRZTGZGWUUtbmliSlQxSnBXaXIzMks1MlNETzhvMjlfM3hYMExndERweTZhR3c4N2FmR0YyZmFkVGtEbENkNnU2ZWdSbXF6SkluRFZ5ZzNaNloySnVCbHhEdWtqQ05tSXhKV05WNkxJZ0pBOGdmdWVrZTVKSUxLZmtSZ1dpeVB4WWxMMnJXZXIxd2ZvNXdsTnhLY2JMYlI?oc=5",
@@ -127,6 +173,18 @@
       ],
       "published": "2026-09-11T07:00:00+00:00",
       "snippet": "Federal Bank, Paisabazaar launch Paisaback Credit Card with 7.5% cashback on grocery spends The Times of India",
+      "severity": "major"
+    },
+    {
+      "uid": "ab28b6002e8b",
+      "title": "American Express card changes: 2 services to go, rewards also revised - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOUtORDdqUVpSdHljMmlYTHRUSEdrQ1pnVzFfRW9QQTZJWHEtc3RxZlRmZ1JyX2t0ck9UelF3VXVsSUg5aFFscV96eDdzYW1zU2hPYm40amtQWC1wUFozM2l2SjcxVVBDSzI4R1hTMmRhNW9EcEZibEJRNWtRV3M5WHdyVjc5Q2pLT1d6aWtSTkUzMnVHc0FWRk1FUHlia0V5dVdvbFY0NktBY0EyWDd5a09zU1JkZmtoRjRtX0dIeVhlU2x2bGRNTXBvdXNmN1lhY1FZT0NiamRaU0dUbEhB0gHkAUFVX3lxTFBMbkJUVDJrN0pNRzJiNENsNklxT1B2eTNwVWpJQUtVLXFZanlicVlkdFV1N1pnUzg3eDZKOGJlOGdDbDRKNzdRQWczVW5OaGpiN2RWbmJ6RHkzNjFJTldlbnlIQ0ZIYVpCOG0xc3MxVTFLQ0t4eXNhWlBiUHU3RUY4UnZsRlJrc1VDUmcxREJ1UndvYXNZcDZodE4yUWJOWk1Ca3h0ZGRCak5tMW5qNWh5S0JYdUxTMEhweFpycFFtQnlqQkFUMTMtYjcwMmRNaFFYWm1ZbHpRV3FzYVNNaWxRWU9HUw?oc=5",
+      "source": "Google News / benefit",
+      "issuers": [
+        "American Express"
+      ],
+      "published": "2026-09-03T07:00:00+00:00",
+      "snippet": "American Express card changes: 2 services to go, rewards also revised Business Standard",
       "severity": "major"
     },
     {
@@ -224,15 +282,13 @@
       "severity": "major"
     },
     {
-      "uid": "316a5a06996a",
-      "title": "IndusInd Tiger Credit Card provides free airport lounge with zero spend requirement. Check details - Livemint Money",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQZWZMSHdnWHVMQTRaQ09TaUZnV2lTN01kZHRXbDdpakFpaVRhU0hjQi1uNkFlUzNfcU5YVzEzQVpaMUN5ejd6TkdSVUdqMFkxRVdLOENfRHhXamhxUi1wSlNGdzZXMEk0bFFDVTZzYWtwcEVFdnJSQXNVaEdORlk3ZkctQy1yTEU4aTV2ZXJ3d1UzSlNfSjNXdzkxaExad1Fidkhpd0FJWFZYczNoM3hmWHhRZ1pldHU4eDRJNlQ5a25DUFhTMkJjbFB5MlBCWVlWb1ZjN2FjWWFPNC12cmRiSWtMeHhTcWdKcGZtbHJ6VzJhUWQ4azZ2bmNFRmlya0ZGS2VkN0dRU3BQUQ?oc=5",
-      "source": "Google News / benefit",
-      "issuers": [
-        "IndusInd Bank"
-      ],
-      "published": "2026-06-05T07:00:00+00:00",
-      "snippet": "IndusInd Tiger Credit Card provides free airport lounge with zero spend requirement. Check details Livemint Money",
+      "uid": "23c03cd08d24",
+      "title": "July 1 financial changes: Higher costs, new rules and deadlines explained - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOam1aakIyVzhiRjQ5aU96eU9ma0NjOHhDcV9LQmJLWWo2MEYxTjFjZ3pZVGFQbU1lSVdWdERLRE5sMUhEbjREOWdYMjZxLVdVdDlsRVN1WTYzRXZoek05TWlSbmZEUlcwVHA3UXlyT1JqQm1WUWhjZDRreWt3SEFLT3VOZ29IWDgzWmt3bjRGYWpRMnZaVFNHZkFxbGRtTzdNMFlLME5aYVpVUlRKdmlOa2ZDeTRiRmoyMXQtWDdsMnBxbkxJc003ZWlLNXJaRVlqbXF1MjY3SEpKNlQyZGQ3T2NDTjnSAeoBQVVfeXFMT1JJa3FjcjFWRkpKYklSQnppemZrdEtJRUtYck5Wd3RJTlU1V1NvMzc5cU5tVUVrN0ZkYmV2Nkc2UGJqQ05pQm4wSEQxU0RGNlJxc0pvNjhVVXNialRwT3kzWldqLTJHUHZ0dEczUXpyak1Gd182dUhHS1BZNnExdHV0cHFSWjdWN3g2ZXlJS0hGZlJIZEpCSExSeGZ4Mmtzbk5oZUpzbDN4Vms5WUFhQWJ2MmE3MWlHb0NQYV92TUZqV2ZVRm80czRFSHMyUC1RZ2pHLTU3NVFUbnR4LVVtSmptVDZIbXdTd1dB?oc=5",
+      "source": "Google News / devaluation",
+      "issuers": [],
+      "published": "2026-06-30T07:00:00+00:00",
+      "snippet": "July 1 financial changes: Higher costs, new rules and deadlines explained Business Standard",
       "severity": "major"
     },
     {
@@ -246,13 +302,15 @@
       "severity": "critical"
     },
     {
-      "uid": "a25b568788f2",
-      "title": "Is The Golden Era Of Credit Card Ending? Why Banks Are Cutting Cashback And Lounge Access - News18",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNS21pbndibS1jVlQxRmZCbUUxMnh5ZGEzM01pay1oLTVDcFotc3NxeE9CRTgwY3QtQmkyb2lrRldqRk1KcGhjNjBQaGV2TkRXaGotX3kwaUQ2Q0V0WE9GYk52X0pyWm94SXJId0pSQ1lYVll6TVpYSGNPbC1sTUVtSVRDQzhmMW5KUE1BOEpFdlVqaUU3UnRGTUxIZWFlMmNlQnhvQWdHWHJEU2dDMnZ0a0g5TU5jcllrcUtnRE5LYTlib25lT1NPRW0zbmkyTktzRUEzRzZpdnFQNG5pWFVELTAyei13SndKdjJv0gHwAUFVX3lxTE0xQ2dWVGpBRlg0ZElxMkxmOXE1a2p5a2ptc3NhLXNpZXEwT09fQ3Vfa2lveUpxRHNzRUZqdkhBc0FBNnhZVVdwX1o2aU1VNDMxZWwtcEdzX2d3SFdBZ0ZUNlZlRHYtdWQ2dGszTTdEZUpDV2NCWGJ4VElOakN0WG5yLTNOckhTNlF3VlRfb181RExvdlQ1VlAyaG9DeWhJOEF4cks4SGNWMUdTMmtCWm9EN3FET2tVclJCSkg1c29LUThKYWdqQWpRUjg5TE9fYkJUazQwUUN2V3NPYzlNeTdaREhwRzZXbkpITmdHNzhjSQ?oc=5",
-      "source": "Google News / benefit",
-      "issuers": [],
-      "published": "2026-05-28T07:00:00+00:00",
-      "snippet": "Is The Golden Era Of Credit Card Ending? Why Banks Are Cutting Cashback And Lounge Access News18",
+      "uid": "cab49c17e317",
+      "title": "What to do with Amex Platinum Travel in 2026?",
+      "url": "https://creditcardz.in/what-to-do-with-amex-platinum-travel-in-2026/?utm_source=rss&utm_medium=rss&utm_campaign=what-to-do-with-amex-platinum-travel-in-2026",
+      "source": "CreditCardz",
+      "issuers": [
+        "American Express"
+      ],
+      "published": "2026-04-15T02:35:39+00:00",
+      "snippet": "For years, the Amex Platinum Travel card was one of the easiest recommendations simply because it was predictable and very rewarding at ₹4L annual spend. Math was simple, spend 4lk a year in a manner that you like and earn 7%+ rewards. However, with the recent devaluation, this has now changed. Amex",
       "severity": "critical"
     },
     {
