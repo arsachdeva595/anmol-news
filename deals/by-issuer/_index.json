@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-15T22:00:49.599Z",
+  "generated_at": "2026-12-16T13:41:22.396Z",
   "source": "deals.json",
   "issuers": [
     {
       "slug": "amex",
-      "count": 3
+      "count": 1
     },
     {
       "slug": "au-sfb",
@@ -16,15 +16,11 @@
     },
     {
       "slug": "bank-of-baroda",
-      "count": 23
-    },
-    {
-      "slug": "federal-bank",
-      "count": 1
+      "count": 24
     },
     {
       "slug": "hdfc-bank",
-      "count": 5
+      "count": 4
     },
     {
       "slug": "hsbc-india",
@@ -33,6 +29,10 @@
     {
       "slug": "icici-bank",
       "count": 127
+    },
+    {
+      "slug": "indusind-bank",
+      "count": 1
     },
     {
       "slug": "kotak-mahindra-bank",
