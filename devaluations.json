@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:46:32.880311+00:00",
+  "generated_at": "2026-12-18T08:40:28.289863+00:00",
   "count": 40,
   "devaluations": [
     {
@@ -10,8 +10,18 @@
       "issuers": [
         "HSBC"
       ],
-      "published": "2026-12-17T08:45:59.132563+00:00",
+      "published": "2026-12-18T08:40:15.833224+00:00",
       "snippet": "Get up to 10X accelerated reward points when you spend over INR10,000.",
+      "severity": "major"
+    },
+    {
+      "uid": "cc9bb29f9b7f",
+      "title": "Credit card changes in Jan 2027: Full list of new charges and revised rules across banks - CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQW1maWNQZThrNGVsckJvQmFkNWlvMFpRTk9EZUItUWFUc09TSFViSDJUS0luSHVkV0VoaXZDN1BwRndTa3VpVzRrd3pWb2xwMDZOOU55UVRLVWkzUlJtVzBDa3l2X1VWaDNxX2pwX0tmVktXVkhhNEpaMVNOS3c5VzlKZmxrUk9CX1hlTDZ6d0pMUjUwcFdKX0tiZ19GWjRkZjNla3Q3TWo1cno4RUlJYl9YWFhaaEtudHpNQXhieFpFX1VCQ0k1Q0VOS0h0cjN00gHWAUFVX3lxTE02NzFjY05MaUJaTHYtWmlrTkxkRW9EcDMtd0lWVlBiUlVKUkVuSW5BMDJHTDlwZndSNDFMeGk5bWRybm9tSjRQRlhmVzZ2aDRKQlNiTWp5NE8zUWY0TDVkeWROMEFFNjVKN3MwcHVJQjNKRUhnOE1QZW5mNjd2RFhtTW9pLS01UU9OMkZXOUxlWGVVR3FwNm51UXktTFI5YVdfaW1nbjdKR1QyS2ZhN2ZiXzA2XzJsUTlMQUhLck5nZ0ZXRDliUXQyOXFPTnFXbDc1QnhCdVE?oc=5",
+      "source": "Google News / devaluation",
+      "issuers": [],
+      "published": "2026-12-18T02:47:12+00:00",
+      "snippet": "Credit card changes in Jan 2027: Full list of new charges and revised rules across banks CNBC TV18",
       "severity": "major"
     },
     {
@@ -143,6 +153,16 @@
       "severity": "critical"
     },
     {
+      "uid": "1f7594247673",
+      "title": "December 1 financial changes: Cars, credit cards and GST rules set for revision - Bangalore Mirror",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcVNXaHE0SHJhY1Q4UlFCaUJNTVZfRmppRC12VDlSUHBVRXdpczBhZUtrSzgtbjJVOUFxNWY1OWZfbnVuS2lGd1Q1NWk4SlhZUnhyeFRwRVFRY1ZvdUVnTVozb2l2VUVELUQwbW9UTTNKbTN5RC1GOHluMUY1SlZEQk1wV1hCd3VOY0RDYnphREY1YVlEZFNvaVAtVlc1RGxBWXVJakJSUXpGOEE0d2dVTzR0SWFCSks2V3MtdTVRZ2tkazRjTGwwUmYwQUJ2X25ZV2M4ZnVybVVpY2NIanpuZlZJdnJlYXhHQzlpVi15YknSAfYBQVVfeXFMUGtyRVNsZE5CdWptWndDTUpfdjhYWFFXREczSG5CdGI4emYwTlY2UU02c0NaeldrQjJVbktZeFFqN2JSM216eG9uU1VyNDQ4OVBSWjczUFFlcGFfVEZVcVo1dG1OaTFVVnlzTHp1cnNrNWZxNUNxTldqVlplbDdiQ191MWppTTRJMi1ES0VnNjh1SmdSY2VQTnF6TFJSMk9aNDJPaC1IUDdKMGNUbUdVTUUwbmlObTVESGFxM3d2UjY0WmlkandiUHBkOWRWSmYyQ1poeHdqMnd0MjVIOTBtVWpSYlZQcmJQdmpFVllsckl4UWxhUENn?oc=5",
+      "source": "Google News / devaluation",
+      "issuers": [],
+      "published": "2026-12-01T08:00:00+00:00",
+      "snippet": "December 1 financial changes: Cars, credit cards and GST rules set for revision Bangalore Mirror",
+      "severity": "major"
+    },
+    {
       "uid": "ed2fe0e62070",
       "title": "Credit card rule changes in December: SBI, ICICI, Axis, HDFC and RBL revise fees, rewards and complimentary benefits - Livemint",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMlR5T2xWSGZ0ZVd1dTFZVkRwS1d4VXF0R3h3LXNXSG1MT0JCVWZyZmxlcDQ3bDVPLXY5MHprLTRjRy1EelZHZjg1Z1pONW1FQlJnSHJ0ZTZmLTNyQjllM0VweDFxNkpzaFRRWnFqZVo1WVNCQU9DR1BkS3ZEcUE1bE9qVkpOLUVvelktbmRpa05YUWc5YXY4al9VNW9nRjh1YWhrV0NWNmdtZ2prRmtOUEhFdGVfLUcySHlUc1Q5d0s2MHplN3BIX19SbFp6RURyMGl5alZydHFVbDdsU1VyLXNrQl8yTDI3N0JZU1FpOHl2REtj0gH6AUFVX3lxTFBMeldlNWF6cktTTFQ4ZC1ZbEI4RmV5RGotekhVYklTV3VGV0dHRE5YeWc1al92c2VTYXN2ZllhXzlRakNJZHhpYUpSZzcwSU90Qlh4LTBiYVhMY2w2RS1MeEFkTlBvMXNMcTB5d2VaNjVVTW9CQTJDYmJ3VEs0ZkNqZHctOUR0N3VFRHdCakxzdFV0cXNoZ3lUS0RfekxxX1dIN21fSm0wVVJJY09OSW1jemdKWjJ6RnZtN0x0TjBhbzlNY2otTXE0TU5OcGdKVXBkQkJKbjBPU2Nna1BUS2NkOGdDbDdwWEQtRVhxc3l5TkhEUzB5Z2NzQ3c?oc=5",
@@ -158,24 +178,27 @@
       "severity": "major"
     },
     {
-      "uid": "a5970a1b8dfd",
-      "title": "Before You Swipe In December, Check These Major Credit Card Rule Changes - News18",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQejdUZk5oZlZxX081dnM3akNvTU5PMzBTUnMtSERrb0VzcnY2OXpJNVNZWjV1aUs5TUZrSm9lSkpTYlBwangzdmFaZENLTVBGelM2VktxTzRSNDFhWXBmOHhndkdVV1NFU2hXSl9xbnRHYUlSeDBvZFNaSlE2emVfeGVPeHBIV3gyQTVZcWhiaUVWSk9zMF94S05zSHh0UTNZbFNGVll3eERvSXJtdGF4U3R4alpwRHgwZkt4NzNIb2lseUt2SVVpeDFxNmpnVmt6S2tacjBlTEQwd9IB3wFBVV95cUxObGhHWVUwNXVIeG9BLTZJOUlpSGUwYkdqRlc4ZjhyNHVQYURLX0ZUN3FVeFhFRnUtMldkWmtNQzh5SzBxbFN5aFpYLWV5SUhzUVFFZThPSkVLeVdabHV1NzVFVXAteFJIbktvLVBKRzltVVVVTEduQWlQOTZjRFE1eU9hRGxJSlQ4U2dNQzVNUGFjd0lrVlpRdHpwa3Ryc3FuNjRrZ0F1MGEyaVhndkpVODByVnJvUU42RDdrMjhBT0tCSzhHc1VSSUpmNXNqWVRnT2lsSUFVQ0VkTVdwTU44?oc=5",
+      "uid": "0489759be362",
+      "title": "December 2026 financial changes: Higher credit card charges, revised bank fees, NPS updates and ITR filing deadlines - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQTV8yQXdjNWxSSUNzdDFtOFlLVXBkSks3dFFWLWI0XzdyQVBfS2l5RU1fc2tPdXEyYk1oUjFHand3ZGk0Ukw3WDBCTEVtZXI5MmJmZ05YS2xseG9acnpRMnFNclJVblp5Q2lmaFNkUzVfSk1xb1BBdFNiRng1d3ZxNVp5c0pYb2JqQndpZkZjYkZPNk92RmNqNGhWZ1ZBTGZfTnFsS3BjY19KLUllM3dvc09HZDA0ek5Dc2prd3I2MnZDTDNpcWZoaVI3eFFfSUxnS0Y5b0xfV1lnNGtWYnAzeVRIaGU3RmtaUW1ma19IaFhBLVFkSTBubUFFcXcwaU1DWFZ0X3RyMHlVS3Z4eXAtWWNGRDhGckJpSXRWSWo3eldYSHdQdjAtdGhDVk5sQQ?oc=5",
       "source": "Google News / devaluation",
       "issuers": [],
       "published": "2026-11-30T08:00:00+00:00",
-      "snippet": "Before You Swipe In December, Check These Major Credit Card Rule Changes News18",
+      "snippet": "December 2026 financial changes: Higher credit card charges, revised bank fees, NPS updates and ITR filing deadlines The Economic Times",
       "severity": "major"
     },
     {
-      "uid": "35da3988481a",
-      "title": "Credit card spending surpasses ATM cash withdrawals for first time in India - CNBC TV18",
-      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNbEUweVpWc1FVNE1BSVdYekZBaHBlb1plNUxxM1JheE16NXFyenlTaVJ0OTJRYUFfLU9BVnczU1NYdzc0UlNRRUNWZXBycW1xQlVMZnJWVUpKMmhPbTRNU2VzeEltamR0NDNLcEZnaHZDODc3bjhzb0xqTVBzbk9YZnJmTkNiYm04M0o2d0Q3MkdaY0RSamt0c2VqYTFJUi1rZTNKRTd0YXpTREctaXp3cUR5MTFGVjRTZzVLbFFhWElaYlNUcTlzd0ZJaFhIYmtEb010bzUyejYzQVhKVmhWNFR1LXlDRzIxa29VVDdxa3BCV3FEMUlvUll4Q0F2S3NDR3gxbmVhV1ZEM2RkaXNETFVQbWNJcnNsYWoxQUFwRnRDTGFtNGUycGFNRmk3ejJ3UHVDT0ZB0gG7AkFVX3lxTE9CS2c0dG1hN2FFNHZwQlZiN2ZJLVlia3E1eHlxcHZIV2ZCSTJGakpYNlY4NGJtNjVIR2t6bVA3SzlXRUdTZ2dCN2dGYVJ3ejRfTG5LckJ6SVVTdERoRjYxS3I0c1YzM3A4a1p2VldqbXpSOW5QSGswbU5ESXhKdzlTWHUtelQ3RUNCLWN4d0xKQ01QYWpESzN3a2xESmtnQ3IzR2tfODhHc1RsMENGOVlrQXBKWWxadVp0Z1lxbFptRmo0OGd3WjhNdUxDSTlKd3lnbGF2XzF4Z2IwV3lXMWVKR2lSdkkyQ2s5S3l1UnNCUDhsVXZ3ZFJXVUY5Z0ZEYlpTaHZiaWdUX0c5c1RfOEF4Ul9nTU9tUHlyWXhSV2xLVGg1OFgxelkwUk1GOEwyX1ppWVJYcVY1U19KQQ?oc=5",
-      "source": "Google News / benefit",
-      "issuers": [],
-      "published": "2026-11-26T08:00:00+00:00",
-      "snippet": "Credit card spending surpasses ATM cash withdrawals for first time in India CNBC TV18",
-      "severity": "critical"
+      "uid": "c6398700e3e9",
+      "title": "December 2026 financial deadlines and rule changes: SBI, HDFC Bank, ICICI Bank credit card changes, NPS ru - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPVnBvZ2locDZuMEptNTJNQnpzdnd3ZXQ0MER5ZlpCQVoxQjVaWE1HMFo3S0o3blFpZk1NbjkzUzJPT1hJS0NIdlJ5TDJnVGRPNHFoalhqRWxPZVhOR2EtdXlDY2EtYTZpbVhEZEN3SU0tOTdFbE5pSllhN0pqNG9xTXRKbEdQR2h0cm9PWlJQX201ZG5uZjNycDQ1ZjBGSXRKR2d3UWJkdUstaU42R05Hbi1qcmFCLS1qV2Y3aGpubVU2NmJOajUxOHVIalVZN0VhaVVlMkc4dW1sMEJIejc4UEg2a3oxTDZQUXVWSmpwOFFrbjdydXBDRWpqSnFXWDZWRVhsOHdfbWttRW9XMUJSNVF0WjM4d9IBmwJBVV95cUxOYXRnZXFTcDhpTzB1SEhsTjJrdllQSlZxd3YtbGppVGR4VUQyUWtpMllXRi1lUnpmSHN4d3VJdmkzVnFXb0tiY0RxbUtNV25XZTJmcTFCZlZiUnNPelh6VlpaRjBveU5uYTY2cVlXU29Jc2JJbTZTWEg1b01QUE1ETi1vSnliR0NoT0wzUnNlT2ZkekpaX1V2TWZYU285dWk0YkNCTVdaaWZUVHN0SkJvVlBNZ1AtV2NRNmpJQWM0bjNkYmNjS3BnQjdpMTJacjlqbExGT0ZzWEhnVkROOTVVVFhCZDRIeVVSM2RONEw5YjQwS2dxR3dlWXJ2UV9rbG5GQ2ctYWxDbHZ4LXItaTB6WWtYdndsbVVyTzRz?oc=5",
+      "source": "Google News / devaluation",
+      "issuers": [
+        "HDFC",
+        "ICICI Bank"
+      ],
+      "published": "2026-11-28T08:00:00+00:00",
+      "snippet": "December 2026 financial deadlines and rule changes: SBI, HDFC Bank, ICICI Bank credit card changes, NPS ru The Economic Times",
+      "severity": "major"
     },
     {
       "uid": "6948f15faa7c",
@@ -234,20 +257,6 @@
       "severity": "major"
     },
     {
-      "uid": "59ba26883f00",
-      "title": "Debit card, credit card, cash and IMPS charges revised: What Axis, Kotak and IndusInd customers need to know? - The Financial Express",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTURxb0xLeFRuSHczOF80NW9aUTFsbXlTbDFSYkFCcXFnUXVRcHJzbThiQWJEeFNoZFotanNHVFM5SzNMZ3puQXoyR1NGREdFdEIzOUJYWTFXS0JWN3hlZkkyeHNIVjhNVTJORmVtcFhzS09wbHBtSHkySnI1MHBxNi16Z3NVbW44bnlKNnpSX1F4Z0xhVlRqOUdxV2dTX2ZMX2F2UjQ2N0hjN09JMnV2cS1keXlPWDRlOU1zQU1iZHRJc3BOLXhiaE9YZ1l5OElQSmFNUnRsT3BycktTMkctSDY4dHdyWWPSAe4BQVVfeXFMTzJ0Y0RqN3NXY0FBQXFUNzBvZVI3TGhSQU1LLW1FdHY3a0l4Qy1JcWRKYzhqYUQzNGlkSU53RzZzaWNtR0VnZFQwejdHcDdwTnpoWmhsejh2RHozbEZrd3hVQU1iNXlGU3VyQlliOWM2Ql8wclZBSy1XbFhZSXBnY3NPZjkxekR6MGxLWHBERVVMRmFTZVM4WUZ4OGd5UFRIRlBId0FnN2RXQjZZVFFTdXpYMWs1X1lxaW5JZmdRQlRTdzlGVmluV3BCOU1MMWY0V2pBS0x6Vzk3c2c2bHFRbjRSWDVxeFpDd01nbm44Zw?oc=5",
-      "source": "Google News / devaluation",
-      "issuers": [
-        "Axis Bank",
-        "IndusInd Bank",
-        "Kotak"
-      ],
-      "published": "2026-08-21T07:00:00+00:00",
-      "snippet": "Debit card, credit card, cash and IMPS charges revised: What Axis, Kotak and IndusInd customers need to know? The Financial Express",
-      "severity": "major"
-    },
-    {
       "uid": "c7c04d6b5852",
       "title": "Axis Bank credit card changes from August 28: Markup jumps 133%, reward points rules revised. Check... - Moneycontrol.com",
       "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQRDNBcDhPY2F3blpMTUQ1ZGNaQWc1WTlxbllRY3h4LXp6ZGtNamdIcm00R05ZVUxNNWpqa2ZHM2h4YkpCRzlyS3dwNHNWWkx5eC04RXNsblo2aW54cFRMa0Q1Qko1Rl9SWVozMWpYd2EzdzVNN1lXVlVmVDlZMW50ZFVSRmhjdjJFVHl4WFdxakZjSlYxYW1hODh6R29HUFpBME13MWxzTWE0LTllUW16YnJQcjI5VHZ2TE9vOV93elhfRVBJejhGZFREdEtIS0V0ZUNFMVliMUV0RW1YTnU0ZlBReUFBbXczODh1UlNBUk1rbjd4RDdwcVRoc1VxMDBxWmw3TEV4T044TzFmTFJkVzdGWdIBmAJBVV95cUxQUXBHazVMUUExTGI2c19wS1p6VmJHZmRwdzg3OWtleFJpR21STDJ4UnN5TW02RE9GNTJoWFNyd1VUQlU4ZDZiR1VBdkI2QWVRbzBCelJuT0p3anBndDVwbzNJcHA1YjBEa3JPWUtXM01TUDMyT0x4QUpPQ3ZrODJmX1hiQVpFSjBUOHZ4Sy1BZ0V4cS1BMWx4MWtwNHRReGx3Mi1WMllDZFZlbGMxbldjVXVVa3RfQzBiTjNHQkRRWUFRUWU1MjdHUndjb1AxWkhyS3puVFVhVFB1ZG53amhrVFdVNEdrbnFDbGlEeGVBUkNWVnZYdXIwUmFrN0U1ZnVJTXd4bVpqeXBSTlg5X0ZILVpEQW5abnZL?oc=5",
@@ -284,28 +293,16 @@
       "severity": "critical"
     },
     {
-      "uid": "c0f0640c91f9",
-      "title": "HDFC bank credit card caps SmartBuy reward points on brand vouchers from July 1 - Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNc0RPWGlORVIzNlU3U0N3Y3FENU5mLVVXRWpLX1dVcHVDeklmcnZyZE9rYmlWYWVLbHUySkpqRlBITFJDckNxTUs3bDd2SzNvZnEzanFTZ1BvVTJlTHNabnJEMkkxd2dIUnU2M0lFWkRQZ2dZemRPZl9WV3BZYlpEVzJWUGdMWE9iUm81Q19aaDNqb1l4VDRsaUlpZXowSC1EeTRQQ3NtakhjN001OXY1N0E4UWZHSXFCUEdpWEdBMVFhQmswcFhIWWFnSF94VlloRTBlcHZGUi3SAd4BQVVfeXFMUHJrMElBbWl5aWxHaUpTa1h3OGdtWkViaUJwdXUwZDE5OVc4WDZvZ1FsQTYtc19Zb3RhRTd3YWxhQW1rZlp6dlMzRWhQNUp0LVhldzg5OWYwR3VZXzByYTFYbEk4amI4Q0pHMUF4ak5rY0FJRWRhNWltdHN3blZDX0FPM3Itbk1jdkdxZV9yNk1PcnNrX3hUeE5jbTRXUm0wNjdWN1JqcXB5al93OHJ0M3lxVGJ2SzVWR3RscG1HSnNRYkVjWnN3Z3RxOHZoS09jbVRXVFJGQVlhS09jaHBn?oc=5",
+      "uid": "a8d5967e2047",
+      "title": "Amex Platinum Travel Card loses INR 1.9L milestone, lounge access now requires spend - www.insideflyer.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRmJkTl8zX0xuTzNGUlBPUVZNNkhCeXZaREhHc3k4bDVBaHhyM2xpXzZqX2Y3MnRoX3N3c3JMMXVLU1h2aXhpNXJUVkVpT2hLZ1Zra2xlQVhHVGpBVlhsa2phOGZONlFhNVotUFVLMURLZElKTTJKWW9XSFE5OEtOTVdYbUlXN2dJOWRRdTMtbXdhNm1MV1VNdjgyMUtpc0hXN3c5bzlzY3UxeUY4YlluNlowdG1HQQ?oc=5",
       "source": "Google News / devaluation",
       "issuers": [
-        "HDFC"
+        "American Express"
       ],
-      "published": "2026-07-01T07:00:00+00:00",
-      "snippet": "HDFC bank credit card caps SmartBuy reward points on brand vouchers from July 1 Moneycontrol.com",
+      "published": "2026-08-10T07:00:00+00:00",
+      "snippet": "Amex Platinum Travel Card loses INR 1.9L milestone, lounge access now requires spend www.insideflyer.com",
       "severity": "major"
-    },
-    {
-      "uid": "5af20fd2ff56",
-      "title": "HDFC Bank Credit Cards devalues SmartBuy Gift Vouchers accelerated rewards with new monthly cap effective today - Live From A Lounge",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQME9QWUVFUlppeU9rdC12Z2pmUjRUeF8xTVhPM255T2NyNC1zblVwZlEyMW8zc01TRWFtMVd2OXZsZ3lyZ0doOGNWMW04ckV1ZmJxaGNSM21wOFdOdTRkdmNFcENqbS1HZktocy1wX3FBQ3ZZTEkyMXp2c0pwcDN6N2dzaVdFa0RMVkFmakJZdFhPOTRKWTdyWDV2MDdDYTE4emY2TW5HMnUyZ25wUjQyaDRRSFk4bl9nU3M2WU9ZNEdPbDM1NWR0SDdvc25HNDhjWXg0aktmVQ?oc=5",
-      "source": "Google News / devaluation",
-      "issuers": [
-        "HDFC"
-      ],
-      "published": "2026-07-01T07:00:00+00:00",
-      "snippet": "HDFC Bank Credit Cards devalues SmartBuy Gift Vouchers accelerated rewards with new monthly cap effective today Live From A Lounge",
-      "severity": "critical"
     },
     {
       "uid": "f239e00dd270",
@@ -345,22 +342,10 @@
       "uid": "a25b568788f2",
       "title": "Is The Golden Era Of Credit Card Ending? Why Banks Are Cutting Cashback And Lounge Access - News18",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNS21pbndibS1jVlQxRmZCbUUxMnh5ZGEzM01pay1oLTVDcFotc3NxeE9CRTgwY3QtQmkyb2lrRldqRk1KcGhjNjBQaGV2TkRXaGotX3kwaUQ2Q0V0WE9GYk52X0pyWm94SXJId0pSQ1lYVll6TVpYSGNPbC1sTUVtSVRDQzhmMW5KUE1BOEpFdlVqaUU3UnRGTUxIZWFlMmNlQnhvQWdHWHJEU2dDMnZ0a0g5TU5jcllrcUtnRE5LYTlib25lT1NPRW0zbmkyTktzRUEzRzZpdnFQNG5pWFVELTAyei13SndKdjJv0gHwAUFVX3lxTE0xQ2dWVGpBRlg0ZElxMkxmOXE1a2p5a2ptc3NhLXNpZXEwT09fQ3Vfa2lveUpxRHNzRUZqdkhBc0FBNnhZVVdwX1o2aU1VNDMxZWwtcEdzX2d3SFdBZ0ZUNlZlRHYtdWQ2dGszTTdEZUpDV2NCWGJ4VElOakN0WG5yLTNOckhTNlF3VlRfb181RExvdlQ1VlAyaG9DeWhJOEF4cks4SGNWMUdTMmtCWm9EN3FET2tVclJCSkg1c29LUThKYWdqQWpRUjg5TE9fYkJUazQwUUN2V3NPYzlNeTdaREhwRzZXbkpITmdHNzhjSQ?oc=5",
-      "source": "Google News / benefit",
+      "source": "Google News / offer",
       "issuers": [],
       "published": "2026-05-28T07:00:00+00:00",
       "snippet": "Is The Golden Era Of Credit Card Ending? Why Banks Are Cutting Cashback And Lounge Access News18",
-      "severity": "critical"
-    },
-    {
-      "uid": "056d24fc97c5",
-      "title": "HDFC Bank credit cards just got devalued: What Regalia Gold, Diners Privilege users should know - CNBC TV18",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUjItMEVVd2dGdlZfbTVXNldaQVFUTW00ZC1kZTVMdnlCTng3eGlFNXJUb3V5Y2lIcWozSzFwWll0WmlvOUptbWMtc2ZKSkU3Y1B3Zjdzcy1fY0hBT0ZMNEE3WUVzWHZDM2JRMDAydFJQczFONVdHakM0Vk5CQ0tUUnhWaUhyQWs0ekhGVld5UnliNDNSbmlSSElxUnBFcERIX1AxY25OanpjMXFkc1ZPc2dQbjJzTF92a004bkF2dHZzMFlubGdfLXp30gHPAUFVX3lxTFBwZzIxWklwbTdETko2clBweVM1RGZ6V3BhZjJZamszeHl6dlRsS05xQy1oRkEwYTdydjIwS2VXaWY5V0cyN29BTXpDdW5qdF93cEZnM3BpUjdtdDBMZkJiNjU2c0NXWE16elo0TmE0Y0lHVVdMT1dScThZc2o1YklRQU1EVGhGd0VKOHBKWUsyUENVMkJqU2RaQ0lBSVROQVQ3MWVLWERTNFplTHAyMkZiWlZwT2FSaUlLcDZyU0d3ZnBDWnZWS2oxeS1rNXZyVQ?oc=5",
-      "source": "Google News / devaluation",
-      "issuers": [
-        "HDFC"
-      ],
-      "published": "2026-05-18T07:00:00+00:00",
-      "snippet": "HDFC Bank credit cards just got devalued: What Regalia Gold, Diners Privilege users should know CNBC TV18",
       "severity": "critical"
     },
     {
@@ -432,6 +417,18 @@
       "published": "2026-03-02T08:00:00+00:00",
       "snippet": "Why your premium credit card perks just got devalued: The big squeeze on banks Livemint",
       "severity": "critical"
+    },
+    {
+      "uid": "43da3d1eb0eb",
+      "title": "SBI Card rule changes from April 1, 2026: Reward point redemption structure revamped; check new limits, co - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQLXF3TkI0cUlHejhzSm1iMHVyZEdLS01NTDkwX0EzWmw2dExCWWhHS1lCZ2l0TlNrWDMyQWJqQ2ZWbkZaVXpOTTdkMnVVUENTeTlJb0pNQTJnRWVQaHVZTTNiTmFqOWtKekJUX1lnVUFiblZWVDZHeVgzcGRsemN6S0hmM3ZSVTV2N01xRTJxeEk5WVJQYlV4blNoN3pxZHZOTGloLXNYZEhFVUxJT1QwLVE1Yk00ZnNVRm1SXzRVU0NnaUVzYmNDaUdPdGRKYmpRUERiNmRmWm1nakQ4OWdIMFE0UU9KSm5aQnFiRjRUT3NRVXlxd3hV0gH8AUFVX3lxTFBQX3pQQ1ZCTmFyYS1kWVJlRmZ2MzN6TXd4TW9mSTllSkcwcFZjUU5kdGJOdkJmRm9vUmNkSzVtSDRxWEI0N0dod3VzVkQtMjRSVG1GWTFkWXNyc2MwZkNGWFg3bVBURG5VYm5wQzRVTUVqMFZadlB2UDRNVklMZmZ4WlRyWlZybnE5a0JCYVRBU1FNUDNsRnZ2bFRoVTMxTWtZZWpSR3AzQWN4WkxucU9JUDBFWk1SdG9oQzB3bnJMVkRZbmdMaVhZSVplSVRWN0xnN3hnMGdEa1ZtZW9HME9kX1ZzTWlfc05ZZ1lESFltanVmTFdSS3pLbnVtMg?oc=5",
+      "source": "Google News / devaluation",
+      "issuers": [
+        "SBI Card"
+      ],
+      "published": "2026-02-27T08:00:00+00:00",
+      "snippet": "SBI Card rule changes from April 1, 2026: Reward point redemption structure revamped; check new limits, co The Economic Times",
+      "severity": "major"
     },
     {
       "uid": "583699af58bf",
