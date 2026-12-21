@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T08:39:12.766111+00:00",
-  "count": 37,
+  "generated_at": "2026-12-21T09:28:21.283648+00:00",
+  "count": 40,
   "devaluations": [
     {
       "uid": "8f57ecedb02c",
@@ -10,7 +10,7 @@
       "issuers": [
         "HSBC"
       ],
-      "published": "2026-12-20T08:39:01.580411+00:00",
+      "published": "2026-12-21T09:28:08.000805+00:00",
       "snippet": "Get up to 10X accelerated reward points when you spend over INR10,000.",
       "severity": "major"
     },
@@ -35,14 +35,50 @@
       "severity": "major"
     },
     {
-      "uid": "50231c7b6cc2",
-      "title": "Amazon Pay Gift Cards on Swiggy Instamart: Up to 10% Back With These Credit Cards",
-      "url": "https://spendwisely.in/swiggy-instamart-gift-cards-10-percent-cashback-credit-cards/",
-      "source": "SpendWisely",
-      "issuers": [],
-      "published": "2026-12-13T13:40:08+00:00",
-      "snippet": "Swiggy Instamart reportedly sells Amazon Pay and other gift cards under grocery MCC 5411. Which cards give up to 10% back, the caps, what it is worth and the risks. The post Amazon Pay Gift Cards on Swiggy Instamart: Up to 10% Back With These Credit Cards appeared first on spendwisely.in .",
+      "uid": "d5926f67fdd0",
+      "title": "HDFC Bank SmartBuy Credit Card Offers",
+      "url": "https://cardinsider.com/blog/hdfc-bank-smartbuy-rewards-program-offers/",
+      "source": "CardInsider",
+      "issuers": [
+        "HDFC"
+      ],
+      "published": "2026-12-15T07:30:46+00:00",
+      "snippet": "HDFC SmartBuy is an exclusive rewards platform that allows cardholders to earn accelerated reward points on spends across categories such as travel bookings, online shopping, and gift vouchers. Depending on the card type, users can typically earn accelerated rewards (such as 5X or 10X) on eligible t",
       "severity": "major"
+    },
+    {
+      "uid": "19e167610a74",
+      "title": "Amex India Transfer Partners 2026: Full List, Ratios & Best Value",
+      "url": "https://cardmaven.in/amex-india-transfer-partners/",
+      "source": "CardMaven",
+      "issuers": [
+        "American Express"
+      ],
+      "published": "2026-12-11T17:14:00+00:00",
+      "snippet": "Amex India has 7 transfer partners today. See the current ratios, the partners Amex removed, and where your MR points are worth the most.",
+      "severity": "critical"
+    },
+    {
+      "uid": "e033955bae0e",
+      "title": "BOBCARD Devaluation From 5 January 2027: Eterna Milestone Up to ₹8 Lakh, ₹99 Cashback Fee",
+      "url": "https://cardmaven.in/bobcard-devaluation-january-2027/",
+      "source": "CardMaven",
+      "issuers": [
+        "BOB Financial (BOBCard)"
+      ],
+      "published": "2026-12-10T08:15:00+00:00",
+      "snippet": "BOBCARD is cutting rewards on almost all its credit cards from 5 January 2027. The Eterna milestone now needs ₹8 lakh of spend instead of ₹5 lakh. Cashback redemption gets a ₹99 + GST fee, and EMI spends stop earning points. If you have BOBCARD points, redeem them before 5 January 2027 to avoid the ",
+      "severity": "critical"
+    },
+    {
+      "uid": "37c7f4b0da63",
+      "title": "Equitas Credit Card Devaluation 2027: Selfe, PowerMiles and Tiga Point Values Cut by Half",
+      "url": "https://cardmaven.in/equitas-credit-card-devaluation-2027/",
+      "source": "CardMaven",
+      "issuers": [],
+      "published": "2026-12-10T08:15:00+00:00",
+      "snippet": "Equitas is cutting the value of reward points on its Selfe, PowerMiles and Tiga credit cards from 1 February 2027. Diamond tier points drop from ₹1 to ₹0.50 on vouchers, flights and hotels, so your points lose half their value. From 1 April 2027, Diamond also loses zero forex, 19 of its 20 golf book",
+      "severity": "critical"
     },
     {
       "uid": "07409c873d15",
@@ -105,13 +141,13 @@
       "severity": "critical"
     },
     {
-      "uid": "a5970a1b8dfd",
-      "title": "Before You Swipe In December, Check These Major Credit Card Rule Changes - News18",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQejdUZk5oZlZxX081dnM3akNvTU5PMzBTUnMtSERrb0VzcnY2OXpJNVNZWjV1aUs5TUZrSm9lSkpTYlBwangzdmFaZENLTVBGelM2VktxTzRSNDFhWXBmOHhndkdVV1NFU2hXSl9xbnRHYUlSeDBvZFNaSlE2emVfeGVPeHBIV3gyQTVZcWhiaUVWSk9zMF94S05zSHh0UTNZbFNGVll3eERvSXJtdGF4U3R4alpwRHgwZkt4NzNIb2lseUt2SVVpeDFxNmpnVmt6S2tacjBlTEQwd9IB3wFBVV95cUxObGhHWVUwNXVIeG9BLTZJOUlpSGUwYkdqRlc4ZjhyNHVQYURLX0ZUN3FVeFhFRnUtMldkWmtNQzh5SzBxbFN5aFpYLWV5SUhzUVFFZThPSkVLeVdabHV1NzVFVXAteFJIbktvLVBKRzltVVVVTEduQWlQOTZjRFE1eU9hRGxJSlQ4U2dNQzVNUGFjd0lrVlpRdHpwa3Ryc3FuNjRrZ0F1MGEyaVhndkpVODByVnJvUU42RDdrMjhBT0tCSzhHc1VSSUpmNXNqWVRnT2lsSUFVQ0VkTVdwTU44?oc=5",
-      "source": "Google News / offer",
+      "uid": "1f7594247673",
+      "title": "December 1 financial changes: Cars, credit cards and GST rules set for revision - Bangalore Mirror",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcVNXaHE0SHJhY1Q4UlFCaUJNTVZfRmppRC12VDlSUHBVRXdpczBhZUtrSzgtbjJVOUFxNWY1OWZfbnVuS2lGd1Q1NWk4SlhZUnhyeFRwRVFRY1ZvdUVnTVozb2l2VUVELUQwbW9UTTNKbTN5RC1GOHluMUY1SlZEQk1wV1hCd3VOY0RDYnphREY1YVlEZFNvaVAtVlc1RGxBWXVJakJSUXpGOEE0d2dVTzR0SWFCSks2V3MtdTVRZ2tkazRjTGwwUmYwQUJ2X25ZV2M4ZnVybVVpY2NIanpuZlZJdnJlYXhHQzlpVi15YknSAfYBQVVfeXFMUGtyRVNsZE5CdWptWndDTUpfdjhYWFFXREczSG5CdGI4emYwTlY2UU02c0NaeldrQjJVbktZeFFqN2JSM216eG9uU1VyNDQ4OVBSWjczUFFlcGFfVEZVcVo1dG1OaTFVVnlzTHp1cnNrNWZxNUNxTldqVlplbDdiQ191MWppTTRJMi1ES0VnNjh1SmdSY2VQTnF6TFJSMk9aNDJPaC1IUDdKMGNUbUdVTUUwbmlObTVESGFxM3d2UjY0WmlkandiUHBkOWRWSmYyQ1poeHdqMnd0MjVIOTBtVWpSYlZQcmJQdmpFVllsckl4UWxhUENn?oc=5",
+      "source": "Google News / devaluation",
       "issuers": [],
-      "published": "2026-11-30T08:00:00+00:00",
-      "snippet": "Before You Swipe In December, Check These Major Credit Card Rule Changes News18",
+      "published": "2026-12-01T08:00:00+00:00",
+      "snippet": "December 1 financial changes: Cars, credit cards and GST rules set for revision Bangalore Mirror",
       "severity": "major"
     },
     {
@@ -184,16 +220,6 @@
       ],
       "published": "2026-09-14T07:00:00+00:00",
       "snippet": "Paisabazaar and Federal Bank Launch Paisaback RUPAY Credit Card with 7.5% Cashback on Grocery Spends ANI News",
-      "severity": "major"
-    },
-    {
-      "uid": "009bb69b26f2",
-      "title": "8th Pay Commission: Terms of Reference change to include pension revision in focus; DOE may decide - Upstox",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPczQzejdLR3RhMHZ2ZXRjQm9OQ0JUVTRiZ3VVcm9UZU93aEg0bnhSV1FkckM1MkktS0tObGJrMWliNTk3TThIa0ktX09HZVJpaGxtcHNRblQ0cnlSNU5EU1RYb2VqY3MtZWMxNGo2T2F0eGtvZTBhM1pibXlBLWRQUDJ0bDdwMGZ2akdhTnRDWlZXejJyVVhSMGo1OEFBazlGWkJYcnQ5bG13QXlRcmlBd3NDalNLd09fVjFyLXVnOUQyMXFfWkdjckxzRkhwUjMyNnY1MVFFVkg1TXhRYk5tZDBVbHItdURQcTNCYjAyV0pLWGdGVnREeWtsVVQ?oc=5",
-      "source": "Google News / devaluation",
-      "issuers": [],
-      "published": "2026-08-31T07:00:00+00:00",
-      "snippet": "8th Pay Commission: Terms of Reference change to include pension revision in focus; DOE may decide Upstox",
       "severity": "major"
     },
     {
@@ -305,6 +331,18 @@
       "severity": "major"
     },
     {
+      "uid": "9552ff847f9f",
+      "title": "HDFC Bank changes SmartBuy rewards rules, caps benefits: Rules explained - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTWdUTWp3WXJLckl5alVOOGNkNzRMY1hkRlMxTUdmRm5FRFdpc0RnN2JnU2M3TjdLRC1SVG9mdlJNSGJKdENGdDdJUnRMWjNjX3NTdzRxX092VTY3WDc5SWVYNEs2SUd1QS04eE1CNDFFZF96MlF0Y1BHMnBlYnE3dlNYb05tT0lWM25vYXVCTlRWN2lwV3NDLUdTZTZZU3dmQWo4TWtXRWJ4VURaeFRFTWlhbVJpUVRVNXFJMnozNnhUYkNWcURDeHp1UW11MDhqb05KV3VIVExrZHNzd2FVYXV4c9IB6AFBVV95cUxQaW5nUkI4cHBZRFZkYVdnYVZaQ09UTVdIeHpEZzlRd2t2MW9QYW9BT2FpZzlKeGRoUnpSVUFKLU1Caks1RjV0UHR3WjFhTEQ5aWtIc00zYmdrbUp3Y0Y1d21yX3BUamdmdlJDNnZxb3NoNnpIcXRGOHJSeENucjVWRDY5SFpUSlN4Ym1pbTltb1Y5RzdTY0dYZGxjSUZrVG9lSzl0NXdLYXNTN1RCSXVFQ3Mxb0o0M1BzVTBkclQ4eDhsRWdFcDBHQWw4SWszeHA4V1pBV0U0YTdCNEp6T01LRzh6WU1TNmZr?oc=5",
+      "source": "Google News / devaluation",
+      "issuers": [
+        "HDFC"
+      ],
+      "published": "2026-07-01T07:00:00+00:00",
+      "snippet": "HDFC Bank changes SmartBuy rewards rules, caps benefits: Rules explained Business Standard",
+      "severity": "major"
+    },
+    {
       "uid": "51eb98d6ec3f",
       "title": "PhonePe SBI Select Black Credit Card devalued. Check the changes starting 1 July - Livemint Money",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQT2piRk1IVENaajVWcE1YbjdtNUdyU2dXa3k0YnZiTnhMMll6NTJIbXpicXpKS3hrcDZOVDVObUhUS1RJeDlWbGJZdEpGUWhvc1p3TElick9iMWdHOVpNaGtCaE5Zck5QcXladG5DX3BZd2xXSUlFZ3hNU3Y0dTFxM21oTGlXSW9hRnJ0czNlQXVtUS12ZDBYQm5FVmYzcUtXV0dpcTBKSFc4bWtJaWVxWHNUdEFoYmNMdlN6MlU5RVZrNFctZGwtaVo0ZzVfZW1tYUhQUkhUeUlPcDRtZ0paU0QxWjJtYjU1WjBkY1ZrLTE1Zw?oc=5",
@@ -315,13 +353,15 @@
       "severity": "critical"
     },
     {
-      "uid": "a25b568788f2",
-      "title": "Is The Golden Era Of Credit Card Ending? Why Banks Are Cutting Cashback And Lounge Access - News18",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNS21pbndibS1jVlQxRmZCbUUxMnh5ZGEzM01pay1oLTVDcFotc3NxeE9CRTgwY3QtQmkyb2lrRldqRk1KcGhjNjBQaGV2TkRXaGotX3kwaUQ2Q0V0WE9GYk52X0pyWm94SXJId0pSQ1lYVll6TVpYSGNPbC1sTUVtSVRDQzhmMW5KUE1BOEpFdlVqaUU3UnRGTUxIZWFlMmNlQnhvQWdHWHJEU2dDMnZ0a0g5TU5jcllrcUtnRE5LYTlib25lT1NPRW0zbmkyTktzRUEzRzZpdnFQNG5pWFVELTAyei13SndKdjJv0gHwAUFVX3lxTE0xQ2dWVGpBRlg0ZElxMkxmOXE1a2p5a2ptc3NhLXNpZXEwT09fQ3Vfa2lveUpxRHNzRUZqdkhBc0FBNnhZVVdwX1o2aU1VNDMxZWwtcEdzX2d3SFdBZ0ZUNlZlRHYtdWQ2dGszTTdEZUpDV2NCWGJ4VElOakN0WG5yLTNOckhTNlF3VlRfb181RExvdlQ1VlAyaG9DeWhJOEF4cks4SGNWMUdTMmtCWm9EN3FET2tVclJCSkg1c29LUThKYWdqQWpRUjg5TE9fYkJUazQwUUN2V3NPYzlNeTdaREhwRzZXbkpITmdHNzhjSQ?oc=5",
-      "source": "Google News / offer",
-      "issuers": [],
-      "published": "2026-05-28T07:00:00+00:00",
-      "snippet": "Is The Golden Era Of Credit Card Ending? Why Banks Are Cutting Cashback And Lounge Access News18",
+      "uid": "cab49c17e317",
+      "title": "What to do with Amex Platinum Travel in 2026?",
+      "url": "https://creditcardz.in/what-to-do-with-amex-platinum-travel-in-2026/?utm_source=rss&utm_medium=rss&utm_campaign=what-to-do-with-amex-platinum-travel-in-2026",
+      "source": "CreditCardz",
+      "issuers": [
+        "American Express"
+      ],
+      "published": "2026-04-15T02:35:39+00:00",
+      "snippet": "For years, the Amex Platinum Travel card was one of the easiest recommendations simply because it was predictable and very rewarding at ₹4L annual spend. Math was simple, spend 4lk a year in a manner that you like and earn 7%+ rewards. However, with the recent devaluation, this has now changed. Amex",
       "severity": "critical"
     },
     {
