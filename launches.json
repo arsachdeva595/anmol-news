@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T09:28:21.284812+00:00",
-  "count": 24,
+  "generated_at": "2026-12-22T09:25:09.672016+00:00",
+  "count": 21,
   "launches": [
     {
       "uid": "f2128e9b00e4",
@@ -10,7 +10,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-18T15:44:42+00:00",
+      "published": "2026-12-21T11:37:30+00:00",
       "snippet": "Air India and SBI Card to Launch Co-Branded Credit Card https://safariindia.com/"
     },
     {
@@ -23,17 +23,6 @@
       ],
       "published": "2026-12-14T07:00:53+00:00",
       "snippet": "IndusInd Bank has launched the ITQ IndusInd Co-branded Credit Card, a business-focused credit card designed exclusively for travel agencies, consolidators and other businesses operating in the travel ecosystem. The card has been developed in partnership with ITQ, a distributor of the Travelport Glob"
-    },
-    {
-      "uid": "2af8248e5487",
-      "title": "HDFC Bank, Times Internet and Mastercard launch India's first entertainment-led credit card - CNBC TV18",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQc2lOUl9FOHo0Q1VhYWF5dk5ZT0VDNEdNVDI1WDBSZTd2ZVd2akFrc2U5YjZZVmFfMHFIS0RUT3VvX29lNTBvUjcyeVVPMVVodXFNbnFVM3BmaVBDb19BWnBKLU56V0owbGt6emd5NUljRnFGX3BIZjZDaUt2QlU3ZGRvakVwZ1RydHZBQnBkNkE0RzU2SHd5VVprQkxtSm9BWUcydk10M2oybHFiWkpOT1BBMXcyZlNMdHkta1FmX0xmNHFDbmV4VVNrT3diM2J3YzZFVXln0gHbAUFVX3lxTFBVNHVEQUVNd29iaWtiaVhMajBvYVJQVjZHU0pDSU91TTdHdjZCWF9GYzlCYWhlVUZJaE52N2owLVZsZ0pzaUd0dS1HLXZuclFzWEUzenRpSmdZV05peVdnX3V5djJFZE9jOUNfVTRsNUx6bXFnTGRZWE1iMG9xVkw4UWN3dWNHV203cUEzenlGOW81YklpQThDZFJRVUVfd0ozM3BYVW90LWJYZ1pRRlFaUTVxaXIyeExtdHM1WnppOWxhZkNxZkZ1WDJ6dFdjYUNFckMxVVNCZk5HZw?oc=5",
-      "source": "Google News / launch",
-      "issuers": [
-        "HDFC"
-      ],
-      "published": "2026-12-09T16:22:38+00:00",
-      "snippet": "HDFC Bank, Times Internet and Mastercard launch India's first entertainment-led credit card CNBC TV18"
     },
     {
       "uid": "81067a05cb75",
@@ -58,17 +47,6 @@
       "snippet": "HSBC India launches Apple Pay for credit card customers The Paypers"
     },
     {
-      "uid": "2a5aa6b4cef6",
-      "title": "HSBC India launches Apple Pay for credit card customers - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTk02MjRjVVNVTFNSWWFCTEktSl90cGdIRG04a0NuS2MtOEFOUnZQcVdhSDNCUG8tTFhjN3Q1OEhYdXAxZUNnMVBmampXMTN4ZlprMVQ1YkJoMEU4UHZfWHp4V2pXRnU3V0FUWFFaSFlBNmV3dXRSWlhGQThUT21XTA?oc=5",
-      "source": "Google News / launch",
-      "issuers": [
-        "HSBC"
-      ],
-      "published": "2026-12-03T08:00:00+00:00",
-      "snippet": "HSBC India launches Apple Pay for credit card customers Yahoo Finance"
-    },
-    {
       "uid": "c83d8e4d0e87",
       "title": "HSBC India launches Apple Pay for Visa and Mastercard credit card users - IBS Intelligence",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN0laODlKMXcxODNyTWVxY1E4TW1mWWVTd2ZLcWI2bnRaZmV1cnJpaTR1eWxWVUZTVXloWk10S0lxQTB3ZUN2dUI3b1BaeHZOQXpyREpvTjN3RU1NWTJyWGU4VzJDbjBrTC1hd09vamU1MWdrQXMzZklDNmdDVldrRHZhRzFSOTlDemFFdFNWdW82YXF5Unh6RVhONHM5cFBEWk1SY0tmN0k1OFhiRl9z?oc=5",
@@ -78,6 +56,17 @@
       ],
       "published": "2026-12-03T08:00:00+00:00",
       "snippet": "HSBC India launches Apple Pay for Visa and Mastercard credit card users IBS Intelligence"
+    },
+    {
+      "uid": "2a5aa6b4cef6",
+      "title": "HSBC India launches Apple Pay for credit card customers - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTk02MjRjVVNVTFNSWWFCTEktSl90cGdIRG04a0NuS2MtOEFOUnZQcVdhSDNCUG8tTFhjN3Q1OEhYdXAxZUNnMVBmampXMTN4ZlprMVQ1YkJoMEU4UHZfWHp4V2pXRnU3V0FUWFFaSFlBNmV3dXRSWlhGQThUT21XTA?oc=5",
+      "source": "Google News / launch",
+      "issuers": [
+        "HSBC"
+      ],
+      "published": "2026-12-03T08:00:00+00:00",
+      "snippet": "HSBC India launches Apple Pay for credit card customers Yahoo Finance"
     },
     {
       "uid": "0f6c4b8b9434",
@@ -111,17 +100,6 @@
       ],
       "published": "2026-12-02T08:00:00+00:00",
       "snippet": "HSBC India Rolls Out Apple Pay For Credit Card Customers TradingView"
-    },
-    {
-      "uid": "314f5f27f027",
-      "title": "HSBC India launches Apple Pay for its Visa, Mastercard credit card holders - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRDByRzJhOWw3UTJpVHB5WU81UWFyYkxHWU15MC1kVmtlWjIzNVV4N3M1LU5CSXIxMnZLQlpGNTNOQld2a3dSMTRyRXM0YzZRcDN5S3dGOXBCQTlaaXVBNFh5SFJjZGNMX2lEVDFBR0dEaHE4MmtmODlaZTl5ODREZ1lLTGhjWWdrTDBtdjNvbDdhSjBobnJSejVXdGxudTN4R2Q5X2h1VWYwT01aZjhpeEluN3A2OWhiNGZ0M3ZhVFhfWllZVFVJdWdaQW9jZFVjSFE?oc=5",
-      "source": "Google News / launch",
-      "issuers": [
-        "HSBC"
-      ],
-      "published": "2026-12-02T08:00:00+00:00",
-      "snippet": "HSBC India launches Apple Pay for its Visa, Mastercard credit card holders TradingView"
     },
     {
       "uid": "875e67eb18e5",
@@ -190,15 +168,6 @@
       ],
       "published": "2025-12-17T08:00:00+00:00",
       "snippet": "Google launches Credit Card with Axis Bank — Here's what you need to know about Pay Flex Livemint"
-    },
-    {
-      "uid": "958919bef8c1",
-      "title": "Google Pay Launches Digital Credit Card in India - PYMNTS.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMW4yOEI4dUwwbU9JYXhxVWtReV9EcFhCcGpxSlhwVUFxWXlud2RpWlNHVDdDb3dSTXNIWkgwWGpZUXc0ZXRtSUNveHlGUnhjRVl1QzVrTkNtU0pZenllUXZTXzE3WF9KV3VmR3YxZ3dXUngwNjhNWGstZm1ZWklJd080RmU2YmFvMEMwZ3dTOGk?oc=5",
-      "source": "Google News / launch",
-      "issuers": [],
-      "published": "2025-12-17T08:00:00+00:00",
-      "snippet": "Google Pay Launches Digital Credit Card in India PYMNTS.com"
     },
     {
       "uid": "0b0c7b4731de",
