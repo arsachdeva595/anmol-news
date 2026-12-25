@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T09:12:16.221753+00:00",
-  "count": 34,
+  "generated_at": "2026-12-25T09:22:43.625062+00:00",
+  "count": 42,
   "devaluations": [
     {
       "uid": "8f57ecedb02c",
@@ -10,8 +10,32 @@
       "issuers": [
         "HSBC"
       ],
-      "published": "2026-12-24T09:11:42.246474+00:00",
+      "published": "2026-12-25T09:22:30.565358+00:00",
       "snippet": "Get up to 10X accelerated reward points when you spend over INR10,000.",
+      "severity": "major"
+    },
+    {
+      "uid": "cd23689222ce",
+      "title": "HDFC Credit Card Reward Points Calculator: Value and Redemption",
+      "url": "https://cardmaven.in/hdfc-credit-card-reward-points-calculator/",
+      "source": "CardMaven",
+      "issuers": [
+        "HDFC"
+      ],
+      "published": "2026-12-22T19:10:01+00:00",
+      "snippet": "Work out the reward points you earn on HDFC SmartBuy with Infinia, Diners Black or Regalia Gold, and what they are worth after HDFC's caps.",
+      "severity": "major"
+    },
+    {
+      "uid": "2dfe8668d849",
+      "title": "Earn 10X Reward Points on Daily Spends of ₹10,000 with Federal Bank Credit Cards",
+      "url": "https://cardinsider.com/blog/federal-bank-credit-card-10x-reward-points-offer/",
+      "source": "CardInsider",
+      "issuers": [
+        "Federal Bank"
+      ],
+      "published": "2026-12-22T11:10:13+00:00",
+      "snippet": "Federal Bank has rolled out a limited-period 10X Reward Points campaign for select credit cardholders, allowing them to earn accelerated rewards on eligible purchases made between December 21 and December 31, 2026. Under this offer, cardholders can earn 10X Reward Points on their entire eligible dai",
       "severity": "major"
     },
     {
@@ -33,6 +57,40 @@
       "published": "2026-12-18T02:47:12+00:00",
       "snippet": "Credit card changes in Jan 2027: Full list of new charges and revised rules across banks CNBC TV18",
       "severity": "major"
+    },
+    {
+      "uid": "d5926f67fdd0",
+      "title": "HDFC Bank SmartBuy Credit Card Offers",
+      "url": "https://cardinsider.com/blog/hdfc-bank-smartbuy-rewards-program-offers/",
+      "source": "CardInsider",
+      "issuers": [
+        "HDFC"
+      ],
+      "published": "2026-12-15T07:30:46+00:00",
+      "snippet": "HDFC SmartBuy is an exclusive rewards platform that allows cardholders to earn accelerated reward points on spends across categories such as travel bookings, online shopping, and gift vouchers. Depending on the card type, users can typically earn accelerated rewards (such as 5X or 10X) on eligible t",
+      "severity": "major"
+    },
+    {
+      "uid": "19e167610a74",
+      "title": "Amex India Transfer Partners 2026: Full List, Ratios & Best Value",
+      "url": "https://cardmaven.in/amex-india-transfer-partners/",
+      "source": "CardMaven",
+      "issuers": [
+        "American Express"
+      ],
+      "published": "2026-12-11T17:14:00+00:00",
+      "snippet": "Amex India has 7 transfer partners today. See the current ratios, the partners Amex removed, and where your MR points are worth the most.",
+      "severity": "critical"
+    },
+    {
+      "uid": "37c7f4b0da63",
+      "title": "Equitas Credit Card Devaluation 2027: Selfe, PowerMiles and Tiga Point Values Cut by Half",
+      "url": "https://cardmaven.in/equitas-credit-card-devaluation-2027/",
+      "source": "CardMaven",
+      "issuers": [],
+      "published": "2026-12-10T08:15:00+00:00",
+      "snippet": "Equitas is cutting the value of reward points on its Selfe, PowerMiles and Tiga credit cards from 1 February 2027. Diamond tier points drop from ₹1 to ₹0.50 on vouchers, flights and hotels, so your points lose half their value. From 1 April 2027, Diamond also loses zero forex, 19 of its 20 golf book",
+      "severity": "critical"
     },
     {
       "uid": "07409c873d15",
@@ -143,6 +201,16 @@
       "severity": "major"
     },
     {
+      "uid": "35da3988481a",
+      "title": "Credit card spending surpasses ATM cash withdrawals for first time in India - CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNbEUweVpWc1FVNE1BSVdYekZBaHBlb1plNUxxM1JheE16NXFyenlTaVJ0OTJRYUFfLU9BVnczU1NYdzc0UlNRRUNWZXBycW1xQlVMZnJWVUpKMmhPbTRNU2VzeEltamR0NDNLcEZnaHZDODc3bjhzb0xqTVBzbk9YZnJmTkNiYm04M0o2d0Q3MkdaY0RSamt0c2VqYTFJUi1rZTNKRTd0YXpTREctaXp3cUR5MTFGVjRTZzVLbFFhWElaYlNUcTlzd0ZJaFhIYmtEb010bzUyejYzQVhKVmhWNFR1LXlDRzIxa29VVDdxa3BCV3FEMUlvUll4Q0F2S3NDR3gxbmVhV1ZEM2RkaXNETFVQbWNJcnNsYWoxQUFwRnRDTGFtNGUycGFNRmk3ejJ3UHVDT0ZB0gG7AkFVX3lxTE9CS2c0dG1hN2FFNHZwQlZiN2ZJLVlia3E1eHlxcHZIV2ZCSTJGakpYNlY4NGJtNjVIR2t6bVA3SzlXRUdTZ2dCN2dGYVJ3ejRfTG5LckJ6SVVTdERoRjYxS3I0c1YzM3A4a1p2VldqbXpSOW5QSGswbU5ESXhKdzlTWHUtelQ3RUNCLWN4d0xKQ01QYWpESzN3a2xESmtnQ3IzR2tfODhHc1RsMENGOVlrQXBKWWxadVp0Z1lxbFptRmo0OGd3WjhNdUxDSTlKd3lnbGF2XzF4Z2IwV3lXMWVKR2lSdkkyQ2s5S3l1UnNCUDhsVXZ3ZFJXVUY5Z0ZEYlpTaHZiaWdUX0c5c1RfOEF4Ul9nTU9tUHlyWXhSV2xLVGg1OFgxelkwUk1GOEwyX1ppWVJYcVY1U19KQQ?oc=5",
+      "source": "Google News / benefit",
+      "issuers": [],
+      "published": "2026-11-26T08:00:00+00:00",
+      "snippet": "Credit card spending surpasses ATM cash withdrawals for first time in India CNBC TV18",
+      "severity": "critical"
+    },
+    {
       "uid": "6948f15faa7c",
       "title": "Credit Card Rule Changes Late 2026: 4 Checks Before Dec - Value Research",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ1lMTmFrWWIzQ1NvRkxpcmpqU1lyaUdlZXRRLVhkN2c2dUY1WURoRDlYbktSWGVvRmJOd2c5OEtzNjlfNUdPbEpMWndkV3ZHXzFJRVJsRkNiZVp6dkpOWUtBeDd2MnQ4R1pCSzdvZ3QyNUZjRnctVV9jTEJXTjhaNlFEWWFlTjZYT0VoS1ZhYjNVX1hRcXZ2LWw2R241WTdIR1pQSWFB?oc=5",
@@ -150,6 +218,18 @@
       "issuers": [],
       "published": "2026-11-12T08:00:00+00:00",
       "snippet": "Credit Card Rule Changes Late 2026: 4 Checks Before Dec Value Research",
+      "severity": "major"
+    },
+    {
+      "uid": "adb9e561bf0c",
+      "title": "Paytm, AU Small Finance Bank's RuPay credit card: 2% reward on UPI spends, 5% on Paytm Travel bookings — check benefits - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQMXl2Y3JpVFNPeHQ4dXZiYzNGR2ZBWmZVdEYwcVJIbEt4cVpBbkd6VjR0WngzVURkaG5KcEpOdS1wcDY4cTlqTk90WWZiM1lGRElscFd3Sks5R1dfX3N0N3RUUUs4MXJ6Z3F6N1QwRldBUlViX3NWN3p2TlpsUS05el9jT0puYjRtMHFwYW90RmVZb1g2a0Y5LWE1T0ZYRTZvQmhIRlYxTlhTNkNlTVU2TndhNkFfaG92NjFfblVKTERPNEJBZi0yempqSFJacVNhM2RaM0F4bDJ1dkxyTy01a21UM3NoMV9KSFFJa2pBVnNDQ0tNMzR1R0JYdkdfNzdLWmt1UmJSZjlxNFVBdTNMVU5mOGzSAZoCQVVfeXFMT24yQTlFVjF5NUNwNXFYWFZBQ0pHMTZncFFQdTRTWWhPV194dWwxZ3RBT3RVbkVzMmk2dGVRaWxwYWJraGpLMEdMYThmSnpoZDZNcC0wWF9aZFNyY2hGbW9YdWpWQlhsdGdwaDJ1eFVZX25LQmJBMkpCZnB3bHltRWRPV1VuUzZVRW9fMWlkMXpBcGlZVFdOXzNIdlQ3Zlhva0hlNUVKVEZXbHJ6X2IyMkZ3Y0xJejdHWWVxVGFJRXlwTlpDeVJLaTdwUjRVcmE3R1hzZjc0ckY5YkhkUm5xTnFUZXdBWE90MHpJZzN2dVU2RzMwS2dXYUNCdzdMYW9pZmQ2azVyLVM2MFBaRUlwQkRtc3hUSmlLZnBn?oc=5",
+      "source": "Google News / benefit",
+      "issuers": [
+        "AU Small Finance Bank"
+      ],
+      "published": "2026-10-26T07:00:00+00:00",
+      "snippet": "Paytm, AU Small Finance Bank's RuPay credit card: 2% reward on UPI spends, 5% on Paytm Travel bookings — check benefits Livemint",
       "severity": "major"
     },
     {
@@ -261,16 +341,14 @@
       "severity": "major"
     },
     {
-      "uid": "9552ff847f9f",
-      "title": "HDFC Bank changes SmartBuy rewards rules, caps benefits: Rules explained - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTWdUTWp3WXJLckl5alVOOGNkNzRMY1hkRlMxTUdmRm5FRFdpc0RnN2JnU2M3TjdLRC1SVG9mdlJNSGJKdENGdDdJUnRMWjNjX3NTdzRxX092VTY3WDc5SWVYNEs2SUd1QS04eE1CNDFFZF96MlF0Y1BHMnBlYnE3dlNYb05tT0lWM25vYXVCTlRWN2lwV3NDLUdTZTZZU3dmQWo4TWtXRWJ4VURaeFRFTWlhbVJpUVRVNXFJMnozNnhUYkNWcURDeHp1UW11MDhqb05KV3VIVExrZHNzd2FVYXV4c9IB6AFBVV95cUxQaW5nUkI4cHBZRFZkYVdnYVZaQ09UTVdIeHpEZzlRd2t2MW9QYW9BT2FpZzlKeGRoUnpSVUFKLU1Caks1RjV0UHR3WjFhTEQ5aWtIc00zYmdrbUp3Y0Y1d21yX3BUamdmdlJDNnZxb3NoNnpIcXRGOHJSeENucjVWRDY5SFpUSlN4Ym1pbTltb1Y5RzdTY0dYZGxjSUZrVG9lSzl0NXdLYXNTN1RCSXVFQ3Mxb0o0M1BzVTBkclQ4eDhsRWdFcDBHQWw4SWszeHA4V1pBV0U0YTdCNEp6T01LRzh6WU1TNmZr?oc=5",
+      "uid": "8951d125b1e7",
+      "title": "4 things cardholders should do to avoid credit card devaluation risk - Upstox",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaktYRGhsQ1kzMGFheXdsNlB2cTBSSVhCUWVmNnI3ZFczYWVpUG5talpkVjJmMWdsNGpPQVNaOEZGdzFxRWgtMDVONERRcDJiUm52cTZTbTU5ZFppRTBHNTZXd3k5MDNQRTFjN2liUm5oSXdNQlJrYjU1NUxITUdFb2pQcjFYRjNEcTFiMmNzeHlVaFpwV0dUMnZhRlpScW9OMWl5QnZMZDVxb25hWXNIME44dTVOd2VBYmRoRE51Z19WdW1xYml4WEllVEx2YTJLWm82LXNubw?oc=5",
       "source": "Google News / devaluation",
-      "issuers": [
-        "HDFC"
-      ],
-      "published": "2026-07-01T07:00:00+00:00",
-      "snippet": "HDFC Bank changes SmartBuy rewards rules, caps benefits: Rules explained Business Standard",
-      "severity": "major"
+      "issuers": [],
+      "published": "2026-06-23T07:00:00+00:00",
+      "snippet": "4 things cardholders should do to avoid credit card devaluation risk Upstox",
+      "severity": "critical"
     },
     {
       "uid": "51eb98d6ec3f",
@@ -290,6 +368,18 @@
       "issuers": [],
       "published": "2026-05-28T07:00:00+00:00",
       "snippet": "Is The Golden Era Of Credit Card Ending? Why Banks Are Cutting Cashback And Lounge Access News18",
+      "severity": "critical"
+    },
+    {
+      "uid": "cab49c17e317",
+      "title": "What to do with Amex Platinum Travel in 2026?",
+      "url": "https://creditcardz.in/what-to-do-with-amex-platinum-travel-in-2026/?utm_source=rss&utm_medium=rss&utm_campaign=what-to-do-with-amex-platinum-travel-in-2026",
+      "source": "CreditCardz",
+      "issuers": [
+        "American Express"
+      ],
+      "published": "2026-04-15T02:35:39+00:00",
+      "snippet": "For years, the Amex Platinum Travel card was one of the easiest recommendations simply because it was predictable and very rewarding at ₹4L annual spend. Math was simple, spend 4lk a year in a manner that you like and earn 7%+ rewards. However, with the recent devaluation, this has now changed. Amex",
       "severity": "critical"
     },
     {

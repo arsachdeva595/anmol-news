@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T09:12:16.222434+00:00",
-  "count": 19,
+  "generated_at": "2026-12-25T09:22:43.625993+00:00",
+  "count": 22,
   "launches": [
     {
       "uid": "f2128e9b00e4",
@@ -14,15 +14,15 @@
       "snippet": "Air India and SBI Card to Launch Co-Branded Credit Card https://safariindia.com/"
     },
     {
-      "uid": "2af8248e5487",
-      "title": "HDFC Bank, Times Internet and Mastercard launch India's first entertainment-led credit card - CNBC TV18",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQc2lOUl9FOHo0Q1VhYWF5dk5ZT0VDNEdNVDI1WDBSZTd2ZVd2akFrc2U5YjZZVmFfMHFIS0RUT3VvX29lNTBvUjcyeVVPMVVodXFNbnFVM3BmaVBDb19BWnBKLU56V0owbGt6emd5NUljRnFGX3BIZjZDaUt2QlU3ZGRvakVwZ1RydHZBQnBkNkE0RzU2SHd5VVprQkxtSm9BWUcydk10M2oybHFiWkpOT1BBMXcyZlNMdHkta1FmX0xmNHFDbmV4VVNrT3diM2J3YzZFVXln0gHbAUFVX3lxTFBVNHVEQUVNd29iaWtiaVhMajBvYVJQVjZHU0pDSU91TTdHdjZCWF9GYzlCYWhlVUZJaE52N2owLVZsZ0pzaUd0dS1HLXZuclFzWEUzenRpSmdZV05peVdnX3V5djJFZE9jOUNfVTRsNUx6bXFnTGRZWE1iMG9xVkw4UWN3dWNHV203cUEzenlGOW81YklpQThDZFJRVUVfd0ozM3BYVW90LWJYZ1pRRlFaUTVxaXIyeExtdHM1WnppOWxhZkNxZkZ1WDJ6dFdjYUNFckMxVVNCZk5HZw?oc=5",
-      "source": "Google News / launch",
+      "uid": "ae45505c6fef",
+      "title": "ITQ IndusInd Co-Branded Credit Card Launched for Travel Agencies",
+      "url": "https://cardinsider.com/blog/itq-indusind-co-branded-credit-card-launched/",
+      "source": "CardInsider",
       "issuers": [
-        "HDFC"
+        "IndusInd Bank"
       ],
-      "published": "2026-12-09T16:22:38+00:00",
-      "snippet": "HDFC Bank, Times Internet and Mastercard launch India's first entertainment-led credit card CNBC TV18"
+      "published": "2026-12-14T07:00:53+00:00",
+      "snippet": "IndusInd Bank has launched the ITQ IndusInd Co-branded Credit Card, a business-focused credit card designed exclusively for travel agencies, consolidators and other businesses operating in the travel ecosystem. The card has been developed in partnership with ITQ, a distributor of the Travelport Glob"
     },
     {
       "uid": "81067a05cb75",
@@ -69,6 +69,17 @@
       "snippet": "HSBC India launches Apple Pay for credit card customers Yahoo Finance"
     },
     {
+      "uid": "0f6c4b8b9434",
+      "title": "HSBC rolls out Apple Pay for credit card customers in India - cfo.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd1BDTGswUnU5b3FZTUJSanZ5RHdCc1NKcFQtZFpfc1lKX01BYURSWmtWRUNiRjZCb0pHZkphMk4zYVRXTm1DMnA0WkFaZm03dWIxcXc2VTZwMG5qVEpjWTJDR2M0cFl5SnlQOFVSSUZucHM5Ni1uQV92TlM3bTgyR0dPMUJzVUFDTjVWbXRoRWVYaTE1VmhNYk96aEIyV3o2anJVMEVidHFjMDNTbzFaN2h6ajVJRVVVWFVaUWxtLU1faTlHdWdMeHJPQUhKVkc30gHWAUFVX3lxTE1NWkxGWGNacWRVX2tsUGNaMFRlSmdKNjl5VDViajZFTlJnemg5ckQ4NHYzbEVNUVBxLVFoUi10YzdzWGdhNVZ2TXZON0NlX3cwa0t4OFVXdEFCb2F2Nkc1ODhGSkd5WGJEaTNqc1FSb2psWFRYcGcyczk3NUM5c0d2WHFMWWVSQW9oUkxaOUZPeTJ0NXFISFh3Y3FQRE1WLUl2NXpSYW1aZ1V6OEtfcjhoN0MtMTlMYzJ3LXFWZk5DWVc2dktKOTRfNTFQc1ZqekdsQWJLc2c?oc=5",
+      "source": "Google News / launch",
+      "issuers": [
+        "HSBC"
+      ],
+      "published": "2026-12-03T08:00:00+00:00",
+      "snippet": "HSBC rolls out Apple Pay for credit card customers in India cfo.economictimes.indiatimes.com"
+    },
+    {
       "uid": "4b511a02b757",
       "title": "HSBC India rolls out Apple Pay for Visa and Mastercard credit card users - Business Standard",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZFROcVFYN1VobkR2RmQzNUk5WnpsRzJEd0MtVWs3blVIc3gydUVIQXVBa0NReDhnX1pFaVFkem0zUE5vM296U2lwZjlmc1ltU3JvekRIY1hQM2R5X2JDeUVfMWF6T3VxYnVuNWFaRlZndWFaVXI5dGdOWnRjZXlKRDUydTFUN1MzT3B0bnlnTVc4MU9taW9Lc0xmbDZBRmJ4VUE0UUcxOUgxZVZycTBLR3o5RnplcnhhMlhfU2ZCQ1hZRVZUZmxxMVItc1VjeTdyeUxHQXNn0gHbAUFVX3lxTE5TZWxQcm9XY1R5QjQ3LWhTMTJIbl9IUktkOTRxQVl0dXpVeUhCdFlTZWRJalNfdGdWZ3VSdEF5SWRXT2MtTmcydjg1Nmdtd1RDdEExVm83TnhRVllqZW4wSHp2LUFkX09Hb1BUZlYzUElnZXRwWDZlQjVvOUNMbGtFZ3dGV3VMWGJySnNCZ3FfU1VwWHFqWHV1Y2toaC10VVdsQVlqSU5wdHlQM2dZalctQmlJUlQ0REJvaUFfTHlZaUl4MWJWRXBrcXAzaFNYb00weFo2dkdKYlBxZw?oc=5",
@@ -78,6 +89,17 @@
       ],
       "published": "2026-12-02T08:00:00+00:00",
       "snippet": "HSBC India rolls out Apple Pay for Visa and Mastercard credit card users Business Standard"
+    },
+    {
+      "uid": "47bcc8d45f09",
+      "title": "HSBC India introduces Apple Pay for credit card customers - Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcktEMFZObF8wWldzUVc2bFZ1SnRWLXJmY1JaVmhCTGhWbEpicjczUGNsUlN4bjhwOHJIbU0xU0dBaDEtM0k4WDdndW9MM2Y4aVhtdWh5dWw4TXlnY0NZQmJrdkNCVGtQclBJT2llUDZmTVlaYWxLMHFFY3dCSl9fQ1JodzNrMDJFTUdsRkJGMWpnS0FTLXlIQzNPUFBTQXNwTXZRdzZLNHVLZkg5eVRRY3U3TG9UTmM3SXRpXw?oc=5",
+      "source": "Google News / offer",
+      "issuers": [
+        "HSBC"
+      ],
+      "published": "2026-12-02T08:00:00+00:00",
+      "snippet": "HSBC India introduces Apple Pay for credit card customers Moneycontrol.com"
     },
     {
       "uid": "875e67eb18e5",
@@ -117,6 +139,15 @@
       "snippet": "Apple Pay India Launch: Why HDFC Bank, ICICI Bank And SBI Card Are Still Holding Back Kotak Neo"
     },
     {
+      "uid": "ac8ff76d079b",
+      "title": "Samsung launches first Galaxy credit card with up to 5% cash rewards - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcWtnMEU0elZObG9aRlFEdTRTQTBCQ2ZWeVc5YmF1WU5zUUhaZFdtZmxQaUR4Yldtb0s2b0swSWxiYkRXb3Bja2hEZ1BPR2RDUzZGQkxDRnJrcVc2UjZPcjFNUGdyd3pnY2gxYlpCLS1sSE9yOU0taHNjWktkN3dDSkY4c0RoYnJaVUJBUnE3WlRfQVcxMDB6NXREeTktVEl5RTZ2QmJQazV3RlpDY2hMY0hDekZjT1J1YkNpV0ZQYXQ5VXNoUFJQdTUweHVRLVYtX0RXcDNQZ0t4d0HSAeIBQVVfeXFMTzUxOFdxZ01kUEhRSzZoUHFRZWRncDNid3g2TkZDTEx0M3BvYzZDTWdwbVhHaHlIS3FsU0F4Uk8tS3BWNEtfRDhwd09na1RGbVgwM21wN3RZZm80bGFJSmExSG1EbUZtTnc0aVkwbDZSZllCNVh1TWpuQ015QTBFcXVWWUtZbWhjd3EtYU5famhJT21TRDdOeDBqQnhoUUU1S2ZSMVhvV254bTJqTkh0dGt3NGFsd2NBckFXSlg3VFBvVXN5WjVPN0NoMEhUMlM0N2J5a015QkNxSV84aEFtZWhaZw?oc=5",
+      "source": "Google News / offer",
+      "issuers": [],
+      "published": "2026-07-22T07:00:00+00:00",
+      "snippet": "Samsung launches first Galaxy credit card with up to 5% cash rewards The Indian Express"
+    },
+    {
       "uid": "0c6af41be234",
       "title": "Short Take: Google launches first ever co-branded credit card in India - ET BrandEquity",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMHpjbWlyZFlJaGN6Q2Zvblk5MkR5THF2NVlWcVo3NHoyQ0thYnRCbVA3Wm5tUjN0QndlWEdmaEVxWUgzaS1RbnUzdUNBSVAzdXpLYjJ1SlA2VnB1NmtBcFMxaDY4aGlIS1RSTXAxZGFYTWVueU5XWlJoaTVTc29pU0lZS2lkeTBtZ0w0QXpRNUJYVGxULTh6MFlLSFlZeU1HOExrMi1ycnVJRnNnVnZrTG5tc3NzRWVkeG9KRTJRamxKQnpHd0ZJRVp4M0xuTmNrbW9fek9PSEJfZkdGVkt5Tmx3Ym51UWvSAewBQVVfeXFMUHhvZkVRZTZFMVBDVG5lUGxaMG5LSjJ3VDdaRHNZSGpWUkZoVnV5MGwxbHdNZjc0ZzRqQnd2R0d1R1hycjJhd290QUpSVkRWSm9EOUc0ajkxZk84LTRoNk1hUGN4VlIzTk9sOHR6Q1p1d2xud0VXbDlnbjdPOVVQTkEtMDZFZXJmN0VMWVRfUEgyR1RxZXNfQllteC1aYkFKUzZjT2J4azVNMDdoeDg1OXdqNlZaTXBCZDZYd3psb1BadENPaXpXV2cwTWR5YTNrR2RlMnFlbGw5U0YtZzdvQ1NxVElKamMzUVlXWkk?oc=5",
@@ -124,6 +155,17 @@
       "issuers": [],
       "published": "2025-12-19T08:00:00+00:00",
       "snippet": "Short Take: Google launches first ever co-branded credit card in India ET BrandEquity"
+    },
+    {
+      "uid": "462552427e11",
+      "title": "Google Pay Launches UPI-Linked Credit Card with Axis Bank - GK Today",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMm5WcV9qXy1hRHVPMTNEODNKYlJzMkFnYzk2dzlZQW0tSTFYMGVVUHJLZTh2RWJKVGhDOF85VUhJY2ZTMVZYMGw2cW1aWWZmUzdBY1FsMUhPQ0w1clBvZkxmY1dDNTRlbXBmWU1LREFJLXRyZERBdGpWVXl5SmpuMHVQT2lvbnZK?oc=5",
+      "source": "Google News / launch",
+      "issuers": [
+        "Axis Bank"
+      ],
+      "published": "2025-12-18T08:00:00+00:00",
+      "snippet": "Google Pay Launches UPI-Linked Credit Card with Axis Bank GK Today"
     },
     {
       "uid": "9aed79031d2e",
@@ -197,17 +239,6 @@
       ],
       "published": "2025-07-28T07:00:00+00:00",
       "snippet": "Citi Launches the Citi Strata Elite Credit Card Citigroup"
-    },
-    {
-      "uid": "a8ad01043435",
-      "title": "SBI Card, PhonePe launch new credit card - CNBC TV18",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTHE2UGZacFk5UmgzSlZhX2NZbEFqTFpiY05EN0o1akQyOUxISGNzTlVCRnZZdmZIdDRxQmhFZk55bzJ1bjhiMU4xTVpiMnZKUU9Gai1HeXJiaTgybDkwdHUxeE1Rc2NHdm9IZlBqbTM4a3lFVTZuQXNFVnF5VGluQ2hITkdPejRXUll1NUJTbXBuNE1wZzIzOXV2R3lEc3hnZ2J0aTRpVExFd3ItaGlVeHNLU21raDVpSXJMNkJEWTdtbDdGYzU2Yk4zUG9Ed9IB0wFBVV95cUxPZXRUaVB1VXkwRlpTSk42d1BaS3lvZGZoMWdMU0tqSUI2blQxVEk4emxod2JXLUpzRV9IOUgxZlZyaEx0VU55MUdYXzY4NGFBcXAwMmUyeWtFR2VhWEg1djJxNEQwTW43Mk43ODY3SE8wUU9FQzZ2T1Y3b2t6WW0yUHd2c0pHVndoWFNTNkt2VVpRRkw0NElIanZqa2hMSG8wamNtMkVLSjN3OUVadnVWMmdvVU9SUzh3WkFIZ1pnaDlhdVJjM0VEbjVQNlp5RTZuQ2lz?oc=5",
-      "source": "Google News / launch",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2025-07-22T07:00:00+00:00",
-      "snippet": "SBI Card, PhonePe launch new credit card CNBC TV18"
     }
   ]
 }
