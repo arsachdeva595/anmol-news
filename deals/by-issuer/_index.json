@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:22:46.063Z",
+  "generated_at": "2026-12-26T08:56:42.587Z",
   "source": "deals.json",
   "issuers": [
     {
@@ -8,7 +8,7 @@
     },
     {
       "slug": "axis-bank",
-      "count": 108
+      "count": 107
     },
     {
       "slug": "bank-of-baroda",

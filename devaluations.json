@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T09:22:43.625062+00:00",
-  "count": 42,
+  "generated_at": "2026-12-26T08:56:42.390569+00:00",
+  "count": 35,
   "devaluations": [
     {
       "uid": "8f57ecedb02c",
@@ -10,7 +10,7 @@
       "issuers": [
         "HSBC"
       ],
-      "published": "2026-12-25T09:22:30.565358+00:00",
+      "published": "2026-12-26T08:56:29.862848+00:00",
       "snippet": "Get up to 10X accelerated reward points when you spend over INR10,000.",
       "severity": "major"
     },
@@ -69,28 +69,6 @@
       "published": "2026-12-15T07:30:46+00:00",
       "snippet": "HDFC SmartBuy is an exclusive rewards platform that allows cardholders to earn accelerated reward points on spends across categories such as travel bookings, online shopping, and gift vouchers. Depending on the card type, users can typically earn accelerated rewards (such as 5X or 10X) on eligible t",
       "severity": "major"
-    },
-    {
-      "uid": "19e167610a74",
-      "title": "Amex India Transfer Partners 2026: Full List, Ratios & Best Value",
-      "url": "https://cardmaven.in/amex-india-transfer-partners/",
-      "source": "CardMaven",
-      "issuers": [
-        "American Express"
-      ],
-      "published": "2026-12-11T17:14:00+00:00",
-      "snippet": "Amex India has 7 transfer partners today. See the current ratios, the partners Amex removed, and where your MR points are worth the most.",
-      "severity": "critical"
-    },
-    {
-      "uid": "37c7f4b0da63",
-      "title": "Equitas Credit Card Devaluation 2027: Selfe, PowerMiles and Tiga Point Values Cut by Half",
-      "url": "https://cardmaven.in/equitas-credit-card-devaluation-2027/",
-      "source": "CardMaven",
-      "issuers": [],
-      "published": "2026-12-10T08:15:00+00:00",
-      "snippet": "Equitas is cutting the value of reward points on its Selfe, PowerMiles and Tiga credit cards from 1 February 2027. Diamond tier points drop from ₹1 to ₹0.50 on vouchers, flights and hotels, so your points lose half their value. From 1 April 2027, Diamond also loses zero forex, 19 of its 20 golf book",
-      "severity": "critical"
     },
     {
       "uid": "07409c873d15",
@@ -178,16 +156,6 @@
       "severity": "major"
     },
     {
-      "uid": "a5970a1b8dfd",
-      "title": "Before You Swipe In December, Check These Major Credit Card Rule Changes - News18",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQejdUZk5oZlZxX081dnM3akNvTU5PMzBTUnMtSERrb0VzcnY2OXpJNVNZWjV1aUs5TUZrSm9lSkpTYlBwangzdmFaZENLTVBGelM2VktxTzRSNDFhWXBmOHhndkdVV1NFU2hXSl9xbnRHYUlSeDBvZFNaSlE2emVfeGVPeHBIV3gyQTVZcWhiaUVWSk9zMF94S05zSHh0UTNZbFNGVll3eERvSXJtdGF4U3R4alpwRHgwZkt4NzNIb2lseUt2SVVpeDFxNmpnVmt6S2tacjBlTEQwd9IB3wFBVV95cUxObGhHWVUwNXVIeG9BLTZJOUlpSGUwYkdqRlc4ZjhyNHVQYURLX0ZUN3FVeFhFRnUtMldkWmtNQzh5SzBxbFN5aFpYLWV5SUhzUVFFZThPSkVLeVdabHV1NzVFVXAteFJIbktvLVBKRzltVVVVTEduQWlQOTZjRFE1eU9hRGxJSlQ4U2dNQzVNUGFjd0lrVlpRdHpwa3Ryc3FuNjRrZ0F1MGEyaVhndkpVODByVnJvUU42RDdrMjhBT0tCSzhHc1VSSUpmNXNqWVRnT2lsSUFVQ0VkTVdwTU44?oc=5",
-      "source": "Google News / devaluation",
-      "issuers": [],
-      "published": "2026-11-30T08:00:00+00:00",
-      "snippet": "Before You Swipe In December, Check These Major Credit Card Rule Changes News18",
-      "severity": "major"
-    },
-    {
       "uid": "c6398700e3e9",
       "title": "December 2026 financial deadlines and rule changes: SBI, HDFC Bank, ICICI Bank credit card changes, NPS ru - The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPVnBvZ2locDZuMEptNTJNQnpzdnd3ZXQ0MER5ZlpCQVoxQjVaWE1HMFo3S0o3blFpZk1NbjkzUzJPT1hJS0NIdlJ5TDJnVGRPNHFoalhqRWxPZVhOR2EtdXlDY2EtYTZpbVhEZEN3SU0tOTdFbE5pSllhN0pqNG9xTXRKbEdQR2h0cm9PWlJQX201ZG5uZjNycDQ1ZjBGSXRKR2d3UWJkdUstaU42R05Hbi1qcmFCLS1qV2Y3aGpubVU2NmJOajUxOHVIalVZN0VhaVVlMkc4dW1sMEJIejc4UEg2a3oxTDZQUXVWSmpwOFFrbjdydXBDRWpqSnFXWDZWRVhsOHdfbWttRW9XMUJSNVF0WjM4d9IBmwJBVV95cUxOYXRnZXFTcDhpTzB1SEhsTjJrdllQSlZxd3YtbGppVGR4VUQyUWtpMllXRi1lUnpmSHN4d3VJdmkzVnFXb0tiY0RxbUtNV25XZTJmcTFCZlZiUnNPelh6VlpaRjBveU5uYTY2cVlXU29Jc2JJbTZTWEg1b01QUE1ETi1vSnliR0NoT0wzUnNlT2ZkekpaX1V2TWZYU285dWk0YkNCTVdaaWZUVHN0SkJvVlBNZ1AtV2NRNmpJQWM0bjNkYmNjS3BnQjdpMTJacjlqbExGT0ZzWEhnVkROOTVVVFhCZDRIeVVSM2RONEw5YjQwS2dxR3dlWXJ2UV9rbG5GQ2ctYWxDbHZ4LXItaTB6WWtYdndsbVVyTzRz?oc=5",
@@ -201,16 +169,6 @@
       "severity": "major"
     },
     {
-      "uid": "35da3988481a",
-      "title": "Credit card spending surpasses ATM cash withdrawals for first time in India - CNBC TV18",
-      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNbEUweVpWc1FVNE1BSVdYekZBaHBlb1plNUxxM1JheE16NXFyenlTaVJ0OTJRYUFfLU9BVnczU1NYdzc0UlNRRUNWZXBycW1xQlVMZnJWVUpKMmhPbTRNU2VzeEltamR0NDNLcEZnaHZDODc3bjhzb0xqTVBzbk9YZnJmTkNiYm04M0o2d0Q3MkdaY0RSamt0c2VqYTFJUi1rZTNKRTd0YXpTREctaXp3cUR5MTFGVjRTZzVLbFFhWElaYlNUcTlzd0ZJaFhIYmtEb010bzUyejYzQVhKVmhWNFR1LXlDRzIxa29VVDdxa3BCV3FEMUlvUll4Q0F2S3NDR3gxbmVhV1ZEM2RkaXNETFVQbWNJcnNsYWoxQUFwRnRDTGFtNGUycGFNRmk3ejJ3UHVDT0ZB0gG7AkFVX3lxTE9CS2c0dG1hN2FFNHZwQlZiN2ZJLVlia3E1eHlxcHZIV2ZCSTJGakpYNlY4NGJtNjVIR2t6bVA3SzlXRUdTZ2dCN2dGYVJ3ejRfTG5LckJ6SVVTdERoRjYxS3I0c1YzM3A4a1p2VldqbXpSOW5QSGswbU5ESXhKdzlTWHUtelQ3RUNCLWN4d0xKQ01QYWpESzN3a2xESmtnQ3IzR2tfODhHc1RsMENGOVlrQXBKWWxadVp0Z1lxbFptRmo0OGd3WjhNdUxDSTlKd3lnbGF2XzF4Z2IwV3lXMWVKR2lSdkkyQ2s5S3l1UnNCUDhsVXZ3ZFJXVUY5Z0ZEYlpTaHZiaWdUX0c5c1RfOEF4Ul9nTU9tUHlyWXhSV2xLVGg1OFgxelkwUk1GOEwyX1ppWVJYcVY1U19KQQ?oc=5",
-      "source": "Google News / benefit",
-      "issuers": [],
-      "published": "2026-11-26T08:00:00+00:00",
-      "snippet": "Credit card spending surpasses ATM cash withdrawals for first time in India CNBC TV18",
-      "severity": "critical"
-    },
-    {
       "uid": "6948f15faa7c",
       "title": "Credit Card Rule Changes Late 2026: 4 Checks Before Dec - Value Research",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ1lMTmFrWWIzQ1NvRkxpcmpqU1lyaUdlZXRRLVhkN2c2dUY1WURoRDlYbktSWGVvRmJOd2c5OEtzNjlfNUdPbEpMWndkV3ZHXzFJRVJsRkNiZVp6dkpOWUtBeDd2MnQ4R1pCSzdvZ3QyNUZjRnctVV9jTEJXTjhaNlFEWWFlTjZYT0VoS1ZhYjNVX1hRcXZ2LWw2R241WTdIR1pQSWFB?oc=5",
@@ -221,27 +179,15 @@
       "severity": "major"
     },
     {
-      "uid": "adb9e561bf0c",
-      "title": "Paytm, AU Small Finance Bank's RuPay credit card: 2% reward on UPI spends, 5% on Paytm Travel bookings — check benefits - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQMXl2Y3JpVFNPeHQ4dXZiYzNGR2ZBWmZVdEYwcVJIbEt4cVpBbkd6VjR0WngzVURkaG5KcEpOdS1wcDY4cTlqTk90WWZiM1lGRElscFd3Sks5R1dfX3N0N3RUUUs4MXJ6Z3F6N1QwRldBUlViX3NWN3p2TlpsUS05el9jT0puYjRtMHFwYW90RmVZb1g2a0Y5LWE1T0ZYRTZvQmhIRlYxTlhTNkNlTVU2TndhNkFfaG92NjFfblVKTERPNEJBZi0yempqSFJacVNhM2RaM0F4bDJ1dkxyTy01a21UM3NoMV9KSFFJa2pBVnNDQ0tNMzR1R0JYdkdfNzdLWmt1UmJSZjlxNFVBdTNMVU5mOGzSAZoCQVVfeXFMT24yQTlFVjF5NUNwNXFYWFZBQ0pHMTZncFFQdTRTWWhPV194dWwxZ3RBT3RVbkVzMmk2dGVRaWxwYWJraGpLMEdMYThmSnpoZDZNcC0wWF9aZFNyY2hGbW9YdWpWQlhsdGdwaDJ1eFVZX25LQmJBMkpCZnB3bHltRWRPV1VuUzZVRW9fMWlkMXpBcGlZVFdOXzNIdlQ3Zlhva0hlNUVKVEZXbHJ6X2IyMkZ3Y0xJejdHWWVxVGFJRXlwTlpDeVJLaTdwUjRVcmE3R1hzZjc0ckY5YkhkUm5xTnFUZXdBWE90MHpJZzN2dVU2RzMwS2dXYUNCdzdMYW9pZmQ2azVyLVM2MFBaRUlwQkRtc3hUSmlLZnBn?oc=5",
-      "source": "Google News / benefit",
-      "issuers": [
-        "AU Small Finance Bank"
-      ],
-      "published": "2026-10-26T07:00:00+00:00",
-      "snippet": "Paytm, AU Small Finance Bank's RuPay credit card: 2% reward on UPI spends, 5% on Paytm Travel bookings — check benefits Livemint",
-      "severity": "major"
-    },
-    {
-      "uid": "869be15ae019",
-      "title": "Paisabazaar and Federal Bank Launch Paisaback RUPAY Credit Card with 7.5% Cashback on Grocery Spends - ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVXBDRGppaC1TYlBCMWd0M1pFazZwSEFSRUx0Rzc1ejFmVnVCbzFnZTNhdjF2eXVKTTdaaU9sTHZIR0dZWHpqN01sZ3EzTnRZTGZGWUUtbmliSlQxSnBXaXIzMks1MlNETzhvMjlfM3hYMExndERweTZhR3c4N2FmR0YyZmFkVGtEbENkNnU2ZWdSbXF6SkluRFZ5ZzNaNloySnVCbHhEdWtqQ05tSXhKV05WNkxJZ0pBOGdmdWVrZTVKSUxLZmtSZ1dpeVB4WWxMMnJXZXIxd2ZvNXdsTnhLY2JMYlI?oc=5",
+      "uid": "0d8b993ee7fc",
+      "title": "Paisabazaar and Federal Bank Launch Paisaback RUPAY Credit Card with 7.5% Cashback on Grocery Spends - ThePrint",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQlZxWE9EVWpOaG4zR2Y0ckV1Yl9LeDVfVEZhSFBmVHNqZkdKX3RFVzNxNVVXdDM3SEl5OGxxcmhnVklSV000S1NGeFN1Zl9yODNsc2REUzlQanBjYkkwWkZBT3Z5MFQ2MTJzcFJkUURCc1Q1MXBhSXAyaktOMmozOEUzVmZWallFbUs4eG4zcjBsUVVuQ1B1aXdyQmk1ZXpJXzYyS2JWTUUycUV0VTdaLUlNN2NHUmNtQmpIeURQNld5dm1Mb1lmWGRyZ0ZzNm4zbWxCYTh4YnJxYXJhUWZZctIB5gFBVV95cUxQVTVsdnU3VlBLaHJ0dkJWTFZMQlB4aXljYWFoa0k1QXJDcmE2ZF9MVWFucElVMVJ2VDRROWVRSFZjY1Q1NmhaX3pqT0xuUDhxQ215eTNTdUllalR1TDVNQk9sUnUwYW1NeDYxYjdpSTZ6RWlzbmVVNW9QYUg3NEZHdjlsVUR1U0NEWDhpNnZlOTdjcXpsLXdYcmVVSmdQMDM5ZC0xS3FtdG42SFBpNDJYZjgzS3FCUDNvUndOVi01REpNQnk2Q1hPMzBsZmRSYmdSaEtMQjNGc2didmROQlFmNG1wTVNYZw?oc=5",
       "source": "Google News / offer",
       "issuers": [
         "Federal Bank"
       ],
       "published": "2026-09-14T07:00:00+00:00",
-      "snippet": "Paisabazaar and Federal Bank Launch Paisaback RUPAY Credit Card with 7.5% Cashback on Grocery Spends ANI News",
+      "snippet": "Paisabazaar and Federal Bank Launch Paisaback RUPAY Credit Card with 7.5% Cashback on Grocery Spends ThePrint",
       "severity": "major"
     },
     {
@@ -315,18 +261,6 @@
       "published": "2026-08-10T07:00:00+00:00",
       "snippet": "American Express Platinum Travel Card gets another devaluation: INR 1.9 lakh milestone removed, INR 7 lakh milestone rewards cut, lounge access gets a spend condition Live From A Lounge",
       "severity": "critical"
-    },
-    {
-      "uid": "a8d5967e2047",
-      "title": "Amex Platinum Travel Card loses INR 1.9L milestone, lounge access now requires spend - www.insideflyer.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRmJkTl8zX0xuTzNGUlBPUVZNNkhCeXZaREhHc3k4bDVBaHhyM2xpXzZqX2Y3MnRoX3N3c3JMMXVLU1h2aXhpNXJUVkVpT2hLZ1Zra2xlQVhHVGpBVlhsa2phOGZONlFhNVotUFVLMURLZElKTTJKWW9XSFE5OEtOTVdYbUlXN2dJOWRRdTMtbXdhNm1MV1VNdjgyMUtpc0hXN3c5bzlzY3UxeUY4YlluNlowdG1HQQ?oc=5",
-      "source": "Google News / devaluation",
-      "issuers": [
-        "American Express"
-      ],
-      "published": "2026-08-10T07:00:00+00:00",
-      "snippet": "Amex Platinum Travel Card loses INR 1.9L milestone, lounge access now requires spend www.insideflyer.com",
-      "severity": "major"
     },
     {
       "uid": "f239e00dd270",
@@ -460,18 +394,6 @@
       "issuers": [],
       "published": "2024-11-20T08:00:00+00:00",
       "snippet": "The Devaluation Effect: Are Credit Card Rewards Losing Their Luster? The Core",
-      "severity": "critical"
-    },
-    {
-      "uid": "6705aebf986a",
-      "title": "No CV points for govt, utility spends: Axis Vistara credit card devalued - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORVFIQ3J6dWdBLWdMSnlkVzJGblE4d29pdVlCTEpKbW5FMTFxQkdMeC1pd3MtQlFuOElOUlRsd2oweUNRdk85MzAzUDd4YTNubU9wRWZ2eEtfajhlal9RRzNQUWRaQ1plUjZ2blNqWG9JNHZsNVltNmZkX3lwakFzTTJRVE1maWVEOVBIVXV4QVZHa3o2RzBJOXYzNWpMZjZWOE1JbHhiLWtVNDlZcXNLbVp1SzJRWjd2ZV9FZ3FUbWY0TUVWZDhNRmR1QjNzTkJ3aThhc3NaRHpmM2FDeThvRXdJTUxRQdIB6wFBVV95cUxNZjJTUVd3dGdwbXVjYVlwci1sWGp2RW1RX3JsM2xDMHRkV0Ezd054R1p0TDJCbWtNWlIySXVaaHFJTVhXMGlOOEZOOG9rLV95dGhTZG1XZFV2MVExN184OEJLVDB0LWIxRzJNdENRUHlLcHNFVzQwMnQ0QVY4ZmdwNzljVDI0czNsNngwOHotU3c1bFRmOTdSMzM3TnZlUFB3ZVNBVU1ENlRiUzFCc1kzT0NEYkJLd2xHcFNOdVZOYkJkTjJrNHlCTy1KZlpLQmJpSXA3bUpiTHgzVFNXcmtqRUNSSGIwUXM2MGN3?oc=5",
-      "source": "Google News / devaluation",
-      "issuers": [
-        "Axis Bank"
-      ],
-      "published": "2023-11-29T08:00:00+00:00",
-      "snippet": "No CV points for govt, utility spends: Axis Vistara credit card devalued Business Standard",
       "severity": "critical"
     },
     {
