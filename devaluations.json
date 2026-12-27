@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T08:56:42.390569+00:00",
-  "count": 35,
+  "generated_at": "2026-12-27T09:17:06.260870+00:00",
+  "count": 36,
   "devaluations": [
     {
       "uid": "8f57ecedb02c",
@@ -10,8 +10,20 @@
       "issuers": [
         "HSBC"
       ],
-      "published": "2026-12-26T08:56:29.862848+00:00",
+      "published": "2026-12-27T09:16:52.698814+00:00",
       "snippet": "Get up to 10X accelerated reward points when you spend over INR10,000.",
+      "severity": "major"
+    },
+    {
+      "uid": "3000eadd9042",
+      "title": "IndusInd Cashin and Cashin Plus Launched: 5% Online, 2% UPI Cashback, the Caps and Who Should Get Them",
+      "url": "https://spendwisely.in/indusind-cashin-cashin-plus-credit-card-launch/",
+      "source": "SpendWisely",
+      "issuers": [
+        "IndusInd Bank"
+      ],
+      "published": "2026-12-26T10:17:44+00:00",
+      "snippet": "IndusInd's new RuPay Cashin and Cashin Plus cards pay 5% online, 2% on UPI and 1% in stores, but the ₹500 and ₹1,000 caps bite early. Fees, maths and who should apply. The post IndusInd Cashin and Cashin Plus Launched: 5% Online, 2% UPI Cashback, the Caps and Who Should Get Them appeared first on sp",
       "severity": "major"
     },
     {
@@ -179,6 +191,18 @@
       "severity": "major"
     },
     {
+      "uid": "adb9e561bf0c",
+      "title": "Paytm, AU Small Finance Bank's RuPay credit card: 2% reward on UPI spends, 5% on Paytm Travel bookings — check benefits - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQMXl2Y3JpVFNPeHQ4dXZiYzNGR2ZBWmZVdEYwcVJIbEt4cVpBbkd6VjR0WngzVURkaG5KcEpOdS1wcDY4cTlqTk90WWZiM1lGRElscFd3Sks5R1dfX3N0N3RUUUs4MXJ6Z3F6N1QwRldBUlViX3NWN3p2TlpsUS05el9jT0puYjRtMHFwYW90RmVZb1g2a0Y5LWE1T0ZYRTZvQmhIRlYxTlhTNkNlTVU2TndhNkFfaG92NjFfblVKTERPNEJBZi0yempqSFJacVNhM2RaM0F4bDJ1dkxyTy01a21UM3NoMV9KSFFJa2pBVnNDQ0tNMzR1R0JYdkdfNzdLWmt1UmJSZjlxNFVBdTNMVU5mOGzSAZoCQVVfeXFMT24yQTlFVjF5NUNwNXFYWFZBQ0pHMTZncFFQdTRTWWhPV194dWwxZ3RBT3RVbkVzMmk2dGVRaWxwYWJraGpLMEdMYThmSnpoZDZNcC0wWF9aZFNyY2hGbW9YdWpWQlhsdGdwaDJ1eFVZX25LQmJBMkpCZnB3bHltRWRPV1VuUzZVRW9fMWlkMXpBcGlZVFdOXzNIdlQ3Zlhva0hlNUVKVEZXbHJ6X2IyMkZ3Y0xJejdHWWVxVGFJRXlwTlpDeVJLaTdwUjRVcmE3R1hzZjc0ckY5YkhkUm5xTnFUZXdBWE90MHpJZzN2dVU2RzMwS2dXYUNCdzdMYW9pZmQ2azVyLVM2MFBaRUlwQkRtc3hUSmlLZnBn?oc=5",
+      "source": "Google News / benefit",
+      "issuers": [
+        "AU Small Finance Bank"
+      ],
+      "published": "2026-10-26T07:00:00+00:00",
+      "snippet": "Paytm, AU Small Finance Bank's RuPay credit card: 2% reward on UPI spends, 5% on Paytm Travel bookings — check benefits Livemint",
+      "severity": "major"
+    },
+    {
       "uid": "0d8b993ee7fc",
       "title": "Paisabazaar and Federal Bank Launch Paisaback RUPAY Credit Card with 7.5% Cashback on Grocery Spends - ThePrint",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQlZxWE9EVWpOaG4zR2Y0ckV1Yl9LeDVfVEZhSFBmVHNqZkdKX3RFVzNxNVVXdDM3SEl5OGxxcmhnVklSV000S1NGeFN1Zl9yODNsc2REUzlQanBjYkkwWkZBT3Z5MFQ2MTJzcFJkUURCc1Q1MXBhSXAyaktOMmozOEUzVmZWallFbUs4eG4zcjBsUVVuQ1B1aXdyQmk1ZXpJXzYyS2JWTUUycUV0VTdaLUlNN2NHUmNtQmpIeURQNld5dm1Mb1lmWGRyZ0ZzNm4zbWxCYTh4YnJxYXJhUWZZctIB5gFBVV95cUxQVTVsdnU3VlBLaHJ0dkJWTFZMQlB4aXljYWFoa0k1QXJDcmE2ZF9MVWFucElVMVJ2VDRROWVRSFZjY1Q1NmhaX3pqT0xuUDhxQ215eTNTdUllalR1TDVNQk9sUnUwYW1NeDYxYjdpSTZ6RWlzbmVVNW9QYUg3NEZHdjlsVUR1U0NEWDhpNnZlOTdjcXpsLXdYcmVVSmdQMDM5ZC0xS3FtdG42SFBpNDJYZjgzS3FCUDNvUndOVi01REpNQnk2Q1hPMzBsZmRSYmdSaEtMQjNGc2didmROQlFmNG1wTVNYZw?oc=5",
@@ -251,18 +275,6 @@
       "severity": "major"
     },
     {
-      "uid": "c88348b6e626",
-      "title": "American Express Platinum Travel Card gets another devaluation: INR 1.9 lakh milestone removed, INR 7 lakh milestone rewards cut, lounge access gets a spend condition - Live From A Lounge",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPZ3pzNkdUSzZTcUJzekNPV0FDMGtha1ZfQkNHRXVqengtb09RM1FKTk4zQnE5eDlKYjlhQnpvQnNLbHdGdW0yb3YtcTl4eE0welg4U0tIcmJfVkg0QVdnRkN1T3NrZW9seUNVQkZ1MzJUYTZQWkswQU1vUlprckdsNkV3Z2dmcVFjM09mNWJiQWxvS0JHT2RkaGFKX1ZDVmZ3cFJiaW1qVGZUYk4yY3ViSm80QzMtbVplUXJjRGk3d25oYWtNWUhGcEIzYzFFS3NSeVRCd21uQkk4WjFsSldXWl8yNTg0amQwT1N0R3pRMGU4b2pCczQ4ZjA1QjU0MEQtUXB5YXBONXFONUh3T2JNeEZMd3Y5REp2c1d2Rg?oc=5",
-      "source": "Google News / devaluation",
-      "issuers": [
-        "American Express"
-      ],
-      "published": "2026-08-10T07:00:00+00:00",
-      "snippet": "American Express Platinum Travel Card gets another devaluation: INR 1.9 lakh milestone removed, INR 7 lakh milestone rewards cut, lounge access gets a spend condition Live From A Lounge",
-      "severity": "critical"
-    },
-    {
       "uid": "f239e00dd270",
       "title": "HDFC Bank credit card caps SmartBuy brand voucher rewards from July 1 — What changes for customers? - Livemint",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObXA0Y00yak4tVDVZYzV0NUMyc1JDVS13UXJYQ0lZQkFKb1U0elNMR0VKMnN1Z3I1c3ZLXzVlekdMRUNCdWFsbmxPdkJUcDBNMDYwRFNvd3VTQzRjV1ZnNGoxNlA2a1ZIYWpPWER5MFUwd1pGQTM1c0pFLVVnUC1MQnlTdE52cWI3aDNWLVlOVllFeHlFR3BZN1VibG4xN3pYWTM0TUZXUlN5LUlXU1dpODN4SElSeDVtTGlzT3hkT3lqNG9hdWNIeWVfX3hDalMyOTN4WjQ3emtNV25OY05CdTZyd0lMbG5fV3hjbnV5aGJnVXhURkNN0gH8AUFVX3lxTE5mcUVjbU95eU5XS1o4TzBKYzYwNWdDVlNMUFVCbExYZHNENU1qMTNOdy1HYm1rNlJCVDJzLVlLYVg1UlRaSnFSRzB5QnlWc1ViZ05PZ3lyZ01WVklpd3h6VW0xbUx3clZCX0RmX3pNVDg4QWU0bVNDVGMxM0R5OFVqTWFreGJmTFYzLXM4LS1wUjcyVnJNU0ZaZ1A2MGNCSmtMSHdrUS1iX3J3aFdPRjNYTWtMYkFMM0I2bFUtN3htSzdHdk80THQ4Q2VLTlhxTXh0eFhBNG0wMWpidjZjOTZyMEw5bGtFX0RELVpwb0N0ckI4b2ZzTXkxMFVzaQ?oc=5",
@@ -273,16 +285,6 @@
       "published": "2026-07-01T07:00:00+00:00",
       "snippet": "HDFC Bank credit card caps SmartBuy brand voucher rewards from July 1 — What changes for customers? Livemint",
       "severity": "major"
-    },
-    {
-      "uid": "8951d125b1e7",
-      "title": "4 things cardholders should do to avoid credit card devaluation risk - Upstox",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaktYRGhsQ1kzMGFheXdsNlB2cTBSSVhCUWVmNnI3ZFczYWVpUG5talpkVjJmMWdsNGpPQVNaOEZGdzFxRWgtMDVONERRcDJiUm52cTZTbTU5ZFppRTBHNTZXd3k5MDNQRTFjN2liUm5oSXdNQlJrYjU1NUxITUdFb2pQcjFYRjNEcTFiMmNzeHlVaFpwV0dUMnZhRlpScW9OMWl5QnZMZDVxb25hWXNIME44dTVOd2VBYmRoRE51Z19WdW1xYml4WEllVEx2YTJLWm82LXNubw?oc=5",
-      "source": "Google News / devaluation",
-      "issuers": [],
-      "published": "2026-06-23T07:00:00+00:00",
-      "snippet": "4 things cardholders should do to avoid credit card devaluation risk Upstox",
-      "severity": "critical"
     },
     {
       "uid": "51eb98d6ec3f",
@@ -394,6 +396,18 @@
       "issuers": [],
       "published": "2024-11-20T08:00:00+00:00",
       "snippet": "The Devaluation Effect: Are Credit Card Rewards Losing Their Luster? The Core",
+      "severity": "critical"
+    },
+    {
+      "uid": "6705aebf986a",
+      "title": "No CV points for govt, utility spends: Axis Vistara credit card devalued - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORVFIQ3J6dWdBLWdMSnlkVzJGblE4d29pdVlCTEpKbW5FMTFxQkdMeC1pd3MtQlFuOElOUlRsd2oweUNRdk85MzAzUDd4YTNubU9wRWZ2eEtfajhlal9RRzNQUWRaQ1plUjZ2blNqWG9JNHZsNVltNmZkX3lwakFzTTJRVE1maWVEOVBIVXV4QVZHa3o2RzBJOXYzNWpMZjZWOE1JbHhiLWtVNDlZcXNLbVp1SzJRWjd2ZV9FZ3FUbWY0TUVWZDhNRmR1QjNzTkJ3aThhc3NaRHpmM2FDeThvRXdJTUxRQdIB6wFBVV95cUxNZjJTUVd3dGdwbXVjYVlwci1sWGp2RW1RX3JsM2xDMHRkV0Ezd054R1p0TDJCbWtNWlIySXVaaHFJTVhXMGlOOEZOOG9rLV95dGhTZG1XZFV2MVExN184OEJLVDB0LWIxRzJNdENRUHlLcHNFVzQwMnQ0QVY4ZmdwNzljVDI0czNsNngwOHotU3c1bFRmOTdSMzM3TnZlUFB3ZVNBVU1ENlRiUzFCc1kzT0NEYkJLd2xHcFNOdVZOYkJkTjJrNHlCTy1KZlpLQmJpSXA3bUpiTHgzVFNXcmtqRUNSSGIwUXM2MGN3?oc=5",
+      "source": "Google News / devaluation",
+      "issuers": [
+        "Axis Bank"
+      ],
+      "published": "2023-11-29T08:00:00+00:00",
+      "snippet": "No CV points for govt, utility spends: Axis Vistara credit card devalued Business Standard",
       "severity": "critical"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T08:56:42.587Z",
+  "generated_at": "2026-12-27T09:17:06.736Z",
   "source": "deals.json",
   "issuers": [
     {
@@ -24,7 +24,7 @@
     },
     {
       "slug": "icici-bank",
-      "count": 126
+      "count": 125
     },
     {
       "slug": "indusind-bank",
