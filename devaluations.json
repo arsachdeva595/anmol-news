@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:45:00.792976+00:00",
+  "generated_at": "2026-12-31T09:46:09.222752+00:00",
   "count": 35,
   "devaluations": [
     {
@@ -10,9 +10,33 @@
       "issuers": [
         "HSBC"
       ],
-      "published": "2026-12-30T09:44:47.557923+00:00",
+      "published": "2026-12-31T09:45:56.746142+00:00",
       "snippet": "Get up to 10X accelerated reward points when you spend over INR10,000.",
       "severity": "major"
+    },
+    {
+      "uid": "66469217fb57",
+      "title": "Last Chance: Transfer Your Axis Bank Credit Card Points Today Before the January 1, 2027 Devaluation",
+      "url": "https://livefromalounge.com/last-chance-transfer-your-axis-bank-credit-card-points-today-before-the-january-1-2027-devaluation/",
+      "source": "LiveFromALounge",
+      "issuers": [
+        "Axis Bank"
+      ],
+      "published": "2026-12-31T06:12:46+00:00",
+      "snippet": "Last Call: Axis Bank points will lose value on Jan 1. So if you hold an M4B or an ATLAS card, make sure to transfer them out today. The post Last Chance: Transfer Your Axis Bank Credit Card Points Today Before the January 1, 2027 Devaluation appeared first on Live From A Lounge .",
+      "severity": "critical"
+    },
+    {
+      "uid": "185fd115ffe8",
+      "title": "YES BANK Credit Cards to Charge a 1% Fee on International Refunds From February 2027",
+      "url": "https://cardinsider.com/blog/yes-bank-credit-card-international-refund-charges/",
+      "source": "CardInsider",
+      "issuers": [
+        "Yes Bank"
+      ],
+      "published": "2026-12-30T12:30:35+00:00",
+      "snippet": "YES BANK has announced changes to the charges applicable to international refund transactions made on its credit cards. As per an email communication sent to cardholders on December 29, 2026, the bank will introduce an additional refund transaction fee while discontinuing the reversal of forex marku",
+      "severity": "critical"
     },
     {
       "uid": "3000eadd9042",
@@ -68,18 +92,6 @@
       "issuers": [],
       "published": "2026-12-18T08:00:00+00:00",
       "snippet": "Credit card alert: Check revised fees, user rewards and benefits across banks from January 2027; here's what changes Livemint",
-      "severity": "major"
-    },
-    {
-      "uid": "d5926f67fdd0",
-      "title": "HDFC Bank SmartBuy Credit Card Offers",
-      "url": "https://cardinsider.com/blog/hdfc-bank-smartbuy-rewards-program-offers/",
-      "source": "CardInsider",
-      "issuers": [
-        "HDFC"
-      ],
-      "published": "2026-12-15T07:30:46+00:00",
-      "snippet": "HDFC SmartBuy is an exclusive rewards platform that allows cardholders to earn accelerated reward points on spends across categories such as travel bookings, online shopping, and gift vouchers. Depending on the card type, users can typically earn accelerated rewards (such as 5X or 10X) on eligible t",
       "severity": "major"
     },
     {
@@ -211,18 +223,6 @@
       "published": "2026-08-25T07:00:00+00:00",
       "snippet": "Credit card rewards get harder to earn: The major devaluations of 2026 Moneycontrol.com",
       "severity": "critical"
-    },
-    {
-      "uid": "389c889d7876",
-      "title": "Axis Bank credit card rule changes: Check new charges, revised lounge access and reward rules from August 28, 2026 - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNaHR4TEZLYThuVkdreUxKeWpMNUxuZTRkQjVOb0dIeXBOYjVsM3d6M1FxaGFLUDh1Z1FIcWxCVUREZTlKMTZqeG0tY0I1eF9XZUdLWTJjZXdVQ3FYVGgydEMzd3hmRmpYWDJFOGtGYkQxbEJDLUVFZ2NfVG1rYmJWME5TOUN2Yll1MWFWQk1NR0dsb05qY0piN3lBUVQ5Z05iUFJQYkU3TVJ6OUxDZUxPSW9NWm0yQkNKZzliVzFQamJ1VVhIeUV2WkcwTGp4b2hONFo2clhYVE9ySkxPdTlpUUYwcXVUeU5XcUpoOXVGRFlYUWJmMUFFNEZiSVVoUnZXWmNxSU9EYk5uVnVOZFZmb0RmLVVpQnBYUlFXa1V3VVRnczRSWTNOOE9HQk1lY2NMM2c?oc=5",
-      "source": "Google News / devaluation",
-      "issuers": [
-        "Axis Bank"
-      ],
-      "published": "2026-08-21T07:00:00+00:00",
-      "snippet": "Axis Bank credit card rule changes: Check new charges, revised lounge access and reward rules from August 28, 2026 The Economic Times",
-      "severity": "major"
     },
     {
       "uid": "59ba26883f00",
