@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T09:46:09.223756+00:00",
-  "count": 20,
+  "generated_at": "2027-01-01T10:04:40.715171+00:00",
+  "count": 21,
   "launches": [
     {
       "uid": "f2128e9b00e4",
@@ -23,6 +23,17 @@
       ],
       "published": "2026-12-28T05:55:05+00:00",
       "snippet": "IndusInd Bank has entered into a partnership with Kiwi to launch the new IndusInd Bank Kiwi Co-branded Credit Card, becoming the fourth card issuer in India to partner with Kiwi. Before IndusInd Bank, Kiwi had partnered with three other issuers to introduce co-branded credit cards: PNB Kiwi Credit C"
+    },
+    {
+      "uid": "2c89b0911a55",
+      "title": "HDFC Bank, Times Internet launch entertainment focused Pixel Times credit card - bfsi.economictimes.indiatimes.com",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcFJFX3JpME9WRTR1YzVUNUFrbUUyVjFxdTd3bWQzUDAweXFmUlN4dWdyM3J5V3p5VkpIeUZMS3c4c0pJdFZ2elRqY1QzOG1GTk0tWmpCMzFxUjJYelpPTENtU3VseGJyeDRIV1BQTC1wNGhGb0RfWFVlT1N3XzR5S3dJRzNacTdyMW0xZHJCU09JM0Vhclh1ckRRUVJUc2hYekV0aFdydlZRbjNWcVFVWUpVTEwxYUM2NllUWnBmNE1fVE9iaGVFSTdHRkhVTS01a2RnVNIB2gFBVV95cUxPWVhtYTNNTXItRzY3c0NNYUpBUjFTeXpjNVAxa2F1QTY2dDRXVVM2bURDVHZ2YzU3YnZsaWpYcDFNNkd1NzJDX2hYc0JmQ095YVBLSVNNOXhRT0xDV2tCY0FGdF9KX0lEYVBuSHNvLVpfeW9FYUhrNGJyY0ZXbmJxYmFhV29PTHBnbVFUUzNLblFUQW1LOXdpZnJZZ1h0bk9vc0ExZ0I5MmY2OFpoSVZhSUJndkFpSHRtTHhNWGY2Zm5Nc0hDRkZaSTFjWTZ5U1BxUFlKcE1uRnA3dw?oc=5",
+      "source": "Google News / launch",
+      "issuers": [
+        "HDFC"
+      ],
+      "published": "2026-12-10T08:00:00+00:00",
+      "snippet": "HDFC Bank, Times Internet launch entertainment focused Pixel Times credit card bfsi.economictimes.indiatimes.com"
     },
     {
       "uid": "2af8248e5487",
@@ -150,6 +161,18 @@
       "snippet": "Apple Pay India Launch: Why HDFC Bank, ICICI Bank And SBI Card Are Still Holding Back Kotak Neo"
     },
     {
+      "uid": "fc97b26b90fe",
+      "title": "Axis Bank and travel fintech Scapia have launched the co-branded Scapia Axis Bank Credit Card for digitally native travellers in India. Available on Mastercard and RuPay networks, the card integrates payments, rewards and travel services through the Scapia - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44bkNuaFdNU1RYVlNWWlBmdV9XMTF5UnpJZUNncGJoaUVDTGhnQXJNS09JeHBnV3Bxc00tOHc0R0dhLXRZR2g4LWlsU0ZwZmZXbFE?oc=5",
+      "source": "Google News / benefit",
+      "issuers": [
+        "Axis Bank",
+        "Federal Bank"
+      ],
+      "published": "2026-09-05T07:00:00+00:00",
+      "snippet": "Axis Bank and travel fintech Scapia have launched the co-branded Scapia Axis Bank Credit Card for digitally native travellers in India. Available on Mastercard and RuPay networks, the card integrates payments, rewards and travel services through the Scapia Instagram"
+    },
+    {
       "uid": "4631d06f04a8",
       "title": "Build Credit, Earn Cashback: Paisabazaar and SBM Bank India Launch Paisa+ Secured Credit Card - ThePrint",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcDRtUUFWbk44enJMLTNCSXBRVVlCZHA1bjlEUmdnSm1Ua2tSZVZfREY0MWU2WFNIU005WEt1TnR1NE5oMmtmTG1xTEV2dFdxTTJxQ080STg4YXJ2b2w2UjlqS25EUEJ4dG9BZXpKOEZUTFdUc1FLR2hBZHh4b2FhVEU1aUFtQ2wyOWNHUkRjZEl5SWlLckpEVXlSMUg0c1l6Z2loTHN0RVp4TFJkQTFfSHpzLXpUUVJ5Wmg2WDhibGVYbV9wd3hXYmZPT2lpeGRjSElEVtIB2gFBVV95cUxQVnhUekU0X0xqUEtoMUwzblV4T0owNzZJV1RqM1RzM1VKck85eUtZSXVrTmpoX3c2cDllcTZOTGdCTFB4Wl83MEM3MFFQQTBFTl9CMjN3Wk9SYlByTEdpT3ZnNmRPTjFmdlU5U1Rqb0FtSl9IOVJ5UXR4ZHRMYkpTbktUQ0NacFNQUF9OODRZWVYzcWYzY3l1WFlyZW45Y2RjOUhycDNUbTdPMzZOamdXVWlLNDA4Q2xUM3ludjluWF8tNDBTUU4xVzBXTU1vemhQSmptM1hrVGltdw?oc=5",
@@ -179,15 +202,6 @@
       ],
       "published": "2025-12-17T08:00:00+00:00",
       "snippet": "Axis Bank partners Google Pay to launch UPI credit card The Times of India"
-    },
-    {
-      "uid": "958919bef8c1",
-      "title": "Google Pay Launches Digital Credit Card in India - PYMNTS.com",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMW4yOEI4dUwwbU9JYXhxVWtReV9EcFhCcGpxSlhwVUFxWXlud2RpWlNHVDdDb3dSTXNIWkgwWGpZUXc0ZXRtSUNveHlGUnhjRVl1QzVrTkNtU0pZenllUXZTXzE3WF9KV3VmR3YxZ3dXUngwNjhNWGstZm1ZWklJd080RmU2YmFvMEMwZ3dTOGk?oc=5",
-      "source": "Google News / launch",
-      "issuers": [],
-      "published": "2025-12-17T08:00:00+00:00",
-      "snippet": "Google Pay Launches Digital Credit Card in India PYMNTS.com"
     },
     {
       "uid": "9aed79031d2e",

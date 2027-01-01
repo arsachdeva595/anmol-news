@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T09:46:09.224232+00:00",
-  "count": 245,
+  "generated_at": "2027-01-01T10:04:40.715647+00:00",
+  "count": 192,
   "deals": [
     {
       "uid": "40caa45a3f29",
@@ -10,7 +10,7 @@
       "issuers": [
         "Axis Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Enjoy exclusive savings of up to ₹12,000 on Emirates flights (Code: INAXIS1)",
       "deal_type": "benefit",
       "offer_category": "Travel Deals",
@@ -24,7 +24,7 @@
       "issuers": [
         "Axis Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Additional 25% off on jewellery on Giva (Code: RUPAYADNETO25)",
       "deal_type": "discount",
       "offer_category": "Shopping Deals",
@@ -38,7 +38,7 @@
       "issuers": [
         "Axis Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Get flat 15% off on JBL bestsellers (Code: JBLTRDYTRUPAY15)",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
@@ -52,7 +52,7 @@
       "issuers": [
         "Axis Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Get ₹500 off on order value ₹2,499 and above on Lifestyle (Code: RUPAYINS500)",
       "deal_type": "discount",
       "offer_category": "Shopping Deals",
@@ -66,7 +66,7 @@
       "issuers": [
         "Axis Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Get up to ₹500 off on bus bookings on redBus (Code: RBINDIA500)",
       "deal_type": "discount",
       "offer_category": "Travel Deals",
@@ -80,11 +80,25 @@
       "issuers": [
         "Axis Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Get 30% off on orders above ₹249 at Eatsure (Code: INES30)",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
       "valid_till": "2027-07-31"
+    },
+    {
+      "uid": "92a36b97fc4d",
+      "title": "Instant discount up to ₹15,000 at Apple",
+      "url": "https://www.axis.bank.in/offers/apple-offers/10-percent-instant-discount-up-to-inr-15000",
+      "source": "Axis Bank Offers",
+      "issuers": [
+        "Axis Bank"
+      ],
+      "published": "2027-01-01T10:04:26.624190+00:00",
+      "snippet": "Instant discount up to ₹15,000 at Apple",
+      "deal_type": "discount",
+      "offer_category": "Electronics Deals",
+      "valid_till": "2027-01-14"
     },
     {
       "uid": "ab3a2c536662",
@@ -94,7 +108,7 @@
       "issuers": [
         "Axis Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to ₹150 off on Swiggy (Code: AMEX150)",
       "deal_type": "discount",
       "offer_category": "Dining & Food Deals",
@@ -108,7 +122,7 @@
       "issuers": [
         "Axis Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Get instant discount up to ₹15,000* at Apple authorised reseller stores",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
@@ -122,7 +136,7 @@
       "issuers": [
         "Axis Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to 32% off on select DocOnline smart health plans",
       "deal_type": "discount",
       "offer_category": "Health & Wellness",
@@ -136,7 +150,7 @@
       "issuers": [
         "Axis Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to 30% off on international travel deals",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -150,7 +164,7 @@
       "issuers": [
         "Axis Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Flat 10% off on prescription medicines on Apollo Pharmacy (Code: 10098)",
       "deal_type": "discount",
       "offer_category": "Grocery & Essentials",
@@ -164,7 +178,7 @@
       "issuers": [
         "Axis Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to ₹150 off on Zomato (Code: AMEXWEEKEND)",
       "deal_type": "discount",
       "offer_category": "Dining & Food Deals",
@@ -178,7 +192,7 @@
       "issuers": [
         "Axis Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to ₹150 off on Swiggy Instamart (Code: AMEX150)",
       "deal_type": "discount",
       "offer_category": "Dining & Food Deals",
@@ -192,7 +206,7 @@
       "issuers": [
         "Axis Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to ₹150 off on Blinkit (Code: AMEXWEEKEND)",
       "deal_type": "discount",
       "offer_category": "Grocery & Essentials",
@@ -206,7 +220,7 @@
       "issuers": [
         "HSBC"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Enjoy 2X reward points on newly launched Apple products and up to 6X reward points on existing Apple products with select HSBC credit cards on purchases via the HSBC Unicorn portal.",
       "deal_type": "benefit",
       "offer_category": "Electronics Deals"
@@ -219,7 +233,7 @@
       "issuers": [
         "HSBC"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Enjoy 5% cashback, up to INR15,000 per calendar month, 0% forex mark-up and 0% dynamic currency conversion charges on HSBC RuPay Credit Card international point-of-sale transactions.",
       "deal_type": "cashback",
       "offer_category": "Travel Deals"
@@ -232,7 +246,7 @@
       "issuers": [
         "HSBC"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Enjoy 10% off up to INR 1,000 on Nykaa Beauty and Nykaa Fashion.",
       "deal_type": "discount",
       "offer_category": "Shopping Deals"
@@ -245,7 +259,7 @@
       "issuers": [
         "HSBC"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Enjoy 10% off live events and get buy-one-get-one-free movie tickets on Saturdays with your HSBC credit card.",
       "deal_type": "discount",
       "offer_category": "Entertainment Deals"
@@ -258,7 +272,7 @@
       "issuers": [
         "HSBC"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "It starts with a SIP! Apply for an HSBC credit card and get Rs.200 off on your next Starbucks purchase.",
       "deal_type": "discount",
       "offer_category": "Dining & Food Deals"
@@ -271,7 +285,7 @@
       "issuers": [
         "HSBC"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Enjoy 20% off up to INR 2,500",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts"
@@ -284,7 +298,7 @@
       "issuers": [
         "HSBC"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Enjoy 20% off up to INR 15,000",
       "deal_type": "discount",
       "offer_category": "Shopping Deals"
@@ -297,7 +311,7 @@
       "issuers": [
         "HSBC"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Enjoy 20% off up to INR 10,000",
       "deal_type": "discount",
       "offer_category": "Electronics Deals"
@@ -310,7 +324,7 @@
       "issuers": [
         "HSBC"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Enjoy 20% off up to INR 2,000",
       "deal_type": "discount",
       "offer_category": "Shopping Deals"
@@ -323,7 +337,7 @@
       "issuers": [
         "HSBC"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Enjoy 20% off, up to INR3,000, when you spend INR10,000 or more.",
       "deal_type": "discount",
       "offer_category": "Shopping Deals"
@@ -336,7 +350,7 @@
       "issuers": [
         "HSBC"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Enjoy 20% off, up to INR3,000 on domestic flights and INR10,000 on international flights.",
       "deal_type": "discount",
       "offer_category": "Travel Deals"
@@ -349,7 +363,7 @@
       "issuers": [
         "HSBC"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Enjoy 20% off, up to INR2,500, when you spend INR10,000 or more.",
       "deal_type": "discount",
       "offer_category": "Shopping Deals"
@@ -362,7 +376,7 @@
       "issuers": [
         "HSBC"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Enjoy 10% off, up to INR100, on racquet sports court bookings across India, and get one complimentary slot per month, with the Hudle app.",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts"
@@ -375,67 +389,11 @@
       "issuers": [
         "Kotak"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Get upto 35% off via Kotak Credt & Debit Cards on minimum transaction value of ₹1999",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
       "valid_till": "2027-11-30"
-    },
-    {
-      "uid": "dbfda0fbb91e",
-      "title": "Firstcry: Up to ₹500 instant discount on Kotak Credit Cards",
-      "url": "https://www.kotak.com/content/kotakcl/en/offers/offer-details/1234512097/firstcry.html",
-      "source": "Kotak Offers",
-      "issuers": [
-        "Kotak"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Up to ₹500 instant discount on Kotak Credit Cards",
-      "deal_type": "discount",
-      "offer_category": "Shopping Deals",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "711fed501399",
-      "title": "Income Tax Payments: Make Income Tax transactions of minimum ₹20,000 and get flat ₹500 cashback (max. cashback: ₹500)",
-      "url": "https://www.kotak.com/content/kotakcl/en/offers/offer-details/1234578488/income-tax-payments.html",
-      "source": "Kotak Offers",
-      "issuers": [
-        "Kotak"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Make Income Tax transactions of minimum ₹20,000 and get flat ₹500 cashback (max. cashback: ₹500)",
-      "deal_type": "cashback",
-      "offer_category": "Exclusive Discounts",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "c1c8b21db6e6",
-      "title": "Haute Sauce: Get 20% off on a minimum purchase of ₹1499",
-      "url": "https://www.kotak.com/content/kotakcl/en/offers/offer-details/1234532625/haute-sauce.html",
-      "source": "Kotak Offers",
-      "issuers": [
-        "Kotak"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Get 20% off on a minimum purchase of ₹1499",
-      "deal_type": "discount",
-      "offer_category": "Exclusive Discounts",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "eba9f3073134",
-      "title": "Cahoot: Get 20% off on a minimum purchase of ₹1499",
-      "url": "https://www.kotak.com/content/kotakcl/en/offers/offer-details/1234593308/cahoot.html",
-      "source": "Kotak Offers",
-      "issuers": [
-        "Kotak"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Get 20% off on a minimum purchase of ₹1499",
-      "deal_type": "discount",
-      "offer_category": "Exclusive Discounts",
-      "valid_till": "2026-12-31"
     },
     {
       "uid": "da83578048b2",
@@ -445,7 +403,7 @@
       "issuers": [
         "Kotak"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "10% instant discount on a Minimum Transaction Value of ₹4000 with Kotak Mahindra Bank Credit Cards. Max discount ₹500 on Nykaa Beauty/ Nykaa Fashion/ Nykaa Man",
       "deal_type": "discount",
       "offer_category": "Shopping Deals",
@@ -459,25 +417,11 @@
       "issuers": [
         "Kotak"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Enjoy an early pre-sale window for Kotak Credit Card customers from 2nd October 2026, 12:00PM to 4th October 2026, 12:00PM",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
       "valid_till": "2027-03-27"
-    },
-    {
-      "uid": "84d5bf75b9f0",
-      "title": "Tata CLiQ: Tata CLiQ Fashion & Luxury offer - 12.5% instant discount | Minimum transaction ?3,000 | Maximum discount ?1,000 on select Kotak Bank Credit Cards at Tata CLiQ Fashion & 12.5% instant discount | Minimum transaction ?7,500 | Maximum discount ?2,500 | Valid on select Kotak Bank Credit Cards at Tata CLiQ Luxury",
-      "url": "https://www.kotak.com/content/kotakcl/en/offers/offer-details/1234572284/tata-cliq.html",
-      "source": "Kotak Offers",
-      "issuers": [
-        "Kotak"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Tata CLiQ Fashion & Luxury offer - 12.5% instant discount | Minimum transaction ?3,000 | Maximum discount ?1,000 on select Kotak Bank Credit Cards at Tata CLiQ Fashion & 12.5% instant discount | Minimum transaction ?7,500 | Maximum discount ?2,500 | Valid on select Kotak Bank Credit Cards at Tata CL",
-      "deal_type": "discount",
-      "offer_category": "Shopping Deals",
-      "valid_till": "2026-12-31"
     },
     {
       "uid": "7d45392aa76d",
@@ -487,25 +431,11 @@
       "issuers": [
         "Kotak"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "20% instant discount upto ₹10,000 at district via Kotak Solitaire Credit Card",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
       "valid_till": "2027-03-31"
-    },
-    {
-      "uid": "0615cae4825b",
-      "title": "PVR INOX: Get PVR Voucher worth 400 on PVR INOX card approval through the PVR app",
-      "url": "https://www.kotak.com/content/kotakcl/en/offers/offer-details/1234583111/pvr-inox.html",
-      "source": "Kotak Offers",
-      "issuers": [
-        "Kotak"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Get PVR Voucher worth 400 on PVR INOX card approval through the PVR app",
-      "deal_type": "discount",
-      "offer_category": "Entertainment Deals",
-      "valid_till": "2026-12-31"
     },
     {
       "uid": "4fc0a4c34280",
@@ -515,7 +445,7 @@
       "issuers": [
         "Kotak"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Get up to 20% off on car services using Kotak Debit/Credit Cards.",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -529,7 +459,7 @@
       "issuers": [
         "Kotak"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "48 hrs. exclusive pre-sale access for all other Kotak Credit Card holders valid during the pre-sale period from 11th December 2026,12:00 PM. to 13th December 2026, to 11.45 AM. on Rockstar DSP Tour via ThumpN app.",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -543,24 +473,10 @@
       "issuers": [
         "Kotak"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "10% instant discount up to ₹125 on minimum transaction of ₹999 using your eligible Kotak Credit Card.",
       "deal_type": "discount",
       "offer_category": "Grocery & Essentials",
-      "valid_till": "2027-03-31"
-    },
-    {
-      "uid": "b3f86f793577",
-      "title": "MakeMyTrip: Up to 15% instant discount upto ?20,000 on Kotak Mahindra Bank Select Credit Cards",
-      "url": "https://www.kotak.com/content/kotakcl/en/offers/offer-details/1234537000/makemytrip.html",
-      "source": "Kotak Offers",
-      "issuers": [
-        "Kotak"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Up to 15% instant discount upto ?20,000 on Kotak Mahindra Bank Select Credit Cards",
-      "deal_type": "discount",
-      "offer_category": "Travel Deals",
       "valid_till": "2027-03-31"
     },
     {
@@ -571,10 +487,24 @@
       "issuers": [
         "Kotak"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "15% instant discount up to ₹750 on Min Bill Value of  ₹3000 via Kotak Mahindra Bank Select Credit Cards",
       "deal_type": "discount",
       "offer_category": "Dining & Food Deals",
+      "valid_till": "2027-03-31"
+    },
+    {
+      "uid": "b3f86f793577",
+      "title": "MakeMyTrip: Up to 15% instant discount upto ?20,000 on Kotak Mahindra Bank Select Credit Cards",
+      "url": "https://www.kotak.com/content/kotakcl/en/offers/offer-details/1234537000/makemytrip.html",
+      "source": "Kotak Offers",
+      "issuers": [
+        "Kotak"
+      ],
+      "published": "2027-01-01T10:04:26.624190+00:00",
+      "snippet": "Up to 15% instant discount upto ?20,000 on Kotak Mahindra Bank Select Credit Cards",
+      "deal_type": "discount",
+      "offer_category": "Travel Deals",
       "valid_till": "2027-03-31"
     },
     {
@@ -585,39 +515,11 @@
       "issuers": [
         "Kotak"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Get up to 73% off on Cleartax ITR filing and services using Kotak Mahindra Bank credit and debit cards.",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
       "valid_till": "2027-03-31"
-    },
-    {
-      "uid": "0c99f100f6f3",
-      "title": "Bloom Hotel: Flat 25% instant discount on the base fare of hotel stays, exclusively for Kotak cardholders",
-      "url": "https://www.kotak.com/content/kotakcl/en/offers/offer-details/1234511251/bloom-hotel.html",
-      "source": "Kotak Offers",
-      "issuers": [
-        "Kotak"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Flat 25% instant discount on the base fare of hotel stays, exclusively for Kotak cardholders",
-      "deal_type": "discount",
-      "offer_category": "Travel Deals",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "92eaf7ec66c8",
-      "title": "Flixbus: Get flat 200 off on minimum order value of ₹500 by using Kotak Mahindra Bank debit/credit card.",
-      "url": "https://www.kotak.com/content/kotakcl/en/offers/offer-details/3333372325/flixbus.html",
-      "source": "Kotak Offers",
-      "issuers": [
-        "Kotak"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Get flat 200 off on minimum order value of ₹500 by using Kotak Mahindra Bank debit/credit card.",
-      "deal_type": "discount",
-      "offer_category": "Exclusive Discounts",
-      "valid_till": "2026-12-31"
     },
     {
       "uid": "2941c5453c5e",
@@ -627,7 +529,7 @@
       "issuers": [
         "Kotak"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Get up to 40% instant discount on evoucher of 200+ brands at GYFTR via Kotak Credit & Debit Cards",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -641,7 +543,7 @@
       "issuers": [
         "Kotak"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Get up to 5000 off on Hotels, Domestic & International flights bookings.",
       "deal_type": "discount",
       "offer_category": "Travel Deals",
@@ -655,11 +557,11 @@
       "issuers": [
         "Kotak"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Instant discount up to ₹7,000 on Kotak Credit Card EMI. Book Now.",
       "deal_type": "discount",
       "offer_category": "Travel Deals",
-      "valid_till": "2026-12-31"
+      "valid_till": "2027-03-31"
     },
     {
       "uid": "20ffc1581984",
@@ -669,11 +571,11 @@
       "issuers": [
         "Kotak"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Instant discount up to ₹10,000 on Kotak Credit Card EMI. Shop Now.",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
-      "valid_till": "2026-12-31"
+      "valid_till": "2027-03-31"
     },
     {
       "uid": "fbda8bfec430",
@@ -683,11 +585,11 @@
       "issuers": [
         "Kotak"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Instant discount up to ₹10,000 on Kotak Credit Card EMI. Shop now.",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
+      "valid_till": "2027-03-31"
     },
     {
       "uid": "5aad82fabff3",
@@ -697,11 +599,11 @@
       "issuers": [
         "Kotak"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Instant Discount up to ₹2,000 on Kotak Credit Card EMI. Shop Now.",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
+      "valid_till": "2027-03-31"
     },
     {
       "uid": "70da312e9354",
@@ -711,11 +613,11 @@
       "issuers": [
         "Kotak"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Avail up to ₹4,000 instant discount on Kotak Credit Card EMI. Shop Now.",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
+      "valid_till": "2027-03-31"
     },
     {
       "uid": "d28c07e9f935",
@@ -725,11 +627,11 @@
       "issuers": [
         "Kotak"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Avail up to ₹12,000 instant discount on Kotak Credit Card EMI. Shop now.",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
+      "valid_till": "2027-03-31"
     },
     {
       "uid": "8f2c64cc75f8",
@@ -739,11 +641,11 @@
       "issuers": [
         "Kotak"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Get up to ₹5000 instant discount on Kotak Credit Card EMI",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
+      "valid_till": "2027-03-31"
     },
     {
       "uid": "2f34abc76fdf",
@@ -753,11 +655,11 @@
       "issuers": [
         "Kotak"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Get up to ₹5000 instant discount on Kotak Credit Card EMI",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
+      "valid_till": "2027-03-31"
     },
     {
       "uid": "29dd6c965697",
@@ -767,11 +669,11 @@
       "issuers": [
         "Kotak"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Avail Instant discount up to ₹5,000 on Kotak Credit Card EMI. Shop Now.",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
+      "valid_till": "2027-03-31"
     },
     {
       "uid": "f93e26cc5112",
@@ -781,11 +683,11 @@
       "issuers": [
         "Kotak"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Instant discount up to ₹9000 on Kotak Credit Card EMI. Shop Now.",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
+      "valid_till": "2027-03-31"
     },
     {
       "uid": "a3b2c6d8ac33",
@@ -795,11 +697,11 @@
       "issuers": [
         "Kotak"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Instant discount up to ₹27,500 on Kotak Credit Card EMI. Shop Now.",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
+      "valid_till": "2027-03-31"
     },
     {
       "uid": "e5813e010b2c",
@@ -809,11 +711,11 @@
       "issuers": [
         "Kotak"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Instant cashback up to ₹25,000 on Kotak Credit Card EMI",
       "deal_type": "cashback",
       "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
+      "valid_till": "2027-03-31"
     },
     {
       "uid": "9f589fa445b2",
@@ -823,11 +725,11 @@
       "issuers": [
         "Kotak"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Instant cashback up to ₹15,000 on Kotak Credit Card EMI",
       "deal_type": "cashback",
       "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
+      "valid_till": "2027-03-31"
     },
     {
       "uid": "fee403821c20",
@@ -837,11 +739,11 @@
       "issuers": [
         "Kotak"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Instant cashback up to ₹14,000 on Kotak Credit Card EMI",
       "deal_type": "cashback",
       "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
+      "valid_till": "2027-03-31"
     },
     {
       "uid": "6a9a9ec954ff",
@@ -851,11 +753,11 @@
       "issuers": [
         "Kotak"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Instant cashback up to ₹5,500 on Kotak Credit Card EMI",
       "deal_type": "cashback",
       "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
+      "valid_till": "2027-03-31"
     },
     {
       "uid": "457c1c5c3c40",
@@ -865,11 +767,11 @@
       "issuers": [
         "Kotak"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Instant cashback up to ₹6,500 on Kotak Credit Card EMI",
       "deal_type": "cashback",
       "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
+      "valid_till": "2027-03-31"
     },
     {
       "uid": "a393eff89556",
@@ -879,11 +781,11 @@
       "issuers": [
         "Kotak"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Instant discount up to ₹5,000 on Kotak Credit Card EMI",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
+      "valid_till": "2027-03-31"
     },
     {
       "uid": "9adda015d784",
@@ -893,11 +795,11 @@
       "issuers": [
         "Kotak"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Enjoy up to ₹30,000* instant discount with Kotak Credit Card EMI",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
+      "valid_till": "2027-03-31"
     },
     {
       "uid": "fd83a6a1e419",
@@ -907,7 +809,7 @@
       "issuers": [
         "Kotak"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to ₹15000 instant discount with Kotak Mahindra Bank Credit Card and Credit Card EMI transactions",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
@@ -921,25 +823,25 @@
       "issuers": [
         "Kotak"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Instant Discount up to ₹8,000 on Kotak Credit Card EMI. Avail Now.",
       "deal_type": "discount",
       "offer_category": "Travel Deals",
       "valid_till": "2027-03-31"
     },
     {
-      "uid": "f3f6fbb6f0cf",
-      "title": "Zepto: Get 5% off upto Rs. 4000 on EMI orders above Rs. 3000 on select Electronics and Appliances, on Kotak Credit Card EMI.",
-      "url": "https://www.kotak.com/content/kotakcl/en/offers/offer-details/1234578360/zepto.html",
+      "uid": "9e47b7588497",
+      "title": "Oneplus: Instant discount up to ₹4,000 on Kotak Credit Card EMI. Shop Now.",
+      "url": "https://www.kotak.com/content/kotakcl/en/offers/offer-details/1234516354/oneplus.html",
       "source": "Kotak Offers",
       "issuers": [
         "Kotak"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Get 5% off upto Rs. 4000 on EMI orders above Rs. 3000 on select Electronics and Appliances, on Kotak Credit Card EMI.",
+      "published": "2027-01-01T10:04:26.624190+00:00",
+      "snippet": "Instant discount up to ₹4,000 on Kotak Credit Card EMI. Shop Now.",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
+      "valid_till": "2027-03-31"
     },
     {
       "uid": "da40a727be13",
@@ -949,7 +851,7 @@
       "issuers": [
         "BOB Financial (BOBCard)"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Flat ₹4000 Off on Yatra using Visa Infinite Credit Card (Code: VISAINFINITE)",
       "deal_type": "discount",
       "offer_category": "Travel Deals",
@@ -963,7 +865,7 @@
       "issuers": [
         "BOB Financial (BOBCard)"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: 17th December to 3rd January 2027",
       "deal_type": "discount",
       "offer_category": "Shopping Deals",
@@ -977,7 +879,7 @@
       "issuers": [
         "BOB Financial (BOBCard)"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Valid till 29th March 2027 (Code: BOBCARD1000)",
       "deal_type": "discount",
       "offer_category": "Shopping Deals",
@@ -991,7 +893,7 @@
       "issuers": [
         "BOB Financial (BOBCard)"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "₹500 off on order value ₹2499 and above on RuPay BOBCARD (Code: RUPAYINS500)",
       "deal_type": "discount",
       "offer_category": "Shopping Deals",
@@ -1005,39 +907,11 @@
       "issuers": [
         "BOB Financial (BOBCard)"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "50% discount in making charge in diamond jewellery on RuPay BOBCARD (Code: RUPAYSENCODIA)",
       "deal_type": "discount",
       "offer_category": "Shopping Deals",
       "valid_till": "2027-07-31"
-    },
-    {
-      "uid": "44ab20bb8dee",
-      "title": "Everyday Essentials Sale",
-      "url": "https://www.bobcard.co.in/credit-card-offers/grocery/everyday-essentials-sale/",
-      "source": "BOBCard Offers",
-      "issuers": [
-        "BOB Financial (BOBCard)"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "From pantry picks to party prep — save more with BOBCARD",
-      "deal_type": "discount",
-      "offer_category": "Exclusive Discounts",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "7cdfc8af5b57",
-      "title": "Flat 20% Off",
-      "url": "https://www.bobcard.co.in/credit-card-offers/online-shopping/flat-20-off-on-fnp-visa/",
-      "source": "BOBCard Offers",
-      "issuers": [
-        "BOB Financial (BOBCard)"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Flat 20% off on a minimum transaction of ₹ 1299 at FnP online store using your Visa BOBCARD (Code: VISAFNP20)",
-      "deal_type": "discount",
-      "offer_category": "Exclusive Discounts",
-      "valid_till": "2026-12-31"
     },
     {
       "uid": "410c618a0313",
@@ -1047,109 +921,11 @@
       "issuers": [
         "BOB Financial (BOBCard)"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Valid till 29th March 2027 (Code: BOBCARD1000)",
       "deal_type": "discount",
       "offer_category": "Shopping Deals",
       "valid_till": "2027-03-29"
-    },
-    {
-      "uid": "d7e24f209676",
-      "title": "Up to 20% Cashback on Godrej",
-      "url": "https://www.bobcard.co.in/credit-card-offers/electronics-and-others/up-to-20-cashback-on-godrej/",
-      "source": "BOBCard Offers",
-      "issuers": [
-        "BOB Financial (BOBCard)"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Avail on BOBCARD EMI | Valid till 31st Dec 2026",
-      "deal_type": "cashback",
-      "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "9f02598ad5c4",
-      "title": "Up to 25% Cashback on Haier",
-      "url": "https://www.bobcard.co.in/credit-card-offers/electronics-and-others/up-to-25-cashback-on-haier/",
-      "source": "BOBCard Offers",
-      "issuers": [
-        "BOB Financial (BOBCard)"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Avail on BOBCARD EMI | Valid till 31st Dec 2026",
-      "deal_type": "cashback",
-      "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "20b31fb54c85",
-      "title": "Up to 22.5% Cashback",
-      "url": "https://www.bobcard.co.in/credit-card-offers/electronics-and-others/up-to-225-cashback-on-panasonic/",
-      "source": "BOBCard Offers",
-      "issuers": [
-        "BOB Financial (BOBCard)"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Avail on BOBCARD EMI | Valid till 31st Dec 2026",
-      "deal_type": "cashback",
-      "offer_category": "Exclusive Discounts",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "ea1e374be6fc",
-      "title": "10% cashback on Oppo",
-      "url": "https://www.bobcard.co.in/credit-card-offers/electronics-and-others/10-cashback-on-oppo/",
-      "source": "BOBCard Offers",
-      "issuers": [
-        "BOB Financial (BOBCard)"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Avail on BOBCARD EMI | Offer valid till 31st Dec 2026",
-      "deal_type": "cashback",
-      "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "680e0d888e84",
-      "title": "Up to 26% cashback on LG",
-      "url": "https://www.bobcard.co.in/credit-card-offers/electronics-and-others/up-to-26-cashback-on-lg/",
-      "source": "BOBCard Offers",
-      "issuers": [
-        "BOB Financial (BOBCard)"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Applicable on BOBCARD EMI | Valid till 31st Dec 2026",
-      "deal_type": "cashback",
-      "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "2a64efaaa3f8",
-      "title": "Up to 5% Cashback on Nikon",
-      "url": "https://www.bobcard.co.in/credit-card-offers/electronics-and-others/up-to-5-cashback-on-nikon/",
-      "source": "BOBCard Offers",
-      "issuers": [
-        "BOB Financial (BOBCard)"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Applicable on BOBCARD EMI | Valid till 31st Dec 2026",
-      "deal_type": "cashback",
-      "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "069c60ece96b",
-      "title": "5% Instant Cashback on Hitachi",
-      "url": "https://www.bobcard.co.in/credit-card-offers/electronics-and-others/5-instant-cashback-on-hitachi/",
-      "source": "BOBCard Offers",
-      "issuers": [
-        "BOB Financial (BOBCard)"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Applicable on BOBCARD EMI | Valid till 31st Dec 2026",
-      "deal_type": "cashback",
-      "offer_category": "Exclusive Discounts",
-      "valid_till": "2026-12-31"
     },
     {
       "uid": "ae9aca127c2e",
@@ -1159,95 +935,11 @@
       "issuers": [
         "BOB Financial (BOBCard)"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Avail on BOBCARD EMI | Valid till 31st Jan 2027",
       "deal_type": "cashback",
       "offer_category": "Electronics Deals",
       "valid_till": "2027-01-31"
-    },
-    {
-      "uid": "aa86e3c0c51e",
-      "title": "10% Cashback on Realme",
-      "url": "https://www.bobcard.co.in/credit-card-offers/electronics-and-others/10-cashback-on-realme/",
-      "source": "BOBCard Offers",
-      "issuers": [
-        "BOB Financial (BOBCard)"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Avail on BOBCARD EMI | Valid till 31st Dec 2026",
-      "deal_type": "cashback",
-      "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "59e339adfd9d",
-      "title": "Up to 10% Cashback on Vivo",
-      "url": "https://www.bobcard.co.in/credit-card-offers/electronics-and-others/up-to-10-cashback-on-vivo/",
-      "source": "BOBCard Offers",
-      "issuers": [
-        "BOB Financial (BOBCard)"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Applicable on BOBCARD EMI | Valid till 15th November 2026",
-      "deal_type": "cashback",
-      "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "0307a311cd2b",
-      "title": "Up to 20% Cashback on Bosch and Siemens",
-      "url": "https://www.bobcard.co.in/credit-card-offers/electronics-and-others/up-to-20-cashback-on-bosch-and-siemens/",
-      "source": "BOBCard Offers",
-      "issuers": [
-        "BOB Financial (BOBCard)"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Avail on BOBCARD EMI | Valid till 31st December 2026",
-      "deal_type": "cashback",
-      "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "8dd693d1d87e",
-      "title": "Up to 27.5% Instant Cashback on Samsung",
-      "url": "https://www.bobcard.co.in/credit-card-offers/electronics-and-others/up-to-275-cashback-on-samsung/",
-      "source": "BOBCard Offers",
-      "issuers": [
-        "BOB Financial (BOBCard)"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Applicable on BOBCARD EMI | Valid till 31st Dec 2026",
-      "deal_type": "cashback",
-      "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "f4ab55e8d3f5",
-      "title": "Up to 10% Instant Cashback on TCL",
-      "url": "https://www.bobcard.co.in/credit-card-offers/electronics-and-others/up-to-10-instant-cashback-on-tcl/",
-      "source": "BOBCard Offers",
-      "issuers": [
-        "BOB Financial (BOBCard)"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Avail on BOBCARD EMI | Valid till 31st Dec 2026",
-      "deal_type": "cashback",
-      "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "da1ea8e14cee",
-      "title": "10% Cashback on Acer",
-      "url": "https://www.bobcard.co.in/credit-card-offers/electronics-and-others/10-cashback-on-acer/",
-      "source": "BOBCard Offers",
-      "issuers": [
-        "BOB Financial (BOBCard)"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Applicable on BOBCARD EMI | Till 31st Dec 2026",
-      "deal_type": "cashback",
-      "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
     },
     {
       "uid": "fb5124b22372",
@@ -1257,123 +949,95 @@
       "issuers": [
         "BOB Financial (BOBCard)"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Flat 15% off on JBL bestsellers on RuPay BOBCARD (Code: JBLTRDYTRUPAY15)",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
       "valid_till": "2027-07-31"
     },
     {
-      "uid": "eedc42461c7c",
-      "title": "Upto 20% cashback on Eureka Forbes",
-      "url": "https://www.bobcard.co.in/credit-card-offers/electronics-and-others/upto-20-cashback-on-eureka-forbes/",
-      "source": "BOBCard Offers",
+      "uid": "b72992ca7a47",
+      "title": "Kota: 5% Cashback at CITY MALL, KOTA",
+      "url": "https://www.sbicard.com/en/personal/offer/City-Mall-Kota-dec26.page",
+      "source": "SBI Card Offers",
       "issuers": [
-        "BOB Financial (BOBCard)"
+        "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Avail on BOBCARD EMI | Valid till 31st Dec 2026",
-      "deal_type": "cashback",
-      "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "ae1a1dc1c245",
-      "title": "Cashback up to ₹55,000 on Sony",
-      "url": "https://www.bobcard.co.in/credit-card-offers/electronics-and-others/cashback-up-to-55-000-on-sony/",
-      "source": "BOBCard Offers",
-      "issuers": [
-        "BOB Financial (BOBCard)"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Applicable on BOBCARD EMI | Valid till 31st Dec 2026",
-      "deal_type": "cashback",
-      "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "f61ab7c2bc19",
-      "title": "5% Instant Cashback on Canon",
-      "url": "https://www.bobcard.co.in/credit-card-offers/electronics-and-others/5-instant-cashback-on-canon/",
-      "source": "BOBCard Offers",
-      "issuers": [
-        "BOB Financial (BOBCard)"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Applicable on BOBCARD EMI | Valid till 31st Dec 2026",
-      "deal_type": "cashback",
-      "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "ff1a1be9db52",
-      "title": "Up to 10% Cashback on Voltas & Voltas Beko",
-      "url": "https://www.bobcard.co.in/credit-card-offers/electronics-and-others/up-to-10-cashback-on-voltas-voltas-beko/",
-      "source": "BOBCard Offers",
-      "issuers": [
-        "BOB Financial (BOBCard)"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Avail on BOBCARD EMI | Valid till 31st Dec 2026",
-      "deal_type": "cashback",
-      "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "0b3d79060acf",
-      "title": "Instant Cashback up to ₹2,500 on Livpure",
-      "url": "https://www.bobcard.co.in/credit-card-offers/electronics-and-others/instant-cashback-up-to-2-500-on-livpure/",
-      "source": "BOBCard Offers",
-      "issuers": [
-        "BOB Financial (BOBCard)"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Applicable on BOBCARD EMI | Valid till 31st Dec 2026",
+      "published": "2027-01-01T10:04:26.624190+00:00",
+      "snippet": "5% Cashback at CITY MALL, KOTA",
       "deal_type": "cashback",
       "offer_category": "Exclusive Discounts",
-      "valid_till": "2026-12-31"
+      "valid_till": "2027-01-31"
     },
     {
-      "uid": "a8f68f0069b0",
-      "title": "10% instant Cashback on Infinix",
-      "url": "https://www.bobcard.co.in/credit-card-offers/electronics-and-others/10-instant-cashback-on-infinix/",
-      "source": "BOBCard Offers",
+      "uid": "d93a84ed68e8",
+      "title": "Knockout: 5% Extra Cashback",
+      "url": "https://www.sbicard.com/en/personal/offer/knockout-dec26.page",
+      "source": "SBI Card Offers",
       "issuers": [
-        "BOB Financial (BOBCard)"
+        "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Applicable on BOBCARD EMI | Valid till 31st Dec 2026",
+      "published": "2027-01-01T10:04:26.624190+00:00",
+      "snippet": "5% Extra Cashback",
       "deal_type": "cashback",
       "offer_category": "Exclusive Discounts",
-      "valid_till": "2026-12-31"
+      "valid_till": "2027-01-31"
     },
     {
-      "uid": "5054d550dbca",
-      "title": "Flat ₹120 Off",
-      "url": "https://www.bobcard.co.in/credit-card-offers/food/flat-120-off-goodbowl/",
-      "source": "BOBCard Offers",
+      "uid": "3735c6be06cd",
+      "title": "Vasanth: Up to Rs 20,000 Instant Discount",
+      "url": "https://www.sbicard.com/en/personal/offer/Vasanth-dec26.page",
+      "source": "SBI Card Offers",
       "issuers": [
-        "BOB Financial (BOBCard)"
+        "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Flat ₹120 off on Minimum Orders Value of ₹249 & Above on Mastercard BOBCARD (Code: MCGB100)",
+      "published": "2027-01-01T10:04:26.624190+00:00",
+      "snippet": "Up to Rs 20,000 Instant Discount",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
-      "valid_till": "2026-12-31"
+      "valid_till": "2027-01-31"
     },
     {
-      "uid": "4a8ba04aabde",
-      "title": "Save upto Rs.100 on Paytm Bill Payments",
-      "url": "https://www.bobcard.co.in/credit-card-offers/recharge-and-bill-payment/save-upto-rs100-on-paytm-bill-payments/",
-      "source": "BOBCard Offers",
+      "uid": "2ae2d3093239",
+      "title": "Anu: Up to Rs 10,000 Instant Discount",
+      "url": "https://www.sbicard.com/en/personal/offer/anu-furniture-dec26.page",
+      "source": "SBI Card Offers",
       "issuers": [
-        "BOB Financial (BOBCard)"
+        "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Offer valid till 31st Dec 2026 only on Visa BOBCARD (Code: VISAPLATINUMCC)",
-      "deal_type": "benefit",
+      "published": "2027-01-01T10:04:26.624190+00:00",
+      "snippet": "Up to Rs 10,000 Instant Discount",
+      "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
-      "valid_till": "2026-12-31"
+      "valid_till": "2027-02-28"
+    },
+    {
+      "uid": "fd3befdc32c4",
+      "title": "Sonovision: Up to Rs 20,000 Instant Discount",
+      "url": "https://www.sbicard.com/en/personal/offer/Sonovision-dec26.page",
+      "source": "SBI Card Offers",
+      "issuers": [
+        "SBI Card"
+      ],
+      "published": "2027-01-01T10:04:26.624190+00:00",
+      "snippet": "Up to Rs 20,000 Instant Discount",
+      "deal_type": "discount",
+      "offer_category": "Exclusive Discounts",
+      "valid_till": "2027-01-31"
+    },
+    {
+      "uid": "a92d194a9216",
+      "title": "Value Plus: Up to ₹15000 Instant Discount",
+      "url": "https://www.sbicard.com/en/personal/offer/value-plus-jan27.page",
+      "source": "SBI Card Offers",
+      "issuers": [
+        "SBI Card"
+      ],
+      "published": "2027-01-01T10:04:26.624190+00:00",
+      "snippet": "Up to ₹15000 Instant Discount",
+      "deal_type": "discount",
+      "offer_category": "Exclusive Discounts",
+      "valid_till": "2027-01-20"
     },
     {
       "uid": "70440089589b",
@@ -1383,7 +1047,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to Rs 20,000 Instant Discount",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -1397,7 +1061,21 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
+      "snippet": "Up to Rs 22,000 Instant Discount",
+      "deal_type": "discount",
+      "offer_category": "Electronics Deals",
+      "valid_till": "2027-01-27"
+    },
+    {
+      "uid": "e5609f852514",
+      "title": "Select-Mobiles: Up to Rs 22,000 Instant Discount",
+      "url": "https://www.sbicard.com/en/personal/offer/Select-Mobiles-dec26.page",
+      "source": "SBI Card Offers",
+      "issuers": [
+        "SBI Card"
+      ],
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to Rs 22,000 Instant Discount",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
@@ -1411,7 +1089,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to ₹1000 Instant Discount",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -1425,7 +1103,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to Rs.20000 Instant Discount",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
@@ -1439,7 +1117,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to Rs 15,000 Instant Discount",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -1453,7 +1131,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "5% Extra Cashback",
       "deal_type": "cashback",
       "offer_category": "Exclusive Discounts",
@@ -1467,7 +1145,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "5% Extra Cashback",
       "deal_type": "cashback",
       "offer_category": "Exclusive Discounts",
@@ -1481,7 +1159,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "5% Cashback at PROZONE Mall, Coimbatore",
       "deal_type": "cashback",
       "offer_category": "Exclusive Discounts",
@@ -1495,7 +1173,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to ₹5000 Instant Discount",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -1509,7 +1187,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to Rs 22,000 Instant Discount",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -1523,7 +1201,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to Rs 10,000 Instant Discount",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -1537,7 +1215,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to ₹13500 Instant Discount",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -1551,7 +1229,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "5% Cashback at Swagat Mall, Gandhinagar",
       "deal_type": "cashback",
       "offer_category": "Exclusive Discounts",
@@ -1565,7 +1243,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "5% Cashback at PHOENIX PALASSIO MALL, LUCKNOW",
       "deal_type": "cashback",
       "offer_category": "Exclusive Discounts",
@@ -1579,7 +1257,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to Rs.20.000 Instant Discount",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -1593,7 +1271,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "5% Extra Cashback",
       "deal_type": "cashback",
       "offer_category": "Exclusive Discounts",
@@ -1607,7 +1285,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to Rs 22,000 Instant Discount",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -1621,7 +1299,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "5% Instant Discount",
       "deal_type": "discount",
       "offer_category": "Grocery & Essentials",
@@ -1635,7 +1313,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to Rs 12,000 Instant Discount",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -1649,7 +1327,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to Rs 22,000 Instant Discount",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -1663,7 +1341,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to Rs 15,000 Instant Discount Offer",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -1677,7 +1355,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to Rs 20,000 Instant Discount",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -1691,95 +1369,11 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to Rs 20,000 Instant Discount",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
       "valid_till": "2027-01-31"
-    },
-    {
-      "uid": "57962e809276",
-      "title": "Kashyap-Communication: Up to Rs 5,000 Instant Discount",
-      "url": "https://www.sbicard.com/en/personal/offer/New-Kashyap-nov26.page",
-      "source": "SBI Card Offers",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Up to Rs 5,000 Instant Discount",
-      "deal_type": "discount",
-      "offer_category": "Exclusive Discounts",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "1daa4fde72b8",
-      "title": "Narang-Infotech: Up to Rs 5,000 Instant Discount",
-      "url": "https://www.sbicard.com/en/personal/offer/Narang-Infotech-3nov26.page",
-      "source": "SBI Card Offers",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Up to Rs 5,000 Instant Discount",
-      "deal_type": "discount",
-      "offer_category": "Exclusive Discounts",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "89500bba7c80",
-      "title": "Datamation: Up to Rs 5,000 Instant Discount",
-      "url": "https://www.sbicard.com/en/personal/offer/Datamation-30oct26.page",
-      "source": "SBI Card Offers",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Up to Rs 5,000 Instant Discount",
-      "deal_type": "discount",
-      "offer_category": "Exclusive Discounts",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "332295297118",
-      "title": "Mobile-Centre: Up to Rs 5000 Instant Discount",
-      "url": "https://www.sbicard.com/en/personal/offer/Mobile-Centre-5nov26.page",
-      "source": "SBI Card Offers",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Up to Rs 5000 Instant Discount",
-      "deal_type": "discount",
-      "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "d9f688ec7f2b",
-      "title": "Jimmy: Up to 7.5% Instant Discount",
-      "url": "https://www.sbicard.com/en/personal/offer/Jimmy-Sales-aug26.page",
-      "source": "SBI Card Offers",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Up to 7.5% Instant Discount",
-      "deal_type": "discount",
-      "offer_category": "Exclusive Discounts",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "1fcc4abb4d75",
-      "title": "Cleartrip: Up to 15% Instant Discount on Travel bookings",
-      "url": "https://www.sbicard.com/en/personal/offer/Cleartrip-dec26.page",
-      "source": "SBI Card Offers",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Up to 15% Instant Discount on Travel bookings",
-      "deal_type": "discount",
-      "offer_category": "Travel Deals",
-      "valid_till": "2026-12-31"
     },
     {
       "uid": "19ab661ee70a",
@@ -1789,7 +1383,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to INR 15,000 Instant Discount",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
@@ -1803,7 +1397,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to INR 8,500 Instant Discount.",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
@@ -1817,7 +1411,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to INR 8,500 Instant Discount.",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -1831,7 +1425,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to ₹5000 Instant Discount",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -1845,7 +1439,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to Rs.5500 Instant Discount",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
@@ -1859,7 +1453,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "5% Instant Discount",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -1873,7 +1467,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to ₹5000 Instant Discount",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
@@ -1887,7 +1481,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to Rs 8,000 Instant Discount.",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
@@ -1901,7 +1495,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to Rs 10,000 Instant Discount",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -1915,7 +1509,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to Rs 20,000 Instant Discount",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -1929,25 +1523,11 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to Rs 10,000 Instant Discount",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
       "valid_till": "2027-01-03"
-    },
-    {
-      "uid": "0bbd9ed461a0",
-      "title": "Apna-Mart: Up to 5% Extra Cashback",
-      "url": "https://www.sbicard.com/en/personal/offer/Apnamart-aug26.page",
-      "source": "SBI Card Offers",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Up to 5% Extra Cashback",
-      "deal_type": "cashback",
-      "offer_category": "Exclusive Discounts",
-      "valid_till": "2026-12-31"
     },
     {
       "uid": "139a2abd33af",
@@ -1957,7 +1537,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to ₹6500 Instant Discount",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
@@ -1971,25 +1551,11 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to Rs.5000 Instant Discount",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
       "valid_till": "2027-01-08"
-    },
-    {
-      "uid": "7d84c952195f",
-      "title": "Birla Opus: Up to Rs. 10,000 Instant Discount.",
-      "url": "https://www.sbicard.com/en/personal/offer/Birla-Opus-dec26.page",
-      "source": "SBI Card Offers",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Up to Rs. 10,000 Instant Discount.",
-      "deal_type": "discount",
-      "offer_category": "Exclusive Discounts",
-      "valid_till": "2026-12-31"
     },
     {
       "uid": "93cc9e8767f9",
@@ -1999,7 +1565,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to Rs 20,000 Instant Discount",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -2013,7 +1579,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to ₹6000 Instant Discount",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -2027,25 +1593,11 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to Rs 8,500 Instant Discount",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
       "valid_till": "2027-01-01"
-    },
-    {
-      "uid": "3991e73a5555",
-      "title": "Bhatia: Up to Rs. 7,000 Instant Discount at Bhatia Mobile stores.",
-      "url": "https://www.sbicard.com/en/personal/offer/Bhatia-Mobiles-dec26.page",
-      "source": "SBI Card Offers",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Up to Rs. 7,000 Instant Discount at Bhatia Mobile stores.",
-      "deal_type": "discount",
-      "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
     },
     {
       "uid": "e30c4a54658b",
@@ -2055,53 +1607,11 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "5% Extra Cashback",
       "deal_type": "cashback",
       "offer_category": "Exclusive Discounts",
       "valid_till": "2027-02-01"
-    },
-    {
-      "uid": "157f3a2b4a76",
-      "title": "Mondal: Up to Rs 5,000 Instant Discount",
-      "url": "https://www.sbicard.com/en/personal/offer/Mondal-Distributor-nov26.page",
-      "source": "SBI Card Offers",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Up to Rs 5,000 Instant Discount",
-      "deal_type": "discount",
-      "offer_category": "Exclusive Discounts",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "4d916a67881c",
-      "title": "Zepto: 5% Instant Discount",
-      "url": "https://www.sbicard.com/en/personal/offer/zepto-2dec26.page",
-      "source": "SBI Card Offers",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "5% Instant Discount",
-      "deal_type": "discount",
-      "offer_category": "Grocery & Essentials",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "8529ce20e14f",
-      "title": "Yatra: Up to Rs 7,500 Instant Discount on Flight bookings",
-      "url": "https://www.sbicard.com/en/personal/offer/Yatra-1dec26.page",
-      "source": "SBI Card Offers",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Up to Rs 7,500 Instant Discount on Flight bookings",
-      "deal_type": "discount",
-      "offer_category": "Travel Deals",
-      "valid_till": "2026-12-31"
     },
     {
       "uid": "5fc1270d4165",
@@ -2111,81 +1621,11 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "5% Extra Cashback",
       "deal_type": "cashback",
       "offer_category": "Exclusive Discounts",
       "valid_till": "2027-01-08"
-    },
-    {
-      "uid": "36a840429dc0",
-      "title": "Amazon: 10% Instant Discount",
-      "url": "https://www.sbicard.com/en/personal/offer/amazon-nov26.page",
-      "source": "SBI Card Offers",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "10% Instant Discount",
-      "deal_type": "discount",
-      "offer_category": "Shopping Deals",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "edd96e4fb797",
-      "title": "Flipkart: 10% Instant Discount",
-      "url": "https://www.sbicard.com/en/personal/offer/flipkart-nov26.page",
-      "source": "SBI Card Offers",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "10% Instant Discount",
-      "deal_type": "discount",
-      "offer_category": "Shopping Deals",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "871f1a7e9032",
-      "title": "Abhibus: Flat ₹ 200 Instant Discount",
-      "url": "https://www.sbicard.com/en/personal/offer/Abhibus-2nov26.page",
-      "source": "SBI Card Offers",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Flat ₹ 200 Instant Discount",
-      "deal_type": "discount",
-      "offer_category": "Exclusive Discounts",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "6fc3d4672e12",
-      "title": "Acer-Oct: Up to 10% Instant Discount",
-      "url": "https://www.sbicard.com/en/personal/offer/Acer-dec26.page",
-      "source": "SBI Card Offers",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Up to 10% Instant Discount",
-      "deal_type": "discount",
-      "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "869d69cf2241",
-      "title": "Realme-Oct: 10% / Flat Instant Discount",
-      "url": "https://www.sbicard.com/en/personal/offer/Realme-dec26.page",
-      "source": "SBI Card Offers",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "10% / Flat Instant Discount",
-      "deal_type": "discount",
-      "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
     },
     {
       "uid": "50304d2ccb9b",
@@ -2195,193 +1635,11 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Earn 10X Accelerated Rewards",
       "deal_type": "benefit",
       "offer_category": "Entertainment Deals",
       "valid_till": "2027-01-15"
-    },
-    {
-      "uid": "546154b24014",
-      "title": "Ifb Electronics: Up to 20% Instant Discount",
-      "url": "https://www.sbicard.com/en/personal/offer/IFB-dec26.page",
-      "source": "SBI Card Offers",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Up to 20% Instant Discount",
-      "deal_type": "discount",
-      "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "86e4d5a381e7",
-      "title": "Bosch: Up to 20% Instant Discount",
-      "url": "https://www.sbicard.com/en/personal/offer/Bosch-dec26.page",
-      "source": "SBI Card Offers",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Up to 20% Instant Discount",
-      "deal_type": "discount",
-      "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "e6f476420100",
-      "title": "Panasonic: Up to 12.50% Instant Discount",
-      "url": "https://www.sbicard.com/en/personal/offer/Panasonic-dec26.page",
-      "source": "SBI Card Offers",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Up to 12.50% Instant Discount",
-      "deal_type": "discount",
-      "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "d450c9ed9bc6",
-      "title": "Godrej: Up to 20% Instant discount",
-      "url": "https://www.sbicard.com/en/personal/offer/Godrej-dec26.page",
-      "source": "SBI Card Offers",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Up to 20% Instant discount",
-      "deal_type": "discount",
-      "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "7653a83e49f0",
-      "title": "Sony: Up to 10% Instant Discount",
-      "url": "https://www.sbicard.com/en/personal/offer/sony-dec26.page",
-      "source": "SBI Card Offers",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Up to 10% Instant Discount",
-      "deal_type": "discount",
-      "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "0a6a687e322a",
-      "title": "Lg: Up to 26% Instant discount",
-      "url": "https://www.sbicard.com/en/personal/offer/LG-dec26.page",
-      "source": "SBI Card Offers",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Up to 26% Instant discount",
-      "deal_type": "discount",
-      "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "7aad843cba8b",
-      "title": "Lenevo: Up to 10% Instant Cashback",
-      "url": "https://www.sbicard.com/en/personal/offer/Lenovo-dec26.page",
-      "source": "SBI Card Offers",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Up to 10% Instant Cashback",
-      "deal_type": "cashback",
-      "offer_category": "Exclusive Discounts",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "f07215500243",
-      "title": "Samsung: Up to 27.5% Instant Discount",
-      "url": "https://www.sbicard.com/en/personal/offer/samsung-cd-dec26.page",
-      "source": "SBI Card Offers",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Up to 27.5% Instant Discount",
-      "deal_type": "discount",
-      "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "3ee59016cbc7",
-      "title": "Lloyd: Up to 25% Instant Discount",
-      "url": "https://www.sbicard.com/en/personal/offer/Lloyd-dec26.page",
-      "source": "SBI Card Offers",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Up to 25% Instant Discount",
-      "deal_type": "discount",
-      "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "03d2a0b577fc",
-      "title": "Nothing: Up to 6,000 Instant Discount",
-      "url": "https://www.sbicard.com/en/personal/offer/nothing-dec26.page",
-      "source": "SBI Card Offers",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Up to 6,000 Instant Discount",
-      "deal_type": "discount",
-      "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "efbcfb497bcd",
-      "title": "Oppo-Green: Instant discount Up to Rs. 20,000 per card",
-      "url": "https://www.sbicard.com/en/personal/offer/OPPO-dec26.page",
-      "source": "SBI Card Offers",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Instant discount Up to Rs. 20,000 per card",
-      "deal_type": "discount",
-      "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "3bb9486d8ecb",
-      "title": "Vivo: 10% Instant Discount / Flat discount.",
-      "url": "https://www.sbicard.com/en/personal/offer/VIVO-dec26.page",
-      "source": "SBI Card Offers",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "10% Instant Discount / Flat discount.",
-      "deal_type": "discount",
-      "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
-    },
-    {
-      "uid": "4d60cc9b7443",
-      "title": "Xiaomi: Up to Rs. 10,000 Instant discount",
-      "url": "https://www.sbicard.com/en/personal/offer/Xiaomi-dec26.page",
-      "source": "SBI Card Offers",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Up to Rs. 10,000 Instant discount",
-      "deal_type": "discount",
-      "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
     },
     {
       "uid": "4f54bb3b8065",
@@ -2391,7 +1649,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to Rs 15,000 Instant discount at Apple",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
@@ -2405,7 +1663,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to 72% Off",
       "deal_type": "discount",
       "offer_category": "Health & Wellness",
@@ -2419,7 +1677,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "20% Instant Discount",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -2433,7 +1691,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "20% Instant Discount",
       "deal_type": "discount",
       "offer_category": "Shopping Deals",
@@ -2447,7 +1705,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to 75% Off",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -2461,7 +1719,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Up to 50% off for Akshay Tritiya Festival",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -2475,25 +1733,11 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "5% Cashback at CENTRE SQUARE MALL, KOCHI",
       "deal_type": "cashback",
       "offer_category": "Exclusive Discounts",
       "valid_till": "2027-01-31"
-    },
-    {
-      "uid": "5821e75ccfc4",
-      "title": "Haier: Up to 27.50% Instant Discount",
-      "url": "https://www.sbicard.com/en/personal/offer/Haier-dec26.page",
-      "source": "SBI Card Offers",
-      "issuers": [
-        "SBI Card"
-      ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
-      "snippet": "Up to 27.50% Instant Discount",
-      "deal_type": "discount",
-      "offer_category": "Electronics Deals",
-      "valid_till": "2026-12-31"
     },
     {
       "uid": "020d45d0ea5f",
@@ -2503,7 +1747,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "20% off on all tax related services",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -2517,7 +1761,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "10% off",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -2531,7 +1775,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "20% off",
       "deal_type": "discount",
       "offer_category": "Shopping Deals",
@@ -2545,7 +1789,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Jan 01 to Mar 31, 2027 Valid on Credit Card & Credit Card EMIs",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -2559,7 +1803,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Dec 26, 2026 to Jan 26, 2027 Valid on Credit Cards and Credit Card EMIs",
       "deal_type": "cashback",
       "offer_category": "Exclusive Discounts",
@@ -2573,7 +1817,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Dec 26, 2026 to Jan 26, 2027 Valid on Credit Cards and Credit Card EMIs",
       "deal_type": "cashback",
       "offer_category": "Exclusive Discounts",
@@ -2587,7 +1831,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Jan 01 to Mar 31, 2027 Valid on Credit Card EMIs (Code: ICICIEMI)",
       "deal_type": "discount",
       "offer_category": "Travel Deals",
@@ -2601,7 +1845,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Jan 01 to Mar 31, 2027 Valid on Credit Card EMIs (Code: ICICIEMI)",
       "deal_type": "discount",
       "offer_category": "Travel Deals",
@@ -2615,7 +1859,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Sep 01, 2026 to Mar 31, 2027 Valid on Credit Card EMIs",
       "deal_type": "discount",
       "offer_category": "Shopping Deals",
@@ -2629,7 +1873,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Dec 26, 2026 to Jan 26, 2027 Valid on Credit Cards and Credit Card EMIs",
       "deal_type": "cashback",
       "offer_category": "Exclusive Discounts",
@@ -2643,7 +1887,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Dec 26, 2026 to Jan 26, 2027 Valid on Credit Cards and Credit Card EMIs",
       "deal_type": "cashback",
       "offer_category": "Exclusive Discounts",
@@ -2657,7 +1901,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Dec 26, 2026 to Jan 26, 2027 Valid on Credit Cards and Credit Card EMIs",
       "deal_type": "cashback",
       "offer_category": "Electronics Deals",
@@ -2671,7 +1915,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Dec 26, 2026 to Jan 26, 2027 Valid on Credit Cards and Credit Card EMIs",
       "deal_type": "cashback",
       "offer_category": "Exclusive Discounts",
@@ -2685,7 +1929,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Jan 01 to Jan 31, 2027 Valid on Credit Cards & Credit Card EMIs",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
@@ -2699,7 +1943,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Jan 01 to Mar 31, 2027 Valid on Credit Card EMIs",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
@@ -2713,7 +1957,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Jan 01 to Jan 15, 2027 Valid on Credit Card EMIs",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
@@ -2727,7 +1971,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Oct 11, 2026 to Mar 31, 2027 Valid on Credit Card EMIs",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
@@ -2741,7 +1985,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Jan 01 to Mar 31, 2027 Valid on Credit Card EMIs",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
@@ -2755,7 +1999,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Jan 01 to Mar 31, 2027 Valid on Credit Card EMIs",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
@@ -2769,7 +2013,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Oct 01, 2026 to Mar 31, 2027 Valid on Credit Card EMIs",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
@@ -2783,7 +2027,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Oct 16, 2026 to Mar 31, 2027 Valid on Credit Card EMIs",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -2797,7 +2041,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Jan 01 to Mar 31, 2027 Valid on Credit Card EMIs",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -2811,7 +2055,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Jan 01 to Jan 31, 2027 Valid on Credit Card EMIs",
       "deal_type": "discount",
       "offer_category": "Electronics Deals",
@@ -2825,7 +2069,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Oct 01, 2026 to Mar 31, 2027 Valid on Credit Card EMIs",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -2839,7 +2083,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Jan 01 to Mar 31, 2027 Valid on Credit Card EMIs (Code: YTICICIEMI)",
       "deal_type": "discount",
       "offer_category": "Travel Deals",
@@ -2853,7 +2097,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Jan 01 to Mar 31, 2027 Valid on Credit Card EMIs (Code: YTICICIEMI)",
       "deal_type": "discount",
       "offer_category": "Travel Deals",
@@ -2867,7 +2111,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Jan 01 to Mar 31, 2027 Valid on Credit Card EMIs (Code: ICICIEMI)",
       "deal_type": "discount",
       "offer_category": "Travel Deals",
@@ -2881,7 +2125,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Jan 01 to Mar 31, 2027 Valid on Credit Card EMIs (Code: ICICIEMIN)",
       "deal_type": "discount",
       "offer_category": "Travel Deals",
@@ -2895,7 +2139,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Nov 27, 2026 to Mar 31, 2027 Valid on Credit Card EMIs",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -2909,7 +2153,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: May 02, 2026 to Mar 31, 2027 Valid on Credit Card EMIs, Credit & Debit Cards and Internet Banking (Code: ICICI10, ICICINCEMI)",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -2923,7 +2167,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: May 02, 2026 to Mar 31, 2027 Valid on Credit Card EMIs, Credit & Debit Cards and Internet Banking (Code: ICICI10, ICICINCEMI)",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -2937,7 +2181,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Nov 12, 2026 to Jan 31, 2027 Valid on Credit Cards",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -2951,7 +2195,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Jan 01 to Mar 31, 2027 Valid on Credit Cards",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -2965,7 +2209,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Nov 18, 2026 to Mar 31, 2027 Valid on Credit Card EMIs",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -2979,7 +2223,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Oct 01, 2026 to Mar 31, 2027 Valid on Credit Card EMIs (Code: ICICIEMI10)",
       "deal_type": "discount",
       "offer_category": "Shopping Deals",
@@ -2993,7 +2237,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Sep 18, 2026 to Mar 31, 2027 Valid on Credit Card EMIs",
       "deal_type": "discount",
       "offer_category": "Shopping Deals",
@@ -3007,7 +2251,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Jun 04, 2026 to May 14, 2027 Valid on Credit Cards and Credit Card EMIs",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -3021,7 +2265,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Nov 16, 2026 to Mar 31, 2027 Valid on Credit Card EMIs",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -3035,7 +2279,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Sep 01, 2026 to Mar 31, 2027 Valid on Credit Card EMIs",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -3049,7 +2293,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Sep 11, 2026 to Mar 09, 2027 Valid on Credit Card EMIs",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
@@ -3063,7 +2307,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Oct 01 to Mar 31, 2027 Valid on Credit Cards, Debit Cards, Credit & Debit Card EMIs",
       "deal_type": "discount",
       "offer_category": "Grocery & Essentials",
@@ -3077,7 +2321,7 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Oct 22, 2026 to Jan 31, 2027 Valid on Credit Card EMIs",
       "deal_type": "discount",
       "offer_category": "Card & EMI Offers",
@@ -3091,11 +2335,35 @@
       "issuers": [
         "ICICI Bank"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Offer Validity: Jul 13, 2026 to Mar 31, 2027 Valid on Credit Card EMIs (Code: ICICISHOPEMI; ICICIAPAYSHOPEMI)",
       "deal_type": "discount",
       "offer_category": "Exclusive Discounts",
       "valid_till": "2027-03-31"
+    },
+    {
+      "uid": "da299aded0b5",
+      "title": "HSBC Premier Free Movie Tickets: BookMyShow Offer Has Ended, District Still Works",
+      "url": "https://spendwisely.in/hsbc-premier-movie-offer-bookmyshow-district-january-2027/",
+      "source": "SpendWisely",
+      "issuers": [
+        "HSBC"
+      ],
+      "published": "2027-01-01T08:30:16+00:00",
+      "snippet": "The BookMyShow offer on HSBC Premier ended on 31 December 2026. HSBC750 still worked on District on 1 January 2027. What it means for you, the conditions and the alternatives. The post HSBC Premier Free Movie Tickets: BookMyShow Offer Has Ended, District Still Works appeared first on spendwisely.in ",
+      "deal_type": "benefit",
+      "offer_category": "Entertainment Deals"
+    },
+    {
+      "uid": "4803850af883",
+      "title": "Credit Card Fraud From 1 January 2027: RBI’s 5-Day Rule, Up to ₹25,000 Back, and What Your Bank Must Do",
+      "url": "https://spendwisely.in/credit-card-fraud-rbi-rules-january-2027/",
+      "source": "SpendWisely",
+      "issuers": [],
+      "published": "2027-01-01T00:07:06+00:00",
+      "snippet": "For frauds from 1 January 2027, report within 5 calendar days. What you get back in rupees, the first-hour steps, and the conditions most people miss. The post Credit Card Fraud From 1 January 2027: RBI’s 5-Day Rule, Up to ₹25,000 Back, and What Your Bank Must Do appeared first on spendwisely.in .",
+      "deal_type": "benefit",
+      "offer_category": "Exclusive Discounts"
     },
     {
       "uid": "1695be8d8bd5",
@@ -3206,7 +2474,7 @@
       "uid": "7c7f5d2036d1",
       "title": "PNB, Indian Navy partner to offer two credit cards: Cashback, lounge access and other features - CNBC TV18",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZkFiOTdXdEtnMGduWENJQ0pSZnZTUHNxRGdJLXdYMHFELVBHMVRZbWtvNTk4MlNxQjc2Unh2VXhyenRUTlJBTE1KanBDWC1UVlQ1ZUZTdVBMaFJuTzVzNUJQQ0dGaGVBUTYxTHVOeFJhOWxIbUtrdUVRbVdubnppM2x1Qk5XT3diN1Nxd2JZSHkwMUQzNk9DMTI3T05iaTJIbzQ4SlVhZ0lHZkdZOENEWGVSYWJ4Tk1MOW1Mcm9sTUV6YVhKM1k5a19KWTjSAdIBQVVfeXFMTzQySFU3YjRQRWFteGZ3bTRFNTdIRUkwNHVUQmVKbjFwT2RucTFpYWJiR0s3ek1sOEprU0NyNkQtM1hZVHM0VUY3XzJiUEYzc2x5QmZnSjJxWTQ3LWJOSXdzcmtUdTVBWnNUR2xlQm8xc0lmd1hNTjVmeGtfYkh5MVdwQTYydFM0UFZTck1yRmlMM3VRTDg2TVRPdmYyVlg0ZW5fVjBSczBGcDJyeDdrTGY1RlBHOGZRZjhJU0tOZ0RoQTJkdG9ITzNkUUdDSFpqUlJR?oc=5",
-      "source": "Google News / benefit",
+      "source": "Google News / offer",
       "issuers": [],
       "published": "2026-12-01T08:00:00+00:00",
       "snippet": "PNB, Indian Navy partner to offer two credit cards: Cashback, lounge access and other features CNBC TV18",
@@ -3322,17 +2590,6 @@
       "snippet": "Most hotel loyalty offers give you a small benefit, including most Marriott offers these days. But this one from Club ITC is a proper jackpot. Stay across ITC’s five hotel brands over the next six months and you can earn up… Read More »",
       "deal_type": "benefit",
       "offer_category": "Travel Deals"
-    },
-    {
-      "uid": "409fae6c9f73",
-      "title": "7 debit cards with complimentary airport lounge access in 2026 that you might not be aware of; 3 are witho - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNODRmbExxNEVYV0pUYkNEN3BVM1FtQWpLcmlrT0Y3UjBWUXhXTGhsdi03TW9LanZIeGRnS1RzeDVKZk9HSVVyVEdYcU12RjdQb3VuYThUVkNVUGtMT0dyM2RDRlFycmh3U2wtMjRzeHlCaFdlbWp6cVFIUko0RmQ3RmU1VWJjYVN6dXJhQl9fbUlVQlRIQVUzZnp5VkM0VHAyQkVsTGtqNmdnNllRZTQwQ0NUbEZvTnFOVXhCMHpxeEtvaTNsb25idGRHNzVIWDQ2WnkwcERXc1ZXM242cVdYWnFJTnZnZ3Y0cDNEWFlTLW96bkxZSi1KTl9VS2gyeGRhSkNKYUtmTTVuRm5iMXVVNXhrN2ZObXNVT2p2WmpwYi1VOVdNb2d3SVRvUXhiSEZrSnF30gG4AkFVX3lxTE42bXoyMkl5UnhjNWFmSkFFUGRyUGQ3YXZOeFZXQ1lwZnQwOERHQnlDYlVMMGpDcUZyUC1HRE51SjhPSzMyc0UyQnNhQ2ZHUG5YVUtLdm9pQTd5ZlJGX3pDa0lNaWJiNUg4Zml1SGxSVlVUcE4tazZ4NGl5ckt5MVo5NVFzeWNSNGpnNm1rcjY3RHhfYnVnSVoyTFlNSThaaUROenhDRzA1cFhRcUtjZjZmSVZxcTBSXzhlRHVPUGtxRWtOY1BoVGdWeGx4QlZsQzh6SVFZYllSRHhacmxYeDFKMTI2WWtWbk1XVkt5M0N3RkJXMWFlNUlFaTV2cllnNVBPSWZuQVJHVHJ1b2M5SDZ2NDh6d1l6elZzY01FWXpMN3pHRG5PaGFIVTVWV3FRa0JCRlpDdFZJZQ?oc=5",
-      "source": "Google News / benefit",
-      "issuers": [],
-      "published": "2026-08-13T07:00:00+00:00",
-      "snippet": "7 debit cards with complimentary airport lounge access in 2026 that you might not be aware of; 3 are witho The Economic Times",
-      "deal_type": "benefit",
-      "offer_category": "Exclusive Discounts"
     },
     {
       "uid": "16081a822ef6",

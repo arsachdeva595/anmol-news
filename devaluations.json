@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T09:46:09.222752+00:00",
-  "count": 35,
+  "generated_at": "2027-01-01T10:04:40.714234+00:00",
+  "count": 37,
   "devaluations": [
     {
       "uid": "8f57ecedb02c",
@@ -10,9 +10,29 @@
       "issuers": [
         "HSBC"
       ],
-      "published": "2026-12-31T09:45:56.746142+00:00",
+      "published": "2027-01-01T10:04:26.624190+00:00",
       "snippet": "Get up to 10X accelerated reward points when you spend over INR10,000.",
       "severity": "major"
+    },
+    {
+      "uid": "1f0b63a455eb",
+      "title": "Reward points no longer enough: What banks must do to keep card customers from switching in 2027 - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxObU9rRUZQb2ZFMDEyUV80NHBrUmdnR0RpMUh0LTM4WnlZRWF2Rjg2bWktV2pZTC1jRHFNWGphU3N1OWtLODAtbkJ3N1FnQjlLSzJHYU5PMnV0bTliVWw3LTRxLS1uZnRCb3UxMUlsSzJQelV2c2doQzRsZlV3VzRvYU0waVV4SXhETWwtZnlabjdFeER3TURRTE95ZWVDcER4eUdFcER4VDM2RzJaZTlXRU81WVdtVHhIeWZ4RUxNRzlhZDVLNVNwT01NcmN1U2tvMnBvTy1Odk1yamVFMkI3R1ctVkx4WDBpX0hQSHBEejFRdWxhcC0zVHN3RG9tWE1lSDJOdDBqenJJd3ZNbEhSS0szSTZyQ1p5WGZLcUhNUnoyS3pGR2VuaDVYMWFqNWVlaHVHSERuQWtZRU83RnZSVW1ZWXFQOTlBSE44cXF3?oc=5",
+      "source": "Google News / offer",
+      "issuers": [],
+      "published": "2027-01-01T04:43:59+00:00",
+      "snippet": "Reward points no longer enough: What banks must do to keep card customers from switching in 2027 The Economic Times",
+      "severity": "critical"
+    },
+    {
+      "uid": "275561c31f8e",
+      "title": "Credit Card Devaluation Tracker 2027",
+      "url": "https://cardmaven.in/credit-card-devaluation-tracker-2027/",
+      "source": "CardMaven",
+      "issuers": [],
+      "published": "2026-12-31T19:50:01+00:00",
+      "snippet": "Every credit card devaluation in India from 1 January 2027, with the date, the old and new terms and what we would do.",
+      "severity": "critical"
     },
     {
       "uid": "66469217fb57",
