@@ -1,31 +1,17 @@
 [
   {
-    "uid": "b72992ca7a47",
-    "title": "Kota: 5% Cashback at CITY MALL, KOTA",
-    "url": "https://www.sbicard.com/en/personal/offer/City-Mall-Kota-dec26.page",
+    "uid": "2ae2d3093239",
+    "title": "Anu: Up to Rs 10,000 Instant Discount",
+    "url": "https://www.sbicard.com/en/personal/offer/anu-furniture-dec26.page",
     "source": "SBI Card Offers",
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
-    "snippet": "5% Cashback at CITY MALL, KOTA",
-    "deal_type": "cashback",
+    "published": "2027-01-02T09:30:03.558016+00:00",
+    "snippet": "Up to Rs 10,000 Instant Discount",
+    "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
-    "valid_till": "2027-01-31"
-  },
-  {
-    "uid": "d93a84ed68e8",
-    "title": "Knockout: 5% Extra Cashback",
-    "url": "https://www.sbicard.com/en/personal/offer/knockout-dec26.page",
-    "source": "SBI Card Offers",
-    "issuers": [
-      "SBI Card"
-    ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
-    "snippet": "5% Extra Cashback",
-    "deal_type": "cashback",
-    "offer_category": "Exclusive Discounts",
-    "valid_till": "2027-01-31"
+    "valid_till": "2027-02-28"
   },
   {
     "uid": "3735c6be06cd",
@@ -35,25 +21,11 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "Up to Rs 20,000 Instant Discount",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
     "valid_till": "2027-01-31"
-  },
-  {
-    "uid": "2ae2d3093239",
-    "title": "Anu: Up to Rs 10,000 Instant Discount",
-    "url": "https://www.sbicard.com/en/personal/offer/anu-furniture-dec26.page",
-    "source": "SBI Card Offers",
-    "issuers": [
-      "SBI Card"
-    ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
-    "snippet": "Up to Rs 10,000 Instant Discount",
-    "deal_type": "discount",
-    "offer_category": "Exclusive Discounts",
-    "valid_till": "2027-02-28"
   },
   {
     "uid": "fd3befdc32c4",
@@ -63,7 +35,7 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "Up to Rs 20,000 Instant Discount",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -77,39 +49,39 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "Up to ₹15000 Instant Discount",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
     "valid_till": "2027-01-20"
   },
   {
-    "uid": "70440089589b",
-    "title": "Poorvika: Up to Rs 20,000 Instant Discount",
-    "url": "https://www.sbicard.com/en/personal/offer/poorvika-dec26.page",
+    "uid": "d93a84ed68e8",
+    "title": "Knockout: 5% Extra Cashback",
+    "url": "https://www.sbicard.com/en/personal/offer/knockout-dec26.page",
     "source": "SBI Card Offers",
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
-    "snippet": "Up to Rs 20,000 Instant Discount",
-    "deal_type": "discount",
+    "published": "2027-01-02T09:30:03.558016+00:00",
+    "snippet": "5% Extra Cashback",
+    "deal_type": "cashback",
     "offer_category": "Exclusive Discounts",
-    "valid_till": "2027-01-26"
+    "valid_till": "2027-01-31"
   },
   {
-    "uid": "638bd409d483",
-    "title": "Touch-Mobile: Up to Rs 22,000 Instant Discount",
-    "url": "https://www.sbicard.com/en/personal/offer/touch-mobiles-dec26.page",
+    "uid": "b72992ca7a47",
+    "title": "Kota: 5% Cashback at CITY MALL, KOTA",
+    "url": "https://www.sbicard.com/en/personal/offer/City-Mall-Kota-dec26.page",
     "source": "SBI Card Offers",
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
-    "snippet": "Up to Rs 22,000 Instant Discount",
-    "deal_type": "discount",
-    "offer_category": "Electronics Deals",
-    "valid_till": "2027-01-27"
+    "published": "2027-01-02T09:30:03.558016+00:00",
+    "snippet": "5% Cashback at CITY MALL, KOTA",
+    "deal_type": "cashback",
+    "offer_category": "Exclusive Discounts",
+    "valid_till": "2027-01-31"
   },
   {
     "uid": "e5609f852514",
@@ -119,11 +91,39 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "Up to Rs 22,000 Instant Discount",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
     "valid_till": "2027-01-27"
+  },
+  {
+    "uid": "638bd409d483",
+    "title": "Touch-Mobile: Up to Rs 22,000 Instant Discount",
+    "url": "https://www.sbicard.com/en/personal/offer/touch-mobiles-dec26.page",
+    "source": "SBI Card Offers",
+    "issuers": [
+      "SBI Card"
+    ],
+    "published": "2027-01-02T09:30:03.558016+00:00",
+    "snippet": "Up to Rs 22,000 Instant Discount",
+    "deal_type": "discount",
+    "offer_category": "Electronics Deals",
+    "valid_till": "2027-01-27"
+  },
+  {
+    "uid": "70440089589b",
+    "title": "Poorvika: Up to Rs 20,000 Instant Discount",
+    "url": "https://www.sbicard.com/en/personal/offer/poorvika-dec26.page",
+    "source": "SBI Card Offers",
+    "issuers": [
+      "SBI Card"
+    ],
+    "published": "2027-01-02T09:30:03.558016+00:00",
+    "snippet": "Up to Rs 20,000 Instant Discount",
+    "deal_type": "discount",
+    "offer_category": "Exclusive Discounts",
+    "valid_till": "2027-01-26"
   },
   {
     "uid": "7c5e2c4fe704",
@@ -133,7 +133,7 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "Up to ₹1000 Instant Discount",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -147,7 +147,7 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "Up to Rs.20000 Instant Discount",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -161,25 +161,11 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "Up to Rs 15,000 Instant Discount",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
     "valid_till": "2027-01-03"
-  },
-  {
-    "uid": "6081382b9c08",
-    "title": "Suvidha: 5% Extra Cashback",
-    "url": "https://www.sbicard.com/en/personal/offer/Suvidha-Stores-dec26.page",
-    "source": "SBI Card Offers",
-    "issuers": [
-      "SBI Card"
-    ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
-    "snippet": "5% Extra Cashback",
-    "deal_type": "cashback",
-    "offer_category": "Exclusive Discounts",
-    "valid_till": "2027-01-15"
   },
   {
     "uid": "c0217f5f5685",
@@ -189,25 +175,25 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "5% Extra Cashback",
     "deal_type": "cashback",
     "offer_category": "Exclusive Discounts",
     "valid_till": "2027-01-16"
   },
   {
-    "uid": "8107fe937ad9",
-    "title": "Prozone Mall: 5% Cashback at PROZONE Mall, Coimbatore",
-    "url": "https://www.sbicard.com/en/personal/offer/prozone-mall-dec26.page",
+    "uid": "6081382b9c08",
+    "title": "Suvidha: 5% Extra Cashback",
+    "url": "https://www.sbicard.com/en/personal/offer/Suvidha-Stores-dec26.page",
     "source": "SBI Card Offers",
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
-    "snippet": "5% Cashback at PROZONE Mall, Coimbatore",
+    "published": "2027-01-02T09:30:03.558016+00:00",
+    "snippet": "5% Extra Cashback",
     "deal_type": "cashback",
     "offer_category": "Exclusive Discounts",
-    "valid_till": "2027-01-31"
+    "valid_till": "2027-01-15"
   },
   {
     "uid": "1016619f11de",
@@ -217,11 +203,25 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "Up to ₹5000 Instant Discount",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
     "valid_till": "2027-01-17"
+  },
+  {
+    "uid": "8107fe937ad9",
+    "title": "Prozone Mall: 5% Cashback at PROZONE Mall, Coimbatore",
+    "url": "https://www.sbicard.com/en/personal/offer/prozone-mall-dec26.page",
+    "source": "SBI Card Offers",
+    "issuers": [
+      "SBI Card"
+    ],
+    "published": "2027-01-02T09:30:03.558016+00:00",
+    "snippet": "5% Cashback at PROZONE Mall, Coimbatore",
+    "deal_type": "cashback",
+    "offer_category": "Exclusive Discounts",
+    "valid_till": "2027-01-31"
   },
   {
     "uid": "2262282b2593",
@@ -231,7 +231,7 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "Up to Rs 22,000 Instant Discount",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -245,7 +245,7 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "Up to Rs 10,000 Instant Discount",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -259,25 +259,11 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "Up to ₹13500 Instant Discount",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
     "valid_till": "2027-01-31"
-  },
-  {
-    "uid": "d5931bad3c14",
-    "title": "Swagat-Mall: 5% Cashback at Swagat Mall, Gandhinagar",
-    "url": "https://www.sbicard.com/en/personal/offer/Swagat-Mall-dec26.page",
-    "source": "SBI Card Offers",
-    "issuers": [
-      "SBI Card"
-    ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
-    "snippet": "5% Cashback at Swagat Mall, Gandhinagar",
-    "deal_type": "cashback",
-    "offer_category": "Exclusive Discounts",
-    "valid_till": "2027-01-26"
   },
   {
     "uid": "df307a3ecdf6",
@@ -287,39 +273,25 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "5% Cashback at PHOENIX PALASSIO MALL, LUCKNOW",
     "deal_type": "cashback",
     "offer_category": "Exclusive Discounts",
     "valid_till": "2027-01-26"
   },
   {
-    "uid": "14a376f59cd7",
-    "title": "Eagle: Up to Rs.20.000 Instant Discount",
-    "url": "https://www.sbicard.com/en/personal/offer/Eagle-electronics-21dec26.page",
+    "uid": "d5931bad3c14",
+    "title": "Swagat-Mall: 5% Cashback at Swagat Mall, Gandhinagar",
+    "url": "https://www.sbicard.com/en/personal/offer/Swagat-Mall-dec26.page",
     "source": "SBI Card Offers",
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
-    "snippet": "Up to Rs.20.000 Instant Discount",
-    "deal_type": "discount",
-    "offer_category": "Exclusive Discounts",
-    "valid_till": "2027-01-26"
-  },
-  {
-    "uid": "d0fbca728c44",
-    "title": "Monte Carlo: 5% Extra Cashback",
-    "url": "https://www.sbicard.com/en/personal/offer/Monte-Carlo-dec26.page",
-    "source": "SBI Card Offers",
-    "issuers": [
-      "SBI Card"
-    ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
-    "snippet": "5% Extra Cashback",
+    "published": "2027-01-02T09:30:03.558016+00:00",
+    "snippet": "5% Cashback at Swagat Mall, Gandhinagar",
     "deal_type": "cashback",
     "offer_category": "Exclusive Discounts",
-    "valid_till": "2027-02-02"
+    "valid_till": "2027-01-26"
   },
   {
     "uid": "def5a929b6fe",
@@ -329,50 +301,36 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "Up to Rs 22,000 Instant Discount",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
     "valid_till": "2027-01-31"
   },
   {
-    "uid": "7d0bd1ed556d",
-    "title": "Spencer: 5% Instant Discount",
-    "url": "https://www.sbicard.com/en/personal/offer/Spencers-21dec26.page",
+    "uid": "d0fbca728c44",
+    "title": "Monte Carlo: 5% Extra Cashback",
+    "url": "https://www.sbicard.com/en/personal/offer/Monte-Carlo-dec26.page",
     "source": "SBI Card Offers",
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
-    "snippet": "5% Instant Discount",
-    "deal_type": "discount",
-    "offer_category": "Grocery & Essentials",
-    "valid_till": "2027-01-03"
-  },
-  {
-    "uid": "daa60a82b167",
-    "title": "Lulu: Up to Rs 12,000 Instant Discount",
-    "url": "https://www.sbicard.com/en/personal/offer/Lulu-Hypermarket-21dec26.page",
-    "source": "SBI Card Offers",
-    "issuers": [
-      "SBI Card"
-    ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
-    "snippet": "Up to Rs 12,000 Instant Discount",
-    "deal_type": "discount",
+    "published": "2027-01-02T09:30:03.558016+00:00",
+    "snippet": "5% Extra Cashback",
+    "deal_type": "cashback",
     "offer_category": "Exclusive Discounts",
-    "valid_till": "2027-01-03"
+    "valid_till": "2027-02-02"
   },
   {
-    "uid": "d34b43db861d",
-    "title": "Nandilath: Up to Rs 22,000 Instant Discount",
-    "url": "https://www.sbicard.com/en/personal/offer/Nandilath-dec26.page",
+    "uid": "14a376f59cd7",
+    "title": "Eagle: Up to Rs.20.000 Instant Discount",
+    "url": "https://www.sbicard.com/en/personal/offer/Eagle-electronics-21dec26.page",
     "source": "SBI Card Offers",
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
-    "snippet": "Up to Rs 22,000 Instant Discount",
+    "published": "2027-01-02T09:30:03.558016+00:00",
+    "snippet": "Up to Rs.20.000 Instant Discount",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
     "valid_till": "2027-01-26"
@@ -385,11 +343,53 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "Up to Rs 15,000 Instant Discount Offer",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
     "valid_till": "2027-01-31"
+  },
+  {
+    "uid": "d34b43db861d",
+    "title": "Nandilath: Up to Rs 22,000 Instant Discount",
+    "url": "https://www.sbicard.com/en/personal/offer/Nandilath-dec26.page",
+    "source": "SBI Card Offers",
+    "issuers": [
+      "SBI Card"
+    ],
+    "published": "2027-01-02T09:30:03.558016+00:00",
+    "snippet": "Up to Rs 22,000 Instant Discount",
+    "deal_type": "discount",
+    "offer_category": "Exclusive Discounts",
+    "valid_till": "2027-01-26"
+  },
+  {
+    "uid": "daa60a82b167",
+    "title": "Lulu: Up to Rs 12,000 Instant Discount",
+    "url": "https://www.sbicard.com/en/personal/offer/Lulu-Hypermarket-21dec26.page",
+    "source": "SBI Card Offers",
+    "issuers": [
+      "SBI Card"
+    ],
+    "published": "2027-01-02T09:30:03.558016+00:00",
+    "snippet": "Up to Rs 12,000 Instant Discount",
+    "deal_type": "discount",
+    "offer_category": "Exclusive Discounts",
+    "valid_till": "2027-01-03"
+  },
+  {
+    "uid": "7d0bd1ed556d",
+    "title": "Spencer: 5% Instant Discount",
+    "url": "https://www.sbicard.com/en/personal/offer/Spencers-21dec26.page",
+    "source": "SBI Card Offers",
+    "issuers": [
+      "SBI Card"
+    ],
+    "published": "2027-01-02T09:30:03.558016+00:00",
+    "snippet": "5% Instant Discount",
+    "deal_type": "discount",
+    "offer_category": "Grocery & Essentials",
+    "valid_till": "2027-01-03"
   },
   {
     "uid": "18b50bc6d4a8",
@@ -399,7 +399,7 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "Up to Rs 20,000 Instant Discount",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -413,7 +413,7 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "Up to Rs 20,000 Instant Discount",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -427,7 +427,7 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "Up to INR 15,000 Instant Discount",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -441,7 +441,7 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "Up to INR 8,500 Instant Discount.",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -455,7 +455,7 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "Up to INR 8,500 Instant Discount.",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -469,7 +469,7 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "Up to ₹5000 Instant Discount",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -483,7 +483,7 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "Up to Rs.5500 Instant Discount",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -497,39 +497,11 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "5% Instant Discount",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
     "valid_till": "2027-01-04"
-  },
-  {
-    "uid": "0d69adc93bd5",
-    "title": "Go Mobile: Up to ₹5000 Instant Discount",
-    "url": "https://www.sbicard.com/en/personal/offer/Go-Mobile-dec26.page",
-    "source": "SBI Card Offers",
-    "issuers": [
-      "SBI Card"
-    ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
-    "snippet": "Up to ₹5000 Instant Discount",
-    "deal_type": "discount",
-    "offer_category": "Electronics Deals",
-    "valid_till": "2027-01-09"
-  },
-  {
-    "uid": "c2e136726f9b",
-    "title": "Gujrat Mobiles: Up to Rs 8,000 Instant Discount.",
-    "url": "https://www.sbicard.com/en/personal/offer/Gujrat-Mobile-14dec26.page",
-    "source": "SBI Card Offers",
-    "issuers": [
-      "SBI Card"
-    ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
-    "snippet": "Up to Rs 8,000 Instant Discount.",
-    "deal_type": "discount",
-    "offer_category": "Electronics Deals",
-    "valid_till": "2027-01-03"
   },
   {
     "uid": "11e248ca9093",
@@ -539,7 +511,35 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
+    "snippet": "Up to Rs 10,000 Instant Discount",
+    "deal_type": "discount",
+    "offer_category": "Exclusive Discounts",
+    "valid_till": "2027-01-03"
+  },
+  {
+    "uid": "0d69adc93bd5",
+    "title": "Go Mobile: Up to ₹5000 Instant Discount",
+    "url": "https://www.sbicard.com/en/personal/offer/Go-Mobile-dec26.page",
+    "source": "SBI Card Offers",
+    "issuers": [
+      "SBI Card"
+    ],
+    "published": "2027-01-02T09:30:03.558016+00:00",
+    "snippet": "Up to ₹5000 Instant Discount",
+    "deal_type": "discount",
+    "offer_category": "Electronics Deals",
+    "valid_till": "2027-01-09"
+  },
+  {
+    "uid": "eaba32cc2028",
+    "title": "Big-C: Up to Rs 10,000 Instant Discount",
+    "url": "https://www.sbicard.com/en/personal/offer/Big-C-Mobiles-dec26.page",
+    "source": "SBI Card Offers",
+    "issuers": [
+      "SBI Card"
+    ],
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "Up to Rs 10,000 Instant Discount",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -553,39 +553,25 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "Up to Rs 20,000 Instant Discount",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
     "valid_till": "2027-01-04"
   },
   {
-    "uid": "eaba32cc2028",
-    "title": "Big-C: Up to Rs 10,000 Instant Discount",
-    "url": "https://www.sbicard.com/en/personal/offer/Big-C-Mobiles-dec26.page",
+    "uid": "c2e136726f9b",
+    "title": "Gujrat Mobiles: Up to Rs 8,000 Instant Discount.",
+    "url": "https://www.sbicard.com/en/personal/offer/Gujrat-Mobile-14dec26.page",
     "source": "SBI Card Offers",
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
-    "snippet": "Up to Rs 10,000 Instant Discount",
-    "deal_type": "discount",
-    "offer_category": "Exclusive Discounts",
-    "valid_till": "2027-01-03"
-  },
-  {
-    "uid": "139a2abd33af",
-    "title": "Kbm Electronic: Up to ₹6500 Instant Discount",
-    "url": "https://www.sbicard.com/en/personal/offer/KBM-Electronics-dec26.page",
-    "source": "SBI Card Offers",
-    "issuers": [
-      "SBI Card"
-    ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
-    "snippet": "Up to ₹6500 Instant Discount",
+    "published": "2027-01-02T09:30:03.558016+00:00",
+    "snippet": "Up to Rs 8,000 Instant Discount.",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
-    "valid_till": "2027-01-08"
+    "valid_till": "2027-01-03"
   },
   {
     "uid": "926f248535d8",
@@ -595,8 +581,22 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "Up to Rs.5000 Instant Discount",
+    "deal_type": "discount",
+    "offer_category": "Electronics Deals",
+    "valid_till": "2027-01-08"
+  },
+  {
+    "uid": "139a2abd33af",
+    "title": "Kbm Electronic: Up to ₹6500 Instant Discount",
+    "url": "https://www.sbicard.com/en/personal/offer/KBM-Electronics-dec26.page",
+    "source": "SBI Card Offers",
+    "issuers": [
+      "SBI Card"
+    ],
+    "published": "2027-01-02T09:30:03.558016+00:00",
+    "snippet": "Up to ₹6500 Instant Discount",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
     "valid_till": "2027-01-08"
@@ -609,7 +609,7 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "Up to Rs 20,000 Instant Discount",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -623,25 +623,11 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "Up to ₹6000 Instant Discount",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
     "valid_till": "2027-01-08"
-  },
-  {
-    "uid": "dccf6adc8647",
-    "title": "Poojara: Up to Rs 8,500 Instant Discount",
-    "url": "https://www.sbicard.com/en/personal/offer/Poojara-Telecom-dec26.page",
-    "source": "SBI Card Offers",
-    "issuers": [
-      "SBI Card"
-    ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
-    "snippet": "Up to Rs 8,500 Instant Discount",
-    "deal_type": "discount",
-    "offer_category": "Exclusive Discounts",
-    "valid_till": "2027-01-01"
   },
   {
     "uid": "e30c4a54658b",
@@ -651,7 +637,7 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "5% Extra Cashback",
     "deal_type": "cashback",
     "offer_category": "Exclusive Discounts",
@@ -665,7 +651,7 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "5% Extra Cashback",
     "deal_type": "cashback",
     "offer_category": "Exclusive Discounts",
@@ -679,7 +665,7 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "Earn 10X Accelerated Rewards",
     "deal_type": "benefit",
     "offer_category": "Entertainment Deals",
@@ -693,7 +679,7 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "Up to Rs 15,000 Instant discount at Apple",
     "deal_type": "discount",
     "offer_category": "Electronics Deals",
@@ -707,7 +693,7 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "Up to 72% Off",
     "deal_type": "discount",
     "offer_category": "Health & Wellness",
@@ -721,7 +707,7 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "20% Instant Discount",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -735,7 +721,7 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "20% Instant Discount",
     "deal_type": "discount",
     "offer_category": "Shopping Deals",
@@ -749,7 +735,7 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "Up to 75% Off",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -763,7 +749,7 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "Up to 50% off for Akshay Tritiya Festival",
     "deal_type": "discount",
     "offer_category": "Exclusive Discounts",
@@ -777,7 +763,7 @@
     "issuers": [
       "SBI Card"
     ],
-    "published": "2027-01-01T10:04:26.624190+00:00",
+    "published": "2027-01-02T09:30:03.558016+00:00",
     "snippet": "5% Cashback at CENTRE SQUARE MALL, KOCHI",
     "deal_type": "cashback",
     "offer_category": "Exclusive Discounts",

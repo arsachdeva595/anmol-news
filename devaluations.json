@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:04:40.714234+00:00",
+  "generated_at": "2027-01-02T09:30:16.108393+00:00",
   "count": 37,
   "devaluations": [
     {
@@ -10,19 +10,19 @@
       "issuers": [
         "HSBC"
       ],
-      "published": "2027-01-01T10:04:26.624190+00:00",
+      "published": "2027-01-02T09:30:03.558016+00:00",
       "snippet": "Get up to 10X accelerated reward points when you spend over INR10,000.",
       "severity": "major"
     },
     {
-      "uid": "1f0b63a455eb",
-      "title": "Reward points no longer enough: What banks must do to keep card customers from switching in 2027 - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxObU9rRUZQb2ZFMDEyUV80NHBrUmdnR0RpMUh0LTM4WnlZRWF2Rjg2bWktV2pZTC1jRHFNWGphU3N1OWtLODAtbkJ3N1FnQjlLSzJHYU5PMnV0bTliVWw3LTRxLS1uZnRCb3UxMUlsSzJQelV2c2doQzRsZlV3VzRvYU0waVV4SXhETWwtZnlabjdFeER3TURRTE95ZWVDcER4eUdFcER4VDM2RzJaZTlXRU81WVdtVHhIeWZ4RUxNRzlhZDVLNVNwT01NcmN1U2tvMnBvTy1Odk1yamVFMkI3R1ctVkx4WDBpX0hQSHBEejFRdWxhcC0zVHN3RG9tWE1lSDJOdDBqenJJd3ZNbEhSS0szSTZyQ1p5WGZLcUhNUnoyS3pGR2VuaDVYMWFqNWVlaHVHSERuQWtZRU83RnZSVW1ZWXFQOTlBSE44cXF3?oc=5",
-      "source": "Google News / offer",
+      "uid": "dedc79b0e092",
+      "title": "New RBI Kisan Credit Card (KCC) rules from January 1, 2027: 6 year loan tenure,  ₹2 lakh collateral-free credit &amp; more",
+      "url": "https://www.livemint.com/money/personal-finance/new-rbi-kisan-credit-card-kcc-rules-from-january-1-2027-6-year-loan-tenure-rs-2-lakh-collateral-free-credit-mo-11798799739545.html",
+      "source": "Mint – Credit Card",
       "issuers": [],
-      "published": "2027-01-01T04:43:59+00:00",
-      "snippet": "Reward points no longer enough: What banks must do to keep card customers from switching in 2027 The Economic Times",
-      "severity": "critical"
+      "published": "2027-01-01T10:47:43+00:00",
+      "snippet": "The revised KCC framework expands the range of expenses that farmers can finance through the scheme.",
+      "severity": "major"
     },
     {
       "uid": "275561c31f8e",
@@ -213,6 +213,18 @@
       "severity": "major"
     },
     {
+      "uid": "53f2066f7016",
+      "title": "HDFC Bank credit card changes from December 21, 2026: 5X rewards, income tax payments and milestone voucher conditions on BizBlack Metal card revised - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQRnNsNnRKN0czd25YRDVPSUhBZ1ZLWEhzTlhMYWxZYzRqd3g5eUREcm9JTnJLc0puYlRnUUx6bkhtamZ1bXVWYUdySzNGcTlyRnhJNjNzMk1Mcm9JWWVVQlBpZTRwQVZ3cDRJTTk3b1k5cGpCZENUYWhOUVFPU3pocjlQTEJyRFFvb0lqazBqNVVTbEZ0QlNWZ3JVdGk1NWRKZEJiTDNKUXp5cU5PWFk4a1FjMXNXN0J4eC1qSEFPdHMza3FSN3dRYnNsSEY1TXJILWJSd2FEM3ROS1JPTGNGbWx2NFptRDNpeVhQbjkwSUVnSk93cE1fRGNIVnh2NnNUUEF3QmZHdXRFNl9RQ3VXRWwxdkVXbWJuQWJrRDNWQ3FXYlBLdjVlb0VCVjhyS0o1TWxlQ2xXMkQ?oc=5",
+      "source": "Google News / devaluation",
+      "issuers": [
+        "HDFC"
+      ],
+      "published": "2026-11-18T08:00:00+00:00",
+      "snippet": "HDFC Bank credit card changes from December 21, 2026: 5X rewards, income tax payments and milestone voucher conditions on BizBlack Metal card revised The Economic Times",
+      "severity": "major"
+    },
+    {
       "uid": "6948f15faa7c",
       "title": "Credit Card Rule Changes Late 2026: 4 Checks Before Dec - Value Research",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ1lMTmFrWWIzQ1NvRkxpcmpqU1lyaUdlZXRRLVhkN2c2dUY1WURoRDlYbktSWGVvRmJOd2c5OEtzNjlfNUdPbEpMWndkV3ZHXzFJRVJsRkNiZVp6dkpOWUtBeDd2MnQ4R1pCSzdvZ3QyNUZjRnctVV9jTEJXTjhaNlFEWWFlTjZYT0VoS1ZhYjNVX1hRcXZ2LWw2R241WTdIR1pQSWFB?oc=5",
@@ -325,18 +337,6 @@
       "published": "2026-04-15T02:35:39+00:00",
       "snippet": "For years, the Amex Platinum Travel card was one of the easiest recommendations simply because it was predictable and very rewarding at ₹4L annual spend. Math was simple, spend 4lk a year in a manner that you like and earn 7%+ rewards. However, with the recent devaluation, this has now changed. Amex",
       "severity": "critical"
-    },
-    {
-      "uid": "e1c3c58360dd",
-      "title": "HDFC Bank to cut rewards from May; link lounge access to spends from July on select credit cards - CNBC TV18",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUlpMS1U0RnVHX3YxUlFRWW9FZW9KS2lrMHlEXzJ3WVVnQlJydEJweVhRc29QMlZCMWRjT3dGRFgxT25YRlJ4bkNEeDFvbi1DUlYtOE5FOUtYb21mRTc4Y1MwRUNHeFU3aEV5VUZ0N1VrenFnaHBtMDFHelllZVM3RlhtTmtvY0hPQ0dfdFdWd0c0NFpReFRuenFvdTNyakdVYW90UXQ4b0FKZUVabzk4UHN4dzMxdUdBbWFIb0dzanFmOUVtaWZ6cHRaS1lvWUwtbGx3TEtKQdIB3AFBVV95cUxOR3ktcFZmYUk5WnZRVGhjWDduTy13Z2lOTFZDUVowRUJXaTcyN1EtdnU3Y2pyLXF6OGNodnQ3c3ZpYlRzY0YxOEl0MWtFZkVBUjlEdHQ2c01QRW5mRVBVdUZxWll6WTZ4aE9NNXhhVll1YnlIRGQzTzMwMmpnejU1TkttRENjRWxQMUxvVU40Q3lsY0FGQnljSzBvaXF6cEU0bHBxbUhTb2xtZ0d3eU9pUXR0c2dFRGdFTWN4ZWQ3QVJpbnpabWwySjFvOG5ISWV3RzNMTkR5Ql9RNWtF?oc=5",
-      "source": "Google News / devaluation",
-      "issuers": [
-        "HDFC"
-      ],
-      "published": "2026-04-06T07:00:00+00:00",
-      "snippet": "HDFC Bank to cut rewards from May; link lounge access to spends from July on select credit cards CNBC TV18",
-      "severity": "major"
     },
     {
       "uid": "bd3baeb9f1c8",

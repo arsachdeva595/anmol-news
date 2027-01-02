@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:04:40.715171+00:00",
+  "generated_at": "2027-01-02T09:30:16.109319+00:00",
   "count": 21,
   "launches": [
     {
@@ -10,7 +10,7 @@
       "issuers": [
         "SBI Card"
       ],
-      "published": "2026-12-30T08:12:21+00:00",
+      "published": "2026-12-31T18:01:01+00:00",
       "snippet": "Air India and SBI Card to Launch Co-Branded Credit Card https://safariindia.com/"
     },
     {
@@ -23,17 +23,6 @@
       ],
       "published": "2026-12-28T05:55:05+00:00",
       "snippet": "IndusInd Bank has entered into a partnership with Kiwi to launch the new IndusInd Bank Kiwi Co-branded Credit Card, becoming the fourth card issuer in India to partner with Kiwi. Before IndusInd Bank, Kiwi had partnered with three other issuers to introduce co-branded credit cards: PNB Kiwi Credit C"
-    },
-    {
-      "uid": "2c89b0911a55",
-      "title": "HDFC Bank, Times Internet launch entertainment focused Pixel Times credit card - bfsi.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcFJFX3JpME9WRTR1YzVUNUFrbUUyVjFxdTd3bWQzUDAweXFmUlN4dWdyM3J5V3p5VkpIeUZMS3c4c0pJdFZ2elRqY1QzOG1GTk0tWmpCMzFxUjJYelpPTENtU3VseGJyeDRIV1BQTC1wNGhGb0RfWFVlT1N3XzR5S3dJRzNacTdyMW0xZHJCU09JM0Vhclh1ckRRUVJUc2hYekV0aFdydlZRbjNWcVFVWUpVTEwxYUM2NllUWnBmNE1fVE9iaGVFSTdHRkhVTS01a2RnVNIB2gFBVV95cUxPWVhtYTNNTXItRzY3c0NNYUpBUjFTeXpjNVAxa2F1QTY2dDRXVVM2bURDVHZ2YzU3YnZsaWpYcDFNNkd1NzJDX2hYc0JmQ095YVBLSVNNOXhRT0xDV2tCY0FGdF9KX0lEYVBuSHNvLVpfeW9FYUhrNGJyY0ZXbmJxYmFhV29PTHBnbVFUUzNLblFUQW1LOXdpZnJZZ1h0bk9vc0ExZ0I5MmY2OFpoSVZhSUJndkFpSHRtTHhNWGY2Zm5Nc0hDRkZaSTFjWTZ5U1BxUFlKcE1uRnA3dw?oc=5",
-      "source": "Google News / launch",
-      "issuers": [
-        "HDFC"
-      ],
-      "published": "2026-12-10T08:00:00+00:00",
-      "snippet": "HDFC Bank, Times Internet launch entertainment focused Pixel Times credit card bfsi.economictimes.indiatimes.com"
     },
     {
       "uid": "2af8248e5487",
@@ -102,17 +91,6 @@
       "snippet": "HSBC India launches Apple Pay for credit card customers Yahoo Finance"
     },
     {
-      "uid": "0f6c4b8b9434",
-      "title": "HSBC rolls out Apple Pay for credit card customers in India - cfo.economictimes.indiatimes.com",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd1BDTGswUnU5b3FZTUJSanZ5RHdCc1NKcFQtZFpfc1lKX01BYURSWmtWRUNiRjZCb0pHZkphMk4zYVRXTm1DMnA0WkFaZm03dWIxcXc2VTZwMG5qVEpjWTJDR2M0cFl5SnlQOFVSSUZucHM5Ni1uQV92TlM3bTgyR0dPMUJzVUFDTjVWbXRoRWVYaTE1VmhNYk96aEIyV3o2anJVMEVidHFjMDNTbzFaN2h6ajVJRVVVWFVaUWxtLU1faTlHdWdMeHJPQUhKVkc30gHWAUFVX3lxTE1NWkxGWGNacWRVX2tsUGNaMFRlSmdKNjl5VDViajZFTlJnemg5ckQ4NHYzbEVNUVBxLVFoUi10YzdzWGdhNVZ2TXZON0NlX3cwa0t4OFVXdEFCb2F2Nkc1ODhGSkd5WGJEaTNqc1FSb2psWFRYcGcyczk3NUM5c0d2WHFMWWVSQW9oUkxaOUZPeTJ0NXFISFh3Y3FQRE1WLUl2NXpSYW1aZ1V6OEtfcjhoN0MtMTlMYzJ3LXFWZk5DWVc2dktKOTRfNTFQc1ZqekdsQWJLc2c?oc=5",
-      "source": "Google News / launch",
-      "issuers": [
-        "HSBC"
-      ],
-      "published": "2026-12-03T08:00:00+00:00",
-      "snippet": "HSBC rolls out Apple Pay for credit card customers in India cfo.economictimes.indiatimes.com"
-    },
-    {
       "uid": "4b511a02b757",
       "title": "HSBC India rolls out Apple Pay for Visa and Mastercard credit card users - Business Standard",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZFROcVFYN1VobkR2RmQzNUk5WnpsRzJEd0MtVWs3blVIc3gydUVIQXVBa0NReDhnX1pFaVFkem0zUE5vM296U2lwZjlmc1ltU3JvekRIY1hQM2R5X2JDeUVfMWF6T3VxYnVuNWFaRlZndWFaVXI5dGdOWnRjZXlKRDUydTFUN1MzT3B0bnlnTVc4MU9taW9Lc0xmbDZBRmJ4VUE0UUcxOUgxZVZycTBLR3o5RnplcnhhMlhfU2ZCQ1hZRVZUZmxxMVItc1VjeTdyeUxHQXNn0gHbAUFVX3lxTE5TZWxQcm9XY1R5QjQ3LWhTMTJIbl9IUktkOTRxQVl0dXpVeUhCdFlTZWRJalNfdGdWZ3VSdEF5SWRXT2MtTmcydjg1Nmdtd1RDdEExVm83TnhRVllqZW4wSHp2LUFkX09Hb1BUZlYzUElnZXRwWDZlQjVvOUNMbGtFZ3dGV3VMWGJySnNCZ3FfU1VwWHFqWHV1Y2toaC10VVdsQVlqSU5wdHlQM2dZalctQmlJUlQ0REJvaUFfTHlZaUl4MWJWRXBrcXAzaFNYb00weFo2dkdKYlBxZw?oc=5",
@@ -122,6 +100,17 @@
       ],
       "published": "2026-12-02T08:00:00+00:00",
       "snippet": "HSBC India rolls out Apple Pay for Visa and Mastercard credit card users Business Standard"
+    },
+    {
+      "uid": "5873c69a8f48",
+      "title": "HSBC rolls out Apple Pay for credit card customers in India - BusinessLine",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQX1llMnVtNTdneFNZbjZUc0hZSG9CeUpJYVRyQTh2ZVNIMzlOU3NSLWpDNTczT0pZM240cU1yM1dFNUo3WWUyelVLSHZPelNmSVJicWFnM2NRVWxLYnpVOEhXclR1WkhFRDJxeGpJNlRNX2J5Y1p1SzEzRGRlQThiMGJHQ1NEOXB3TUhOOWF0MzJzNUEtSXl5QnNwRGVFa1F4YlRRc2lLeHdaNjhJNGJTaHhLTFJVcHhMX3FKZ2FIUXh0X0tONGxKQ3ZFTUQ5RUXSAdYBQVVfeXFMTkdvRlh0S0VFbnVVaVpiek13emhQS3JUSUZkcWRMNTRSQjVjSzZBYlhFdzRna3hDalNwS01Zb0pacUJ3N01ZSlFrLVlISEFjc2JSRmN2eFJFdk50UkJsem5wNWhVLUJRSzhRUURkMGxTWFpUUXZaeWNqQ3dDbkdIQTFqbFBoMlVxang1Nk9rUkFsc2h4aThVZHFPb3loN2xON05YMjVSOXZSNGhWWVhsNjRaWTJyT3BZZ3drYW1abW9BR0lyMl9mdGZfQzJFUU9JcjdCdE5nUQ?oc=5",
+      "source": "Google News / launch",
+      "issuers": [
+        "HSBC"
+      ],
+      "published": "2026-12-02T08:00:00+00:00",
+      "snippet": "HSBC rolls out Apple Pay for credit card customers in India BusinessLine"
     },
     {
       "uid": "875e67eb18e5",
@@ -171,6 +160,15 @@
       ],
       "published": "2026-09-05T07:00:00+00:00",
       "snippet": "Axis Bank and travel fintech Scapia have launched the co-branded Scapia Axis Bank Credit Card for digitally native travellers in India. Available on Mastercard and RuPay networks, the card integrates payments, rewards and travel services through the Scapia Instagram"
+    },
+    {
+      "uid": "ac8ff76d079b",
+      "title": "Samsung launches first Galaxy credit card with up to 5% cash rewards - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcWtnMEU0elZObG9aRlFEdTRTQTBCQ2ZWeVc5YmF1WU5zUUhaZFdtZmxQaUR4Yldtb0s2b0swSWxiYkRXb3Bja2hEZ1BPR2RDUzZGQkxDRnJrcVc2UjZPcjFNUGdyd3pnY2gxYlpCLS1sSE9yOU0taHNjWktkN3dDSkY4c0RoYnJaVUJBUnE3WlRfQVcxMDB6NXREeTktVEl5RTZ2QmJQazV3RlpDY2hMY0hDekZjT1J1YkNpV0ZQYXQ5VXNoUFJQdTUweHVRLVYtX0RXcDNQZ0t4d0HSAeIBQVVfeXFMTzUxOFdxZ01kUEhRSzZoUHFRZWRncDNid3g2TkZDTEx0M3BvYzZDTWdwbVhHaHlIS3FsU0F4Uk8tS3BWNEtfRDhwd09na1RGbVgwM21wN3RZZm80bGFJSmExSG1EbUZtTnc0aVkwbDZSZllCNVh1TWpuQ015QTBFcXVWWUtZbWhjd3EtYU5famhJT21TRDdOeDBqQnhoUUU1S2ZSMVhvV254bTJqTkh0dGt3NGFsd2NBckFXSlg3VFBvVXN5WjVPN0NoMEhUMlM0N2J5a015QkNxSV84aEFtZWhaZw?oc=5",
+      "source": "Google News / offer",
+      "issuers": [],
+      "published": "2026-07-22T07:00:00+00:00",
+      "snippet": "Samsung launches first Galaxy credit card with up to 5% cash rewards The Indian Express"
     },
     {
       "uid": "4631d06f04a8",
